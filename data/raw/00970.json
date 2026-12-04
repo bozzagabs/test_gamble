@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 970,
+ "concursoEspecial": false,
+ "data": "18/10/2013",
+ "dataProximoConcurso": "21/10/2013",
+ "dezenas": [
+  "01",
+  "03",
+  "06",
+  "08",
+  "09",
+  "10",
+  "12",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "18",
+  "06",
+  "09",
+  "01",
+  "17",
+  "08",
+  "12",
+  "19",
+  "20",
+  "03",
+  "21",
+  "10",
+  "23",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FAXINAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 436203.49
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 607,
+   "valorPremio": 1263.51
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 24331,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 249846,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1361628,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 971,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 7123995.82,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19973570.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

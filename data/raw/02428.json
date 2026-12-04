@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 2428,
+ "concursoEspecial": false,
+ "data": "21/01/2022",
+ "dataProximoConcurso": "22/01/2022",
+ "dezenas": [
+  "02",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "05",
+  "25",
+  "12",
+  "24",
+  "06",
+  "09",
+  "16",
+  "11",
+  "15",
+  "07",
+  "17",
+  "10",
+  "02",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Acumulado próximo concurso R$ 1.609.109,81",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 203,
+   "valorPremio": 1662.04
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8805,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 116683,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 658965,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2429,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 42610888.87,
+ "valorAcumuladoConcurso_0_5": 1847730.22,
+ "valorAcumuladoProximoConcurso": 1609109.81,
+ "valorArrecadado": 19352725.0,
+ "valorEstimadoProximoConcurso": 4200000.0
+}

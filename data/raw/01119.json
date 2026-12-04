@@ -1,0 +1,136 @@
+{
+ "acumulou": false,
+ "concurso": 1119,
+ "concursoEspecial": false,
+ "data": "15/10/2014",
+ "dataProximoConcurso": "17/10/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "05",
+  "15",
+  "12",
+  "03",
+  "17",
+  "07",
+  "10",
+  "01",
+  "20",
+  "14",
+  "06",
+  "23",
+  "02",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Natividade da Serra, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANDEIAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PELOTAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JOINVILLE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PALMEIRA DO OESTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "POÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO GRANDE DA SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 6,
+   "valorPremio": 275733.74
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 662,
+   "valorPremio": 1098.5
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21209,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 244545,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1295689,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1120,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 7250247.3,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21146532.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

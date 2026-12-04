@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1492,
+ "concursoEspecial": false,
+ "data": "29/03/2017",
+ "dataProximoConcurso": "31/03/2017",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "03",
+  "05",
+  "25",
+  "08",
+  "04",
+  "19",
+  "18",
+  "12",
+  "10",
+  "16",
+  "24",
+  "07",
+  "17",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SUZANO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PIRACICABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 880277.49
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 296,
+   "valorPremio": 1830.1
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12094,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 164409,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 885723,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1493,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 34761271.18,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20690990.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 753,
+ "concursoEspecial": false,
+ "data": "16/05/2012",
+ "dataProximoConcurso": "18/05/2012",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "11",
+  "13",
+  "14",
+  "17",
+  "20",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "03",
+  "11",
+  "01",
+  "22",
+  "08",
+  "05",
+  "13",
+  "21",
+  "14",
+  "06",
+  "04",
+  "17",
+  "25",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MARINGÁ, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUARULHOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOSÉ DOS CAMPOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 13.466.178,38.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 6,
+   "valorPremio": 249759.54
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 491,
+   "valorPremio": 1341.56
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16741,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 206295,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1171646,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 754,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16954863.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

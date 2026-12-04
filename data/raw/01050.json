@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1050,
+ "concursoEspecial": false,
+ "data": "02/05/2014",
+ "dataProximoConcurso": "05/05/2014",
+ "dezenas": [
+  "01",
+  "04",
+  "06",
+  "07",
+  "10",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "01",
+  "07",
+  "15",
+  "21",
+  "22",
+  "25",
+  "17",
+  "19",
+  "04",
+  "06",
+  "13",
+  "10",
+  "12",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MAFRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Ribeirão Preto",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 462651.25
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 620,
+   "valorPremio": 984.01
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17903,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 195974,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1028317,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 1051,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 36548606.42,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15504387.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2500,
+ "concursoEspecial": false,
+ "data": "19/04/2022",
+ "dataProximoConcurso": "20/04/2022",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "13",
+  "11",
+  "04",
+  "05",
+  "14",
+  "25",
+  "15",
+  "03",
+  "18",
+  "12",
+  "09",
+  "17",
+  "19",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PORECATU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 2303044.56
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 388,
+   "valorPremio": 1556.14
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15194,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 198967,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1056911,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2501,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 69607373.56,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 28370377.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

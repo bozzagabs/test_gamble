@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2216,
+ "concursoEspecial": false,
+ "data": "27/04/2021",
+ "dataProximoConcurso": "28/04/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "17",
+  "19",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "06",
+  "14",
+  "19",
+  "01",
+  "04",
+  "17",
+  "03",
+  "22",
+  "10",
+  "15",
+  "21",
+  "25",
+  "09",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 630105.53
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 238,
+   "valorPremio": 1586.06
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8612,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 103218,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 558450,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2217,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 65818029.51,
+ "valorAcumuladoConcurso_0_5": 1559822.66,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16017167.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

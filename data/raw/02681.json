@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2681,
+ "concursoEspecial": false,
+ "data": "06/12/2022",
+ "dataProximoConcurso": "07/12/2022",
+ "dezenas": [
+  "02",
+  "04",
+  "07",
+  "08",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "18",
+  "07",
+  "04",
+  "14",
+  "02",
+  "13",
+  "19",
+  "21",
+  "16",
+  "22",
+  "10",
+  "17",
+  "12",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "LAPAO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1309231.04
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 409,
+   "valorPremio": 958.84
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12463,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 133321,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 624999,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2682,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 26075791.32,
+ "valorAcumuladoConcurso_0_5": 211166.3,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17961802.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

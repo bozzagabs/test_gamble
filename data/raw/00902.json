@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 902,
+ "concursoEspecial": false,
+ "data": "08/05/2013",
+ "dataProximoConcurso": "10/05/2013",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "11",
+  "17",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "02",
+  "11",
+  "04",
+  "08",
+  "17",
+  "05",
+  "25",
+  "09",
+  "01",
+  "06",
+  "03",
+  "20",
+  "21",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JARDIM, MS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ANAJATUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1679849.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 405,
+   "valorPremio": 1276.24
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17134,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 229724,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1202494,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 903,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 36474985.38,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18312502.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

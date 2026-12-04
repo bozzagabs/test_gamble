@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3037,
+ "concursoEspecial": false,
+ "data": "24/02/2024",
+ "dataProximoConcurso": "26/02/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "20",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "22",
+  "20",
+  "09",
+  "08",
+  "07",
+  "12",
+  "02",
+  "11",
+  "01",
+  "16",
+  "04",
+  "15",
+  "23",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1649741.01
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 155,
+   "valorPremio": 2231.7
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7668,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 96414,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 558417,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3038,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 59640312.77,
+ "valorAcumuladoConcurso_0_5": 1697763.8,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19697247.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

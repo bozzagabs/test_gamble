@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1067,
+ "concursoEspecial": false,
+ "data": "11/06/2014",
+ "dataProximoConcurso": "13/06/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "17",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "15",
+  "01",
+  "03",
+  "05",
+  "14",
+  "02",
+  "11",
+  "17",
+  "04",
+  "10",
+  "25",
+  "07",
+  "13",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em FOZ DO IGUAÇU, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BOA ESPERANÇA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Curitiba",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 545041.79
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 398,
+   "valorPremio": 1264.11
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15792,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 226013,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1238826,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1068,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 43735322.92,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20225562.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

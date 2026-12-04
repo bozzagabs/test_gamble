@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 2990,
+ "concursoEspecial": false,
+ "data": "28/12/2023",
+ "dataProximoConcurso": "29/12/2023",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "06",
+  "10",
+  "12",
+  "13",
+  "16",
+  "18",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "16",
+  "21",
+  "24",
+  "06",
+  "10",
+  "18",
+  "05",
+  "20",
+  "04",
+  "12",
+  "13",
+  "23",
+  "03",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "POUSO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "XINGUARA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NOVO HAMBURGO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PEDRO DO TURVO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 1020879.27
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 462,
+   "valorPremio": 1538.58
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14375,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 185096,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1015796,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2991,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 38973949.4,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 32791395.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

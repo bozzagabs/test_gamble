@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1705,
+ "concursoEspecial": false,
+ "data": "22/08/2018",
+ "dataProximoConcurso": "24/08/2018",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "09",
+  "12",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "20",
+  "18",
+  "14",
+  "19",
+  "03",
+  "21",
+  "04",
+  "02",
+  "12",
+  "09",
+  "23",
+  "05",
+  "16",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ITABELA, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAGUAÍ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 973256.16
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 257,
+   "valorPremio": 2330.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11524,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 171043,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 977956,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1706,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 67788015.52,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22580990.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

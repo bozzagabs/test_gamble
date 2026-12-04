@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 151,
+ "concursoEspecial": false,
+ "data": "14/08/2006",
+ "dataProximoConcurso": "21/08/2006",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "10",
+  "13",
+  "11",
+  "03",
+  "09",
+  "12",
+  "04",
+  "23",
+  "07",
+  "24",
+  "16",
+  "14",
+  "05",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Brasília, DF",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 ACERTOS) para o próximo concurso, a ser realizado em 21/08/2006: R$1.400.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 333476.48
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 626,
+   "valorPremio": 1141.52
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23014,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 277803,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1417099,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 152,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

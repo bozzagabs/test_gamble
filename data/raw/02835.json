@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 2835,
+ "concursoEspecial": false,
+ "data": "12/06/2023",
+ "dataProximoConcurso": "13/06/2023",
+ "dezenas": [
+  "02",
+  "04",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "14",
+  "02",
+  "12",
+  "25",
+  "06",
+  "22",
+  "08",
+  "21",
+  "07",
+  "13",
+  "10",
+  "16",
+  "04",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 180,
+   "valorPremio": 2415.68
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6550,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 96154,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 592419,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2836,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 90470047.35,
+ "valorAcumuladoConcurso_0_5": 1520429.9,
+ "valorAcumuladoProximoConcurso": 2073770.12,
+ "valorArrecadado": 22337103.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

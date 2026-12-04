@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3350,
+ "concursoEspecial": false,
+ "data": "24/03/2025",
+ "dataProximoConcurso": "25/03/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "07",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "21",
+  "16",
+  "02",
+  "13",
+  "25",
+  "23",
+  "07",
+  "12",
+  "18",
+  "14",
+  "01",
+  "22",
+  "20",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MARECHAL CANDIDO RONDON",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 2253572.63
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 495,
+   "valorPremio": 2154.88
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17713,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 226425,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1246395,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3351,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 75914406.43,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 43233576.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

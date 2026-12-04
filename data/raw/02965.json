@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2965,
+ "concursoEspecial": false,
+ "data": "28/11/2023",
+ "dataProximoConcurso": "29/11/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "19",
+  "07",
+  "23",
+  "10",
+  "15",
+  "14",
+  "17",
+  "01",
+  "24",
+  "16",
+  "12",
+  "18",
+  "03",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GUARULHOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1457949.15
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 183,
+   "valorPremio": 1670.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6913,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 88947,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 489548,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2966,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 27500141.43,
+ "valorAcumuladoConcurso_0_5": 1026783.04,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17465679.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

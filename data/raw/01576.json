@@ -1,0 +1,136 @@
+{
+ "acumulou": false,
+ "concurso": 1576,
+ "concursoEspecial": false,
+ "data": "23/10/2017",
+ "dataProximoConcurso": "25/10/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "15",
+  "11",
+  "18",
+  "02",
+  "12",
+  "05",
+  "09",
+  "01",
+  "21",
+  "14",
+  "08",
+  "20",
+  "07",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ANÁPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CUIABÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VÁRZEA GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Ribeirão Preto",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 6,
+   "valorPremio": 305040.45
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 585,
+   "valorPremio": 1375.21
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16834,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 184799,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 968851,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1577,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 8835051.85,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22406340.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 24,
+ "concursoEspecial": false,
+ "data": "08/03/2004",
+ "dataProximoConcurso": "15/03/2004",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "07",
+  "10",
+  "11",
+  "14",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "19",
+  "21",
+  "14",
+  "02",
+  "23",
+  "25",
+  "05",
+  "20",
+  "11",
+  "07",
+  "10",
+  "24",
+  "17",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PONTA PORÃ, MS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 ACERTOS) próximo concurso: R$1.400.000,00",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 662295.89
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 585,
+   "valorPremio": 970.4
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22453,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 258724,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1286374,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 25,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

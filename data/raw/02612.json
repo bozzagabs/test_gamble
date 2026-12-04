@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2612,
+ "concursoEspecial": false,
+ "data": "13/09/2022",
+ "dataProximoConcurso": "14/09/2022",
+ "dezenas": [
+  "01",
+  "03",
+  "06",
+  "09",
+  "10",
+  "11",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "25",
+  "10",
+  "17",
+  "20",
+  "18",
+  "23",
+  "09",
+  "21",
+  "16",
+  "06",
+  "13",
+  "03",
+  "11",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1235457.93
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 360,
+   "valorPremio": 1027.96
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14219,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 169771,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 725249,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2613,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 720166.14,
+ "valorAcumuladoConcurso_0_5": 480110.74,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19668067.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

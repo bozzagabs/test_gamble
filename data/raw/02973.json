@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2973,
+ "concursoEspecial": false,
+ "data": "07/12/2023",
+ "dataProximoConcurso": "08/12/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "08",
+  "14",
+  "04",
+  "20",
+  "02",
+  "06",
+  "09",
+  "19",
+  "10",
+  "11",
+  "25",
+  "18",
+  "01",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1736985.49
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 182,
+   "valorPremio": 2001.14
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6573,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 91575,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 514636,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2974,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 31789203.52,
+ "valorAcumuladoConcurso_0_5": 1358497.44,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19345275.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

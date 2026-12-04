@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 693,
+ "concursoEspecial": false,
+ "data": "05/12/2011",
+ "dataProximoConcurso": "08/12/2011",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "14",
+  "16",
+  "17",
+  "19",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "14",
+  "17",
+  "07",
+  "01",
+  "04",
+  "02",
+  "11",
+  "09",
+  "22",
+  "19",
+  "03",
+  "10",
+  "16",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "Curitiba",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2273428.27
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 611,
+   "valorPremio": 1594.65
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 25967,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 282885,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1440512,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 694,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22671825.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

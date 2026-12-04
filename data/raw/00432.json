@@ -1,0 +1,152 @@
+{
+ "acumulou": false,
+ "concurso": 432,
+ "concursoEspecial": false,
+ "data": "04/06/2009",
+ "dataProximoConcurso": "08/06/2009",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "10",
+  "12",
+  "13",
+  "15",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "15",
+  "13",
+  "06",
+  "21",
+  "12",
+  "02",
+  "17",
+  "07",
+  "20",
+  "03",
+  "23",
+  "04",
+  "19",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO LUÍS DE MONTES BELOS, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 3,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CORNÉLIO PROCÓPIO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PAICANDU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "PORTO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "LAGARTO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SE"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SÃO BERNARDO DO CAMPO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 12,
+   "valorPremio": 119469.82
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1151,
+   "valorPremio": 762.58
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 26062,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 270390,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1329532,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 433,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15736418.0,
+ "valorEstimadoProximoConcurso": 1400000.0
+}

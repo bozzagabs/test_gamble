@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 948,
+ "concursoEspecial": false,
+ "data": "23/08/2013",
+ "dataProximoConcurso": "26/08/2013",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "08",
+  "09",
+  "11",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "02",
+  "05",
+  "16",
+  "21",
+  "06",
+  "11",
+  "09",
+  "13",
+  "01",
+  "19",
+  "24",
+  "22",
+  "08",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SILVEIRAS, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 538,
+   "valorPremio": 1344.56
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17838,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 210919,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1198126,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 949,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 52467915.75,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1645684.55,
+ "valorArrecadado": 17923508.75,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

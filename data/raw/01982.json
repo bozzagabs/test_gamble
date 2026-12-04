@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1982,
+ "concursoEspecial": false,
+ "data": "19/06/2020",
+ "dataProximoConcurso": "22/06/2020",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "01",
+  "05",
+  "20",
+  "19",
+  "25",
+  "14",
+  "18",
+  "17",
+  "07",
+  "16",
+  "03",
+  "02",
+  "04",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "NAVEGANTES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 3146356.88
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 322,
+   "valorPremio": 3006.55
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12107,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 146730,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 912745,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 1983,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 63733294.37,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 30562330.0,
+ "valorEstimadoProximoConcurso": 2500000.0
+}

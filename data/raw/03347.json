@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3347,
+ "concursoEspecial": false,
+ "data": "20/03/2025",
+ "dataProximoConcurso": "21/03/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "12",
+  "14",
+  "16",
+  "17",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "05",
+  "03",
+  "02",
+  "24",
+  "12",
+  "22",
+  "11",
+  "01",
+  "10",
+  "17",
+  "04",
+  "06",
+  "08",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JOINVILLE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1604622.64
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 243,
+   "valorPremio": 1977.97
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8724,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 103765,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 554273,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3348,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 74433807.16,
+ "valorAcumuladoConcurso_0_5": 2212628.39,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19478934.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1915,
+ "concursoEspecial": false,
+ "data": "13/01/2020",
+ "dataProximoConcurso": "15/01/2020",
+ "dezenas": [
+  "02",
+  "04",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "02",
+  "21",
+  "12",
+  "15",
+  "11",
+  "13",
+  "04",
+  "17",
+  "08",
+  "20",
+  "16",
+  "19",
+  "22",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAGUAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "AMERICANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 1204496.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 754,
+   "valorPremio": 1463.05
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 26339,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 313980,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1521105,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 1916,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 30446051.51,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 44482935.0,
+ "valorEstimadoProximoConcurso": 2500000.0
+}

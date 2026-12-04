@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3435,
+ "concursoEspecial": false,
+ "data": "05/07/2025",
+ "dataProximoConcurso": "07/07/2025",
+ "dezenas": [
+  "01",
+  "03",
+  "06",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "03",
+  "18",
+  "10",
+  "12",
+  "14",
+  "16",
+  "06",
+  "01",
+  "22",
+  "13",
+  "24",
+  "23",
+  "25",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO VELHO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1681236.43
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 258,
+   "valorPremio": 1951.92
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9058,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 116800,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 672664,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3436,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 115877437.4,
+ "valorAcumuladoConcurso_0_5": 1605815.27,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21884313.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

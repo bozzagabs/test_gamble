@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1191,
+ "concursoEspecial": false,
+ "data": "04/04/2015",
+ "dataProximoConcurso": "06/04/2015",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "07",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "07",
+  "01",
+  "24",
+  "17",
+  "22",
+  "10",
+  "14",
+  "03",
+  "02",
+  "16",
+  "05",
+  "25",
+  "12",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CABREÚVA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANDIDO GODOI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1252095.7
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 411,
+   "valorPremio": 1339.1
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15298,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 183368,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 938082,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1192,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 37045222.41,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15665419.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

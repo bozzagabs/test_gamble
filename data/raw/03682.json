@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3682,
+ "concursoEspecial": false,
+ "data": "11/05/2026",
+ "dataProximoConcurso": "12/05/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "17",
+  "18",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "04",
+  "11",
+  "02",
+  "09",
+  "01",
+  "17",
+  "18",
+  "24",
+  "07",
+  "10",
+  "21",
+  "12",
+  "05",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIBEIRAO DO PINHAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1439295.4
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 329,
+   "valorPremio": 1310.41
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10552,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 118566,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 587090,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3683,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 104349376.98,
+ "valorAcumuladoConcurso_0_5": 533163.23,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21592196.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

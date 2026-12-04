@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1844,
+ "concursoEspecial": false,
+ "data": "24/07/2019",
+ "dataProximoConcurso": "26/07/2019",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "17",
+  "14",
+  "25",
+  "05",
+  "11",
+  "16",
+  "15",
+  "21",
+  "06",
+  "08",
+  "03",
+  "01",
+  "23",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 577,
+   "valorPremio": 1384.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21513,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 222514,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1140108,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1845,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 63312833.57,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1817346.96,
+ "valorArrecadado": 24833106.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

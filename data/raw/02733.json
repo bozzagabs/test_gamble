@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2733,
+ "concursoEspecial": false,
+ "data": "06/02/2023",
+ "dataProximoConcurso": "07/02/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "14",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "04",
+  "24",
+  "01",
+  "19",
+  "12",
+  "21",
+  "10",
+  "22",
+  "14",
+  "07",
+  "06",
+  "08",
+  "25",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TAIO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SUZANO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 869628.76
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 396,
+   "valorPremio": 1315.59
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10196,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 130700,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 703811,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2734,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 47174870.17,
+ "valorAcumuladoConcurso_0_5": 688108.59,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20965307.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

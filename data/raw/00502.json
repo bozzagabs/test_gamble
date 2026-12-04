@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 502,
+ "concursoEspecial": false,
+ "data": "04/02/2010",
+ "dataProximoConcurso": "08/02/2010",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "13",
+  "16",
+  "18",
+  "19",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "02",
+  "10",
+  "05",
+  "19",
+  "13",
+  "04",
+  "03",
+  "16",
+  "01",
+  "06",
+  "08",
+  "24",
+  "11",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ITU, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TABOCAS DO BREJO VELHO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 739979.76
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 457,
+   "valorPremio": 1387.89
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18368,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 226048,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1214288,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 503,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16846957.5,
+ "valorEstimadoProximoConcurso": 1400000.0
+}

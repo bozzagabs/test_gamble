@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1349,
+ "concursoEspecial": false,
+ "data": "15/04/2016",
+ "dataProximoConcurso": "18/04/2016",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "12",
+  "14",
+  "16",
+  "18",
+  "19",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "18",
+  "16",
+  "07",
+  "05",
+  "19",
+  "14",
+  "02",
+  "25",
+  "04",
+  "03",
+  "06",
+  "08",
+  "21",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Caixa Loterias em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "Três Lagoas",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CASCAVEL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 646480.17
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 389,
+   "valorPremio": 1534.07
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12988,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 161542,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 876018,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1350,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 37523244.13,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21496722.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1266,
+ "concursoEspecial": false,
+ "data": "02/10/2015",
+ "dataProximoConcurso": "05/10/2015",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "15",
+  "23",
+  "08",
+  "03",
+  "11",
+  "06",
+  "14",
+  "13",
+  "02",
+  "01",
+  "05",
+  "24",
+  "09",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em VIÇOSA, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ITUVERAVA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 821651.87
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 454,
+   "valorPremio": 1591.03
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16170,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 238824,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1116837,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1267,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 4964124.39,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23428438.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

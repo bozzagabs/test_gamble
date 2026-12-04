@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1307,
+ "concursoEspecial": false,
+ "data": "06/01/2016",
+ "dataProximoConcurso": "08/01/2016",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "10",
+  "13",
+  "18",
+  "14",
+  "08",
+  "23",
+  "20",
+  "06",
+  "03",
+  "21",
+  "16",
+  "12",
+  "04",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em CONCEIÇÃO DA BARRA, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANELA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 4555976.78
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 654,
+   "valorPremio": 1527.23
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22954,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 262771,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1349431,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1308,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 21003283.15,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 29880584.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

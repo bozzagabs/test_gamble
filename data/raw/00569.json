@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 569,
+ "concursoEspecial": false,
+ "data": "27/09/2010",
+ "dataProximoConcurso": "30/09/2010",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "07",
+  "08",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "25",
+  "07",
+  "06",
+  "18",
+  "17",
+  "12",
+  "16",
+  "13",
+  "01",
+  "02",
+  "08",
+  "22",
+  "24",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CRUZEIRO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA LUZIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 649261.12
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 424,
+   "valorPremio": 1968.78
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14729,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 191379,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1107683,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 570,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17913306.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1767,
+ "concursoEspecial": false,
+ "data": "23/01/2019",
+ "dataProximoConcurso": "25/01/2019",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "15",
+  "16",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "15",
+  "02",
+  "20",
+  "05",
+  "19",
+  "24",
+  "16",
+  "06",
+  "04",
+  "07",
+  "25",
+  "11",
+  "10",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em QUIRINÓPOLIS, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2085104.81
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 524,
+   "valorPremio": 1749.1
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17152,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 201258,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1038265,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1768,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 27437858.21,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24657414.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

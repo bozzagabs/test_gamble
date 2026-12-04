@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 2917,
+ "concursoEspecial": false,
+ "data": "29/09/2023",
+ "dataProximoConcurso": "30/09/2023",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "25",
+  "23",
+  "19",
+  "04",
+  "10",
+  "06",
+  "15",
+  "14",
+  "03",
+  "20",
+  "24",
+  "21",
+  "17",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "APARECIDA DE GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NOVA PORTEIRINHA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "AVARE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 401399.29
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 252,
+   "valorPremio": 1908.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8427,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 104061,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 555215,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2918,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 7444688.82,
+ "valorAcumuladoConcurso_0_5": 2003621.43,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19682502.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

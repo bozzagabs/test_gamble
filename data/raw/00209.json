@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 209,
+ "concursoEspecial": false,
+ "data": "09/04/2007",
+ "dataProximoConcurso": "12/04/2007",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "14",
+  "15",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "01",
+  "19",
+  "22",
+  "25",
+  "03",
+  "10",
+  "15",
+  "14",
+  "06",
+  "05",
+  "18",
+  "21",
+  "07",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em LONDRINA, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso a ser realizado em 12/04/2007: R$1.000.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 425084.14
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 267,
+   "valorPremio": 2046.96
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11913,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 161154,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 926604,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 210,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

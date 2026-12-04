@@ -1,0 +1,136 @@
+{
+ "acumulou": false,
+ "concurso": 1885,
+ "concursoEspecial": false,
+ "data": "01/11/2019",
+ "dataProximoConcurso": "04/11/2019",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "17",
+  "18",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "09",
+  "23",
+  "11",
+  "25",
+  "01",
+  "08",
+  "21",
+  "17",
+  "03",
+  "22",
+  "12",
+  "05",
+  "14",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BARCELOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AM"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO FELIX",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "AGUA BOA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FREDERICO WESTPHALEN",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO LEOPOLDO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VOTUPORANGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 6,
+   "valorPremio": 354420.21
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 714,
+   "valorPremio": 1309.15
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 24339,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 281007,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1396691,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1886,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 13198585.08,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 29977562.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

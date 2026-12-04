@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3434,
+ "concursoEspecial": false,
+ "data": "04/07/2025",
+ "dataProximoConcurso": "05/07/2025",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "13",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "24",
+  "20",
+  "18",
+  "10",
+  "13",
+  "07",
+  "16",
+  "15",
+  "02",
+  "23",
+  "08",
+  "05",
+  "19",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FLORIANO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SERINGUEIRAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 572128.61
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 541,
+   "valorPremio": 950.32
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12709,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 127682,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 636439,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3435,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 115470686.64,
+ "valorAcumuladoConcurso_0_5": 1334648.11,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22121247.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

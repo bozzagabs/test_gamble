@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3790,
+ "concursoEspecial": false,
+ "data": "27/09/2026",
+ "dataProximoConcurso": "28/09/2026",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "20",
+  "07",
+  "06",
+  "14",
+  "16",
+  "04",
+  "21",
+  "01",
+  "17",
+  "15",
+  "05",
+  "03",
+  "09",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAPIM BRANCO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 6473807.39
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 423,
+   "valorPremio": 2094.06
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14642,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 176691,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 928640,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3791,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 5274944.43,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 37224019.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

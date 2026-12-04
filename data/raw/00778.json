@@ -1,0 +1,144 @@
+{
+ "acumulou": false,
+ "concurso": 778,
+ "concursoEspecial": false,
+ "data": "13/07/2012",
+ "dataProximoConcurso": "16/07/2012",
+ "dezenas": [
+  "02",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "13",
+  "15",
+  "16",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "15",
+  "20",
+  "10",
+  "06",
+  "09",
+  "07",
+  "19",
+  "24",
+  "02",
+  "13",
+  "25",
+  "16",
+  "05",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO FÉLIX DO ARAGUAIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RECIFE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "BAURU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "CAMPINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "TAPIRATIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PALMAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV. VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 21.485.706,53.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 8,
+   "valorPremio": 166892.37
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1180,
+   "valorPremio": 497.35
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 30661,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 304431,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1359966,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 779,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18718457.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

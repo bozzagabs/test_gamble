@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 814,
+ "concursoEspecial": false,
+ "data": "10/10/2012",
+ "dataProximoConcurso": "13/10/2012",
+ "dezenas": [
+  "03",
+  "04",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "12",
+  "04",
+  "08",
+  "17",
+  "21",
+  "10",
+  "24",
+  "13",
+  "20",
+  "19",
+  "03",
+  "14",
+  "22",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em TOLEDO, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "HIDROLÂNDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PIRAPORA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 5.164.027,44.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 334305.28
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 600,
+   "valorPremio": 979.64
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22872,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 271058,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1435954,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 815,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18560160.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

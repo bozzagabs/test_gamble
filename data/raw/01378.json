@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1378,
+ "concursoEspecial": false,
+ "data": "22/06/2016",
+ "dataProximoConcurso": "24/06/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "06",
+  "08",
+  "10",
+  "12",
+  "13",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "06",
+  "02",
+  "25",
+  "08",
+  "01",
+  "20",
+  "24",
+  "21",
+  "10",
+  "17",
+  "23",
+  "03",
+  "12",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Caixa Loterias em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELÉM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BARUERI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 709072.19
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 533,
+   "valorPremio": 1169.53
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16161,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 181979,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 930839,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1379,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 49104729.88,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19883164.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

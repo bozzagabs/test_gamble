@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 424,
+ "concursoEspecial": false,
+ "data": "07/05/2009",
+ "dataProximoConcurso": "11/05/2009",
+ "dezenas": [
+  "01",
+  "03",
+  "06",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "11",
+  "13",
+  "24",
+  "10",
+  "01",
+  "15",
+  "18",
+  "25",
+  "16",
+  "09",
+  "03",
+  "17",
+  "14",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em LENÇÓIS PAULISTA, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 329,
+   "valorPremio": 2162.75
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14344,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 209080,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1284777,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 425,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1660271.46,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 3500000.0
+}

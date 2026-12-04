@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 3066,
+ "concursoEspecial": false,
+ "data": "30/03/2024",
+ "dataProximoConcurso": "01/04/2024",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "19",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "11",
+  "17",
+  "23",
+  "12",
+  "22",
+  "16",
+  "05",
+  "21",
+  "10",
+  "13",
+  "14",
+  "25",
+  "19",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 478,
+   "valorPremio": 2026.99
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18849,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 235376,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1263915,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3067,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 72558648.29,
+ "valorAcumuladoConcurso_0_5": 1888900.78,
+ "valorAcumuladoProximoConcurso": 7593810.12,
+ "valorArrecadado": 42506532.0,
+ "valorEstimadoProximoConcurso": 12500000.0
+}

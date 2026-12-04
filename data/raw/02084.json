@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2084,
+ "concursoEspecial": false,
+ "data": "17/11/2020",
+ "dataProximoConcurso": "18/11/2020",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "19",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "04",
+  "14",
+  "11",
+  "16",
+  "24",
+  "15",
+  "10",
+  "19",
+  "05",
+  "22",
+  "03",
+  "06",
+  "01",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ERECHIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1315420.33
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 207,
+   "valorPremio": 1903.47
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7762,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 95887,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 516881,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2085,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 18703340.93,
+ "valorAcumuladoConcurso_0_5": 993809.74,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15613027.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

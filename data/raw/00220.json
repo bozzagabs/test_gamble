@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 220,
+ "concursoEspecial": false,
+ "data": "17/05/2007",
+ "dataProximoConcurso": "21/05/2007",
+ "dezenas": [
+  "05",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "16",
+  "05",
+  "25",
+  "13",
+  "23",
+  "24",
+  "10",
+  "20",
+  "18",
+  "14",
+  "09",
+  "15",
+  "12",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Santa Cruz, RN",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "ACUMULOU!!! Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 21/05/2007: R$2.500.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 275,
+   "valorPremio": 1847.51
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12225,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 180556,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 912407,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 221,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1185483.63,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 2500000.0
+}

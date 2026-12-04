@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 2605,
+ "concursoEspecial": false,
+ "data": "22/08/2022",
+ "dataProximoConcurso": "23/08/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "07",
+  "09",
+  "11",
+  "12",
+  "15",
+  "16",
+  "19",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "23",
+  "22",
+  "02",
+  "11",
+  "05",
+  "12",
+  "16",
+  "07",
+  "01",
+  "19",
+  "15",
+  "24",
+  "21",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MANAUS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AM"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "POUSO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MAFRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 859989.56
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 618,
+   "valorPremio": 990.31
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20777,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 222910,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1100004,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2606,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 109769276.12,
+ "valorAcumuladoConcurso_0_5": 1091190.5,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 29887750.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1574,
+ "concursoEspecial": false,
+ "data": "18/10/2017",
+ "dataProximoConcurso": "20/10/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "06",
+  "12",
+  "01",
+  "03",
+  "15",
+  "21",
+  "17",
+  "14",
+  "05",
+  "02",
+  "10",
+  "11",
+  "22",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ASSIS CHATEAUBRIAND, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "VILA VELHA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CANOAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "LAGARTO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 649515.16
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 449,
+   "valorPremio": 1335.31
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15503,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 184478,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1006630,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1575,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 7930198.21,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23287402.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

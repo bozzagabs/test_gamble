@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 3115,
+ "concursoEspecial": false,
+ "data": "28/05/2024",
+ "dataProximoConcurso": "29/05/2024",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "09",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "18",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "03",
+  "12",
+  "25",
+  "18",
+  "11",
+  "06",
+  "01",
+  "15",
+  "22",
+  "20",
+  "24",
+  "16",
+  "09",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CORONEL FABRICIANO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VIDEIRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 6,
+   "valorPremio": 194091.87
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 608,
+   "valorPremio": 573.73
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16616,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 117868,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 533426,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3116,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 92953937.44,
+ "valorAcumuladoConcurso_0_5": 1104683.91,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17985582.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2647,
+ "concursoEspecial": false,
+ "data": "25/10/2022",
+ "dataProximoConcurso": "26/10/2022",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "05",
+  "17",
+  "04",
+  "01",
+  "09",
+  "03",
+  "13",
+  "19",
+  "24",
+  "22",
+  "10",
+  "18",
+  "06",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "APARECIDA DE GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 659509.48
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 286,
+   "valorPremio": 1381.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7870,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 100026,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 573559,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2648,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 14073039.21,
+ "valorAcumuladoConcurso_0_5": 1681775.11,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16387587.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

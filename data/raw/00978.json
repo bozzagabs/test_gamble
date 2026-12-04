@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 978,
+ "concursoEspecial": false,
+ "data": "06/11/2013",
+ "dataProximoConcurso": "08/11/2013",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "18",
+  "04",
+  "11",
+  "15",
+  "03",
+  "16",
+  "07",
+  "14",
+  "05",
+  "09",
+  "25",
+  "12",
+  "08",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ARTUR NOGUEIRA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SANTARÉM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 850463.44
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 497,
+   "valorPremio": 1504.34
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18888,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 270691,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1285575,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 979,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 10029149.79,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19404726.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

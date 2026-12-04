@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 343,
+ "concursoEspecial": false,
+ "data": "24/07/2008",
+ "dataProximoConcurso": "28/07/2008",
+ "dezenas": [
+  "03",
+  "05",
+  "06",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "15",
+  "11",
+  "25",
+  "06",
+  "08",
+  "18",
+  "12",
+  "13",
+  "16",
+  "14",
+  "19",
+  "22",
+  "03",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MARECHAL CÂNDIDO RONDON, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhador de 15 acertos: Rio de Janeiro/RJ.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1130781.71
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 377,
+   "valorPremio": 1285.47
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16379,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 212523,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1239600,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 344,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

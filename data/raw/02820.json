@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2820,
+ "concursoEspecial": false,
+ "data": "24/05/2023",
+ "dataProximoConcurso": "25/05/2023",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "05",
+  "12",
+  "06",
+  "21",
+  "25",
+  "10",
+  "09",
+  "14",
+  "23",
+  "20",
+  "19",
+  "18",
+  "17",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 4,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FLORIANOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CARAPICUIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 6,
+   "valorPremio": 1117698.36
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 517,
+   "valorPremio": 1635.63
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17803,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 214594,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1142248,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2821,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 83267597.07,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 37987335.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

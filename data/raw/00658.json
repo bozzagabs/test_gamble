@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 658,
+ "concursoEspecial": false,
+ "data": "04/08/2011",
+ "dataProximoConcurso": "08/08/2011",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "17",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "04",
+  "17",
+  "07",
+  "23",
+  "24",
+  "14",
+  "25",
+  "09",
+  "21",
+  "11",
+  "15",
+  "01",
+  "05",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em POUSO ALEGRE, MG",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 494,
+   "valorPremio": 1608.7
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20320,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 268288,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1405228,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 659,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1854288.48,
+ "valorArrecadado": 20202058.75,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

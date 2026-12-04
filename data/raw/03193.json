@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3193,
+ "concursoEspecial": false,
+ "data": "12/09/2024",
+ "dataProximoConcurso": "13/09/2024",
+ "dezenas": [
+  "02",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "18",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "13",
+  "24",
+  "07",
+  "02",
+  "12",
+  "10",
+  "18",
+  "20",
+  "25",
+  "23",
+  "06",
+  "11",
+  "04",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1299330.36
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 239,
+   "valorPremio": 1628.45
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9428,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 115083,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 576912,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3194,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 1021158.98,
+ "valorAcumuladoConcurso_0_5": 680772.61,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18729312.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

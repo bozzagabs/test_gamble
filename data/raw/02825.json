@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2825,
+ "concursoEspecial": false,
+ "data": "30/05/2023",
+ "dataProximoConcurso": "31/05/2023",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "09",
+  "14",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "08",
+  "03",
+  "24",
+  "18",
+  "21",
+  "02",
+  "09",
+  "22",
+  "06",
+  "04",
+  "17",
+  "25",
+  "07",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CIANORTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1522602.3
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 175,
+   "valorPremio": 1824.32
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6470,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 86514,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 494428,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2826,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 85326975.21,
+ "valorAcumuladoConcurso_0_5": 1372918.71,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17778861.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

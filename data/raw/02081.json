@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2081,
+ "concursoEspecial": false,
+ "data": "13/11/2020",
+ "dataProximoConcurso": "14/11/2020",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "07",
+  "10",
+  "20",
+  "09",
+  "02",
+  "11",
+  "16",
+  "18",
+  "21",
+  "15",
+  "05",
+  "17",
+  "19",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SORRISO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1801360.52
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 298,
+   "valorPremio": 1810.66
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9615,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 121239,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 659258,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2082,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 17648439.3,
+ "valorAcumuladoConcurso_0_5": 290542.02,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20529770.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

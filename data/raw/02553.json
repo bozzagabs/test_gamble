@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 2553,
+ "concursoEspecial": false,
+ "data": "22/06/2022",
+ "dataProximoConcurso": "23/06/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "07",
+  "08",
+  "09",
+  "11",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "25",
+  "04",
+  "19",
+  "07",
+  "14",
+  "18",
+  "13",
+  "08",
+  "21",
+  "02",
+  "17",
+  "05",
+  "09",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MANAUS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AM"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "POCOS DE CALDAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAXIAS DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 3,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 7,
+   "valorPremio": 167492.48
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 492,
+   "valorPremio": 713.8
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13713,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 142194,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 685117,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2554,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 89830937.4,
+ "valorAcumuladoConcurso_0_5": 634472.65,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18204940.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

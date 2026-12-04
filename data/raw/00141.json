@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 141,
+ "concursoEspecial": false,
+ "data": "05/06/2006",
+ "dataProximoConcurso": "12/06/2006",
+ "dezenas": [
+  "01",
+  "03",
+  "07",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "12",
+  "19",
+  "03",
+  "08",
+  "17",
+  "13",
+  "01",
+  "25",
+  "20",
+  "10",
+  "16",
+  "09",
+  "24",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Gama, DF",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 ACERTOS) para o próximo concurso, a ser realizado em 12/06/2006: R$1.500.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 793662.96
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 471,
+   "valorPremio": 1444.34
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17588,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 247734,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1532701,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 142,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

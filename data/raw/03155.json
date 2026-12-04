@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3155,
+ "concursoEspecial": false,
+ "data": "15/07/2024",
+ "dataProximoConcurso": "16/07/2024",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "13",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "21",
+  "07",
+  "04",
+  "10",
+  "06",
+  "01",
+  "19",
+  "18",
+  "15",
+  "13",
+  "08",
+  "11",
+  "05",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RAUL SOARES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1420893.15
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 289,
+   "valorPremio": 1472.7
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10268,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 121635,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 540106,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3156,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 109572097.59,
+ "valorAcumuladoConcurso_0_5": 1073449.16,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19105521.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

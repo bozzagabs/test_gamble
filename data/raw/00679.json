@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 679,
+ "concursoEspecial": false,
+ "data": "17/10/2011",
+ "dataProximoConcurso": "20/10/2011",
+ "dezenas": [
+  "02",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "11",
+  "10",
+  "17",
+  "15",
+  "14",
+  "20",
+  "02",
+  "21",
+  "13",
+  "19",
+  "08",
+  "12",
+  "07",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em BRASÍLIA, DF",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TUMIRITINGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CASCAVEL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BAURU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 596431.89
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 527,
+   "valorPremio": 1455.11
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22138,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 299828,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1562572,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 680,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21204228.75,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

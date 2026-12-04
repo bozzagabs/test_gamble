@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1273,
+ "concursoEspecial": false,
+ "data": "19/10/2015",
+ "dataProximoConcurso": "21/10/2015",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "18",
+  "22",
+  "08",
+  "13",
+  "03",
+  "06",
+  "24",
+  "05",
+  "15",
+  "14",
+  "11",
+  "12",
+  "20",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório 512 norte em BRASÍLIA, DF",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "Montes Claros",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UBERLÂNDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 770928.17
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 404,
+   "valorPremio": 1677.57
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14558,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 182126,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 916304,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1274,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 7560184.3,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19996028.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

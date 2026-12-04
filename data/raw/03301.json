@@ -1,0 +1,136 @@
+{
+ "acumulou": false,
+ "concurso": 3301,
+ "concursoEspecial": false,
+ "data": "23/01/2025",
+ "dataProximoConcurso": "24/01/2025",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "14",
+  "15",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "20",
+  "22",
+  "05",
+  "10",
+  "14",
+  "24",
+  "11",
+  "25",
+  "03",
+  "15",
+  "04",
+  "08",
+  "19",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 3,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MANAUS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AM"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO MOURAO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JUNDIAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UBATUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 8,
+   "valorPremio": 147598.66
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 536,
+   "valorPremio": 659.87
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13315,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 136987,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 645263,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3302,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 49710330.95,
+ "valorAcumuladoConcurso_0_5": 190449.89,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19720449.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

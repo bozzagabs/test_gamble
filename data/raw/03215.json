@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3215,
+ "concursoEspecial": false,
+ "data": "08/10/2024",
+ "dataProximoConcurso": "09/10/2024",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "20",
+  "07",
+  "13",
+  "10",
+  "04",
+  "24",
+  "14",
+  "05",
+  "16",
+  "22",
+  "17",
+  "15",
+  "11",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JI-PARANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 867441.09
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 206,
+   "valorPremio": 1765.85
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9780,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 104284,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 556248,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3216,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 10251088.68,
+ "valorAcumuladoConcurso_0_5": 1365834.64,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20483784.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

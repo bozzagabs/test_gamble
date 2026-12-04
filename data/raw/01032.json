@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1032,
+ "concursoEspecial": false,
+ "data": "19/03/2014",
+ "dataProximoConcurso": "21/03/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "20",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "04",
+  "02",
+  "06",
+  "03",
+  "10",
+  "20",
+  "11",
+  "08",
+  "17",
+  "16",
+  "13",
+  "18",
+  "14",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em INDAIAL, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1362548.79
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 651,
+   "valorPremio": 920.0
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22781,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 284856,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1457907,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 1033,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 29857285.24,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18965438.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

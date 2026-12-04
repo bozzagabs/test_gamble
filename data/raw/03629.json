@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3629,
+ "concursoEspecial": false,
+ "data": "06/03/2026",
+ "dataProximoConcurso": "07/03/2026",
+ "dezenas": [
+  "01",
+  "04",
+  "07",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "01",
+  "21",
+  "07",
+  "16",
+  "13",
+  "14",
+  "22",
+  "15",
+  "23",
+  "17",
+  "25",
+  "19",
+  "24",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JAGUARE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 665977.43
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 254,
+   "valorPremio": 2356.13
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8120,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 107650,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 567454,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3630,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 77224017.64,
+ "valorAcumuladoConcurso_0_5": 3309899.99,
+ "valorAcumuladoProximoConcurso": 3309899.99,
+ "valorArrecadado": 23674374.5,
+ "valorEstimadoProximoConcurso": 8500000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3133,
+ "concursoEspecial": false,
+ "data": "19/06/2024",
+ "dataProximoConcurso": "20/06/2024",
+ "dezenas": [
+  "02",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "14",
+  "05",
+  "02",
+  "22",
+  "25",
+  "24",
+  "15",
+  "20",
+  "17",
+  "09",
+  "11",
+  "06",
+  "19",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARAGUAINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 663700.48
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 445,
+   "valorPremio": 893.5
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12317,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 115260,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 554074,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3134,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 101315373.55,
+ "valorAcumuladoConcurso_0_5": 678170.79,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18767247.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

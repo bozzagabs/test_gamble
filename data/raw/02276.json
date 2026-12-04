@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2276,
+ "concursoEspecial": false,
+ "data": "08/07/2021",
+ "dataProximoConcurso": "09/07/2021",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "07",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "16",
+  "20",
+  "14",
+  "17",
+  "07",
+  "01",
+  "21",
+  "05",
+  "18",
+  "12",
+  "13",
+  "04",
+  "15",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SINOP",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TACIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1877240.2
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 372,
+   "valorPremio": 1717.74
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20187,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 152880,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 833577,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2277,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 87309296.17,
+ "valorAcumuladoConcurso_0_5": 1546521.23,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 25644202.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

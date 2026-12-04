@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3284,
+ "concursoEspecial": false,
+ "data": "03/01/2025",
+ "dataProximoConcurso": "04/01/2025",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "21",
+  "05",
+  "04",
+  "08",
+  "17",
+  "06",
+  "16",
+  "14",
+  "19",
+  "18",
+  "03",
+  "25",
+  "24",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO ESTRELA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASIL NOVO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1165538.53
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 180,
+   "valorPremio": 2715.42
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7177,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 104700,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 629600,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3285,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 41368564.15,
+ "valorAcumuladoConcurso_0_5": 1494856.56,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24253152.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

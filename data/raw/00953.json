@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 953,
+ "concursoEspecial": false,
+ "data": "09/09/2013",
+ "dataProximoConcurso": "11/09/2013",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "09",
+  "13",
+  "12",
+  "21",
+  "16",
+  "10",
+  "07",
+  "24",
+  "15",
+  "14",
+  "18",
+  "05",
+  "02",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em NOVA ODESSA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO LOURENÇO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ÁLVARES MACHADO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 441240.97
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 529,
+   "valorPremio": 1099.91
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20127,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 219556,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1173802,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 954,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 305474.53,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16340968.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

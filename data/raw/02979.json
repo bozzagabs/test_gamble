@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 2979,
+ "concursoEspecial": false,
+ "data": "14/12/2023",
+ "dataProximoConcurso": "15/12/2023",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "13",
+  "10",
+  "05",
+  "22",
+  "11",
+  "08",
+  "09",
+  "04",
+  "02",
+  "25",
+  "20",
+  "24",
+  "06",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RECIFE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CORUMBATAI DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MONTENEGRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 259059.96
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 454,
+   "valorPremio": 683.68
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12439,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 129196,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 568306,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2980,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 34164577.23,
+ "valorAcumuladoConcurso_0_5": 2942079.85,
+ "valorAcumuladoProximoConcurso": 2942079.85,
+ "valorArrecadado": 17810859.0,
+ "valorEstimadoProximoConcurso": 6000000.0
+}

@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1900,
+ "concursoEspecial": false,
+ "data": "06/12/2019",
+ "dataProximoConcurso": "09/12/2019",
+ "dezenas": [
+  "01",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "10",
+  "18",
+  "17",
+  "05",
+  "11",
+  "06",
+  "22",
+  "07",
+  "12",
+  "25",
+  "08",
+  "16",
+  "01",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "VITORIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SORRISO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ANGRA DOS REIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 1691737.38
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 429,
+   "valorPremio": 3002.45
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17427,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 241755,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1436956,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 1901,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 21840306.75,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 44379185.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3750,
+ "concursoEspecial": false,
+ "data": "31/07/2026",
+ "dataProximoConcurso": "01/08/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "07",
+  "11",
+  "12",
+  "13",
+  "15",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "25",
+  "02",
+  "05",
+  "15",
+  "18",
+  "13",
+  "06",
+  "07",
+  "22",
+  "24",
+  "11",
+  "12",
+  "01",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BALNEARIO CAMBORIU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 2417456.47
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 549,
+   "valorPremio": 1656.55
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17526,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 208331,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1114183,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3751,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 140726206.58,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 41847613.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

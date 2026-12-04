@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1343,
+ "concursoEspecial": false,
+ "data": "01/04/2016",
+ "dataProximoConcurso": "04/04/2016",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "15",
+  "10",
+  "16",
+  "13",
+  "17",
+  "23",
+  "09",
+  "19",
+  "11",
+  "14",
+  "04",
+  "24",
+  "21",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Caixa Loterias em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO BERNARDO DO CAMPO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 833864.22
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 694,
+   "valorPremio": 1056.29
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18630,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 194539,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 989795,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1344,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 35158884.61,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22038264.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

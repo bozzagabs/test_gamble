@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1195,
+ "concursoEspecial": false,
+ "data": "13/04/2015",
+ "dataProximoConcurso": "15/04/2015",
+ "dezenas": [
+  "01",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "05",
+  "12",
+  "11",
+  "17",
+  "01",
+  "22",
+  "20",
+  "15",
+  "06",
+  "19",
+  "14",
+  "25",
+  "18",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESTÚDIO DE TV em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "Curitiba",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1032629.25
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 348,
+   "valorPremio": 1826.05
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14838,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 198939,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1148531,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1196,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 38577672.08,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21356226.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

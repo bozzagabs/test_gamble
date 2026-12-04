@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1091,
+ "concursoEspecial": false,
+ "data": "06/08/2014",
+ "dataProximoConcurso": "08/08/2014",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "07",
+  "06",
+  "25",
+  "16",
+  "04",
+  "23",
+  "24",
+  "13",
+  "20",
+  "14",
+  "10",
+  "09",
+  "02",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em URUSSANGA, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1741767.42
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 515,
+   "valorPremio": 1486.62
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19097,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 242520,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1260300,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1092,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 52825329.23,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21241977.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

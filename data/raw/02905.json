@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2905,
+ "concursoEspecial": false,
+ "data": "15/09/2023",
+ "dataProximoConcurso": "16/09/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "20",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "13",
+  "20",
+  "04",
+  "10",
+  "06",
+  "02",
+  "23",
+  "24",
+  "01",
+  "11",
+  "03",
+  "16",
+  "09",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CACHOEIRO DE ITAPEMIRIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TEUTONIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 846482.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 248,
+   "valorPremio": 2044.79
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8893,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 110984,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 575247,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2906,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 2054943.85,
+ "valorAcumuladoConcurso_0_5": 1369962.52,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20648031.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

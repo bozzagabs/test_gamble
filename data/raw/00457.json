@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 457,
+ "concursoEspecial": false,
+ "data": "31/08/2009",
+ "dataProximoConcurso": "03/09/2009",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "19",
+  "25",
+  "04",
+  "21",
+  "13",
+  "23",
+  "22",
+  "14",
+  "16",
+  "11",
+  "18",
+  "05",
+  "01",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em BRASÍLIA, DF",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO SEBASTIÃO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1741731.78
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 407,
+   "valorPremio": 1834.05
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17580,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 298630,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1634482,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 458,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18614264.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

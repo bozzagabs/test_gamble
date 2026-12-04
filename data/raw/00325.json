@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 325,
+ "concursoEspecial": false,
+ "data": "23/05/2008",
+ "dataProximoConcurso": "26/05/2008",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "10",
+  "14",
+  "15",
+  "19",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "10",
+  "22",
+  "20",
+  "23",
+  "05",
+  "04",
+  "06",
+  "02",
+  "14",
+  "24",
+  "19",
+  "07",
+  "15",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PATOS DE MINAS, MG",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 256,
+   "valorPremio": 2041.78
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10643,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 149581,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 880526,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 326,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1219620.39,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 2500000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1556,
+ "concursoEspecial": false,
+ "data": "28/08/2017",
+ "dataProximoConcurso": "06/09/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "08",
+  "12",
+  "15",
+  "16",
+  "17",
+  "19",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "15",
+  "19",
+  "06",
+  "08",
+  "23",
+  "16",
+  "12",
+  "21",
+  "05",
+  "17",
+  "02",
+  "25",
+  "03",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JOÃO PESSOA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PB"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "\u001aA CAIXA informa que as apostas para a Lotofácil da Independência, concurso 1557 da Lotofácil, encerram-se às 19h do dia 06/09. O sorteio será realizado no Caminhão da Sorte, no Parque da Independência, em São Paulo/SP, a partir das 9h do dia 07/09\u001a.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 962407.97
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 352,
+   "valorPremio": 1682.53
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14066,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 163895,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 859129,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1557,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 59400417.96,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21359894.0,
+ "valorEstimadoProximoConcurso": 80000000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1482,
+ "concursoEspecial": false,
+ "data": "06/03/2017",
+ "dataProximoConcurso": "08/03/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "19",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "23",
+  "07",
+  "02",
+  "09",
+  "08",
+  "11",
+  "24",
+  "01",
+  "04",
+  "15",
+  "10",
+  "19",
+  "05",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Caixa Loterias em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MISSAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CANOAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 838156.95
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 321,
+   "valorPremio": 1606.82
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13539,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 207626,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 973255,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1483,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 31128980.99,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21935806.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

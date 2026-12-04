@@ -1,0 +1,136 @@
+{
+ "acumulou": false,
+ "concurso": 3567,
+ "concursoEspecial": false,
+ "data": "19/12/2025",
+ "dataProximoConcurso": "20/12/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "18",
+  "19",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "02",
+  "18",
+  "25",
+  "04",
+  "09",
+  "20",
+  "08",
+  "19",
+  "12",
+  "14",
+  "10",
+  "24",
+  "15",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAPIPOCA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "COXIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JOAO PESSOA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PB"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JOINVILLE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 6,
+   "valorPremio": 711327.92
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 586,
+   "valorPremio": 1380.66
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16198,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 179568,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 926569,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3568,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 43604152.67,
+ "valorAcumuladoConcurso_0_5": 2152138.94,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 36059576.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

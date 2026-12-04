@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 604,
+ "concursoEspecial": false,
+ "data": "27/01/2011",
+ "dataProximoConcurso": "31/01/2011",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "07",
+  "09",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "01",
+  "07",
+  "25",
+  "09",
+  "12",
+  "13",
+  "18",
+  "14",
+  "02",
+  "24",
+  "22",
+  "06",
+  "19",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ITAPEMA, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CABECEIRAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Teresina",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MONTE NEGRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 549733.2
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 506,
+   "valorPremio": 1396.84
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18012,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 211005,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1136698,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 605,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17009950.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

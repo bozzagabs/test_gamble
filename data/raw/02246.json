@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2246,
+ "concursoEspecial": false,
+ "data": "02/06/2021",
+ "dataProximoConcurso": "04/06/2021",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "20",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "02",
+  "05",
+  "03",
+  "07",
+  "14",
+  "18",
+  "20",
+  "25",
+  "12",
+  "15",
+  "13",
+  "08",
+  "11",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SETE LAGOAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1248427.85
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 239,
+   "valorPremio": 1564.65
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9890,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 147990,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 720936,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2247,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 76655737.18,
+ "valorAcumuladoConcurso_0_5": 1340010.92,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18935160.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

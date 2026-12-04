@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 260,
+ "concursoEspecial": false,
+ "data": "04/10/2007",
+ "dataProximoConcurso": "08/10/2007",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "13",
+  "14",
+  "18",
+  "19",
+  "20",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "11",
+  "05",
+  "19",
+  "07",
+  "20",
+  "09",
+  "18",
+  "14",
+  "03",
+  "13",
+  "08",
+  "01",
+  "06",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em RIBEIRÃO PRETO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhador de 15 acertos: Corumbá/MS.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 3407439.83
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 422,
+   "valorPremio": 1740.58
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19243,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 268373,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1601008,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 261,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

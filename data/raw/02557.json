@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 2557,
+ "concursoEspecial": false,
+ "data": "27/06/2022",
+ "dataProximoConcurso": "28/06/2022",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "17",
+  "18",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "05",
+  "02",
+  "17",
+  "07",
+  "22",
+  "21",
+  "09",
+  "03",
+  "08",
+  "11",
+  "12",
+  "06",
+  "10",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 261,
+   "valorPremio": 1649.5
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8230,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 101677,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 563673,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2558,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 91075444.01,
+ "valorAcumuladoConcurso_0_5": 1464143.67,
+ "valorAcumuladoProximoConcurso": 1437279.13,
+ "valorArrecadado": 16960987.5,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

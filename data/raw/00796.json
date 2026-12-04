@@ -1,0 +1,136 @@
+{
+ "acumulou": false,
+ "concurso": 796,
+ "concursoEspecial": false,
+ "data": "24/08/2012",
+ "dataProximoConcurso": "27/08/2012",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "14",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "24",
+  "11",
+  "14",
+  "06",
+  "21",
+  "08",
+  "04",
+  "10",
+  "20",
+  "02",
+  "16",
+  "07",
+  "17",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MACEIÓ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AL"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELÉM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "PONTA GROSSA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RESENDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JARAGUÁ DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GURUPI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV. VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 28.067.639,66.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 7,
+   "valorPremio": 225065.01
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 435,
+   "valorPremio": 1591.97
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17298,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 210837,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1137376,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 797,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17211578.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

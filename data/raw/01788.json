@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1788,
+ "concursoEspecial": false,
+ "data": "15/03/2019",
+ "dataProximoConcurso": "18/03/2019",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "06",
+  "02",
+  "19",
+  "18",
+  "11",
+  "15",
+  "13",
+  "09",
+  "17",
+  "14",
+  "23",
+  "20",
+  "07",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ITUPEVA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2217682.7
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 396,
+   "valorPremio": 1723.15
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15992,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 215879,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1227122,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1789,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 37157221.3,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 27288544.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

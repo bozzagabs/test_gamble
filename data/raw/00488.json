@@ -1,0 +1,136 @@
+{
+ "acumulou": false,
+ "concurso": 488,
+ "concursoEspecial": false,
+ "data": "17/12/2009",
+ "dataProximoConcurso": "21/12/2009",
+ "dezenas": [
+  "05",
+  "06",
+  "07",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "07",
+  "05",
+  "13",
+  "24",
+  "14",
+  "06",
+  "20",
+  "17",
+  "15",
+  "25",
+  "22",
+  "18",
+  "12",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PRUDENTÓPOLIS, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "LAURO DE FREITAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO VERDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MARABÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO GERALDO DO ARAGUAIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO MANUEL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 6,
+   "valorPremio": 240000.26
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 456,
+   "valorPremio": 1353.38
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18355,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 219517,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1184568,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 489,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16418361.25,
+ "valorEstimadoProximoConcurso": 1400000.0
+}

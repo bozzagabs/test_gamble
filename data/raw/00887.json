@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 887,
+ "concursoEspecial": false,
+ "data": "01/04/2013",
+ "dataProximoConcurso": "03/04/2013",
+ "dezenas": [
+  "01",
+  "06",
+  "08",
+  "10",
+  "11",
+  "12",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "10",
+  "08",
+  "06",
+  "01",
+  "21",
+  "25",
+  "19",
+  "11",
+  "12",
+  "24",
+  "18",
+  "17",
+  "23",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Sorteio realizado em estúdio de TV.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 298,
+   "valorPremio": 1326.42
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12875,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 179140,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1041375,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 888,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 30242528.68,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1284636.43,
+ "valorArrecadado": 14728711.25,
+ "valorEstimadoProximoConcurso": 3500000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2853,
+ "concursoEspecial": false,
+ "data": "03/07/2023",
+ "dataProximoConcurso": "04/07/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "24",
+  "14",
+  "04",
+  "03",
+  "02",
+  "01",
+  "11",
+  "05",
+  "22",
+  "17",
+  "13",
+  "12",
+  "21",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FRUTAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIBEIRAO PRETO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 823095.45
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 316,
+   "valorPremio": 1560.43
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14372,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 113923,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 625680,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2854,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 98133646.15,
+ "valorAcumuladoConcurso_0_5": 730620.56,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21557976.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1696,
+ "concursoEspecial": false,
+ "data": "01/08/2018",
+ "dataProximoConcurso": "03/08/2018",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "12",
+  "18",
+  "17",
+  "10",
+  "16",
+  "04",
+  "05",
+  "19",
+  "24",
+  "07",
+  "02",
+  "13",
+  "14",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CATALÃO, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "PONTE NOVA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "RIBEIRÃO DAS NEVES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA ROSA DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 351511.25
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 733,
+   "valorPremio": 843.16
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20917,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 226800,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1056340,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1697,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 63558004.77,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22026452.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

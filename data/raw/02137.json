@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2137,
+ "concursoEspecial": false,
+ "data": "20/01/2021",
+ "dataProximoConcurso": "21/01/2021",
+ "dezenas": [
+  "02",
+  "06",
+  "07",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "19",
+  "16",
+  "17",
+  "18",
+  "23",
+  "21",
+  "06",
+  "13",
+  "07",
+  "12",
+  "09",
+  "02",
+  "11",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PINHAIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 3341828.36
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 273,
+   "valorPremio": 1619.33
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10241,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 143386,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 797082,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2138,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 37788859.06,
+ "valorAcumuladoConcurso_0_5": 1853121.53,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24298225.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2739,
+ "concursoEspecial": false,
+ "data": "13/02/2023",
+ "dataProximoConcurso": "14/02/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "11",
+  "13",
+  "15",
+  "16",
+  "18",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "16",
+  "23",
+  "11",
+  "05",
+  "01",
+  "07",
+  "13",
+  "03",
+  "22",
+  "04",
+  "18",
+  "25",
+  "06",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "IMPERATRIZ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1653124.27
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 277,
+   "valorPremio": 1787.63
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10002,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 129479,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 727563,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2740,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 49671552.12,
+ "valorAcumuladoConcurso_0_5": 2352563.14,
+ "valorAcumuladoProximoConcurso": 2352563.14,
+ "valorArrecadado": 20742092.5,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

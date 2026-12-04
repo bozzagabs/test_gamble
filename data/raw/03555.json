@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3555,
+ "concursoEspecial": false,
+ "data": "05/12/2025",
+ "dataProximoConcurso": "06/12/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "07",
+  "08",
+  "10",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "14",
+  "15",
+  "03",
+  "01",
+  "07",
+  "13",
+  "20",
+  "23",
+  "18",
+  "19",
+  "04",
+  "10",
+  "02",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "XANXERE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VINHEDO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 862405.46
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 404,
+   "valorPremio": 1278.83
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10865,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 116861,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 599472,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3556,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 37911617.1,
+ "valorAcumuladoConcurso_0_5": 1543860.76,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23262963.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

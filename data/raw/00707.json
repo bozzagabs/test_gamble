@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 707,
+ "concursoEspecial": false,
+ "data": "23/01/2012",
+ "dataProximoConcurso": "26/01/2012",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "08",
+  "11",
+  "20",
+  "16",
+  "07",
+  "03",
+  "24",
+  "17",
+  "12",
+  "21",
+  "15",
+  "14",
+  "04",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO NOVO DO PARECIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 798815.02
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 633,
+   "valorPremio": 1622.51
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 37271,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 213418,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1187296,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 708,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21335996.25,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

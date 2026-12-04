@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 493,
+ "concursoEspecial": false,
+ "data": "04/01/2010",
+ "dataProximoConcurso": "07/01/2010",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "13",
+  "25",
+  "15",
+  "17",
+  "12",
+  "01",
+  "05",
+  "14",
+  "18",
+  "07",
+  "04",
+  "21",
+  "10",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PENEDO, AL",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAXAMBÚ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1153381.96
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 522,
+   "valorPremio": 1352.78
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16064,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 182362,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 960295,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 494,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 13328721.25,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

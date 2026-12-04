@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 616,
+ "concursoEspecial": false,
+ "data": "10/03/2011",
+ "dataProximoConcurso": "14/03/2011",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "09",
+  "10",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "06",
+  "16",
+  "15",
+  "01",
+  "22",
+  "02",
+  "25",
+  "21",
+  "18",
+  "10",
+  "17",
+  "24",
+  "12",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PORANGATU, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RECIFE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SARANDI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1419332.3
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 343,
+   "valorPremio": 2452.66
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15129,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 207683,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1239087,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 617,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18926433.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

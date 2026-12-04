@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3028,
+ "concursoEspecial": false,
+ "data": "14/02/2024",
+ "dataProximoConcurso": "15/02/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "10",
+  "11",
+  "15",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "24",
+  "18",
+  "25",
+  "10",
+  "04",
+  "17",
+  "11",
+  "06",
+  "03",
+  "15",
+  "22",
+  "21",
+  "19",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TABOAO DA SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 4279935.92
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 362,
+   "valorPremio": 1720.77
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12997,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 174232,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 947838,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3029,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 55958558.0,
+ "valorAcumuladoConcurso_0_5": 2484725.63,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 34631994.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

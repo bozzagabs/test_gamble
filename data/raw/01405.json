@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1405,
+ "concursoEspecial": false,
+ "data": "24/08/2016",
+ "dataProximoConcurso": "26/08/2016",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "07",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "09",
+  "20",
+  "11",
+  "18",
+  "23",
+  "14",
+  "19",
+  "04",
+  "02",
+  "10",
+  "15",
+  "16",
+  "03",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em IPU, CE",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FREI INOCENCIO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMBÉ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 946197.34
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 670,
+   "valorPremio": 1437.81
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19218,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 212074,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1121207,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1406,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 60570387.9,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 26257542.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

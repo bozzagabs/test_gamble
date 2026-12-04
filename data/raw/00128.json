@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 128,
+ "concursoEspecial": false,
+ "data": "06/03/2006",
+ "dataProximoConcurso": "13/03/2006",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "02",
+  "14",
+  "21",
+  "03",
+  "23",
+  "06",
+  "15",
+  "13",
+  "11",
+  "04",
+  "16",
+  "19",
+  "25",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Diadema, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AM"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 13/03/2006: R$1.600.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 830452.68
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 422,
+   "valorPremio": 1686.77
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18165,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 257399,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1512543,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 129,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

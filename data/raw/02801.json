@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2801,
+ "concursoEspecial": false,
+ "data": "02/05/2023",
+ "dataProximoConcurso": "03/05/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "07",
+  "09",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "25",
+  "09",
+  "20",
+  "24",
+  "07",
+  "03",
+  "16",
+  "15",
+  "19",
+  "02",
+  "12",
+  "22",
+  "17",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CUIABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BALNEARIO PICARRAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 575687.41
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 215,
+   "valorPremio": 1684.31
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8172,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 108798,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 595062,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2802,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 74938361.18,
+ "valorAcumuladoConcurso_0_5": 278558.42,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20993112.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

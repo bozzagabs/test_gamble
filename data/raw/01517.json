@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1517,
+ "concursoEspecial": false,
+ "data": "29/05/2017",
+ "dataProximoConcurso": "31/05/2017",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "08",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "03",
+  "18",
+  "23",
+  "05",
+  "12",
+  "11",
+  "02",
+  "08",
+  "21",
+  "15",
+  "24",
+  "10",
+  "14",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO CAIXA LOTERIAS em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MACEIÓ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AL"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "APUCARANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOSÉ DO RIO PRETO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 276609.09
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 693,
+   "valorPremio": 701.79
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22740,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 216554,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1021799,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1518,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 44124915.95,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20083738.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

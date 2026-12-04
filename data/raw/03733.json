@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3733,
+ "concursoEspecial": false,
+ "data": "11/07/2026",
+ "dataProximoConcurso": "13/07/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "19",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "10",
+  "13",
+  "12",
+  "05",
+  "19",
+  "16",
+  "17",
+  "22",
+  "02",
+  "11",
+  "25",
+  "14",
+  "07",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SERINGUEIRAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 724525.32
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 411,
+   "valorPremio": 1056.07
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11988,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 125174,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 616316,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3734,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 130403031.89,
+ "valorAcumuladoConcurso_0_5": 759536.68,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22436753.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

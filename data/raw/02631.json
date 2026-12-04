@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2631,
+ "concursoEspecial": false,
+ "data": "05/10/2022",
+ "dataProximoConcurso": "06/10/2022",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "11",
+  "14",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "05",
+  "08",
+  "04",
+  "17",
+  "24",
+  "20",
+  "18",
+  "14",
+  "02",
+  "23",
+  "19",
+  "06",
+  "07",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1594868.13
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 262,
+   "valorPremio": 1823.37
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10075,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 119592,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 618336,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2632,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 8167835.36,
+ "valorAcumuladoConcurso_0_5": 257236.8,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18948757.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

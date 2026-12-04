@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1884,
+ "concursoEspecial": false,
+ "data": "30/10/2019",
+ "dataProximoConcurso": "01/11/2019",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "14",
+  "16",
+  "17",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "25",
+  "03",
+  "23",
+  "11",
+  "16",
+  "07",
+  "02",
+  "05",
+  "09",
+  "14",
+  "17",
+  "12",
+  "08",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CASCAVEL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1208882.32
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 399,
+   "valorPremio": 1864.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17382,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 193339,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1111715,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1885,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 12707849.39,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 26885768.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

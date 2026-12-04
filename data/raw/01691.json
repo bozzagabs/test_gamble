@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1691,
+ "concursoEspecial": false,
+ "data": "20/07/2018",
+ "dataProximoConcurso": "23/07/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "18",
+  "19"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "13",
+  "03",
+  "08",
+  "04",
+  "05",
+  "19",
+  "07",
+  "10",
+  "18",
+  "12",
+  "15",
+  "02",
+  "16",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em IPAMERI, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 907063.17
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 596,
+   "valorPremio": 1337.94
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16502,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 212166,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 977178,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1692,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 61642341.19,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22891200.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

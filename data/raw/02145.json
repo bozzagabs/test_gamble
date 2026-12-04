@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2145,
+ "concursoEspecial": false,
+ "data": "29/01/2021",
+ "dataProximoConcurso": "30/01/2021",
+ "dezenas": [
+  "02",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "07",
+  "14",
+  "08",
+  "17",
+  "13",
+  "20",
+  "24",
+  "02",
+  "15",
+  "05",
+  "23",
+  "25",
+  "12",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1351143.28
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 251,
+   "valorPremio": 1612.43
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10304,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 130805,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 706902,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2146,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 40865068.26,
+ "valorAcumuladoConcurso_0_5": 1352562.94,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18946697.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

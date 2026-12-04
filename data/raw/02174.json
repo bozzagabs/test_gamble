@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2174,
+ "concursoEspecial": false,
+ "data": "06/03/2021",
+ "dataProximoConcurso": "08/03/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "24",
+  "01",
+  "07",
+  "03",
+  "08",
+  "21",
+  "13",
+  "25",
+  "14",
+  "06",
+  "11",
+  "15",
+  "05",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "COXIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 3227458.28
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 198,
+   "valorPremio": 1666.32
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7555,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 102685,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 644857,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2175,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 51621396.67,
+ "valorAcumuladoConcurso_0_5": 1115463.61,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18605812.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

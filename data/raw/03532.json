@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3532,
+ "concursoEspecial": false,
+ "data": "06/11/2025",
+ "dataProximoConcurso": "07/11/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "25",
+  "03",
+  "07",
+  "14",
+  "04",
+  "12",
+  "17",
+  "11",
+  "23",
+  "08",
+  "05",
+  "02",
+  "15",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA RITA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PB"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NOSSA SENHORA DAS DORES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 398110.55
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 196,
+   "valorPremio": 1703.57
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7782,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 116828,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 545310,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3533,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 25801933.27,
+ "valorAcumuladoConcurso_0_5": 952795.62,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21453194.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

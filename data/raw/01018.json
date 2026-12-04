@@ -1,0 +1,168 @@
+{
+ "acumulou": false,
+ "concurso": 1018,
+ "concursoEspecial": false,
+ "data": "12/02/2014",
+ "dataProximoConcurso": "14/02/2014",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "17",
+  "02",
+  "19",
+  "18",
+  "07",
+  "05",
+  "10",
+  "08",
+  "16",
+  "14",
+  "22",
+  "12",
+  "24",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CRATO, CE",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ITAJUÍPE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MARACÁS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NOVA CANAÃ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BURITINÓPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PARANAÍBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "DOM ELISEU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MARILENA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NOVO HAMBURGO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARARAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 10,
+   "valorPremio": 140876.07
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1333,
+   "valorPremio": 464.54
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 32443,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 307032,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1422788,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 1019,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 24583398.65,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19522973.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

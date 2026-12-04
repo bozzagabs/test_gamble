@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3513,
+ "concursoEspecial": false,
+ "data": "15/10/2025",
+ "dataProximoConcurso": "16/10/2025",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "20",
+  "24",
+  "18",
+  "13",
+  "14",
+  "15",
+  "05",
+  "11",
+  "23",
+  "03",
+  "07",
+  "22",
+  "16",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MARINGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BAURU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 845791.82
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 222,
+   "valorPremio": 2282.41
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7857,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 96515,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 501100,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3514,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 15535624.62,
+ "valorAcumuladoConcurso_0_5": 797454.05,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20624716.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

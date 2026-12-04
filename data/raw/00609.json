@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 609,
+ "concursoEspecial": false,
+ "data": "14/02/2011",
+ "dataProximoConcurso": "17/02/2011",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "19",
+  "20",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "14",
+  "19",
+  "04",
+  "11",
+  "01",
+  "07",
+  "16",
+  "20",
+  "12",
+  "09",
+  "02",
+  "25",
+  "15",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAPÃO DA CANOA, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "VITÓRIA DA CONQUISTA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BETIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 786997.78
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 776,
+   "valorPremio": 1241.84
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 24054,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 258435,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1294077,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 610,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18265415.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

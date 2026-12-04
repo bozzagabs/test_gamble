@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1043,
+ "concursoEspecial": false,
+ "data": "14/04/2014",
+ "dataProximoConcurso": "16/04/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "17",
+  "18",
+  "19",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "25",
+  "07",
+  "17",
+  "14",
+  "12",
+  "18",
+  "11",
+  "01",
+  "02",
+  "09",
+  "19",
+  "08",
+  "24",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "UBERABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Sorteio realizado em Estúdio de TV.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1742177.9
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 721,
+   "valorPremio": 1062.12
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18286,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 219452,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1311274,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 1044,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 33993591.5,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19157536.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

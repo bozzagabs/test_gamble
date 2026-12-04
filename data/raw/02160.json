@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 2160,
+ "concursoEspecial": false,
+ "data": "18/02/2021",
+ "dataProximoConcurso": "19/02/2021",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "08",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "14",
+  "24",
+  "18",
+  "16",
+  "19",
+  "02",
+  "04",
+  "12",
+  "21",
+  "08",
+  "11",
+  "05",
+  "06",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UNAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARAPONGAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARAGUAINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PALMAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 6,
+   "valorPremio": 1190843.37
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 808,
+   "valorPremio": 958.65
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20992,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 222315,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1059739,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2161,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 46777659.43,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 32306975.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

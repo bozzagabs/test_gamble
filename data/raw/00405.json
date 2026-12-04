@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 405,
+ "concursoEspecial": false,
+ "data": "02/03/2009",
+ "dataProximoConcurso": "05/03/2009",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "16",
+  "25",
+  "05",
+  "07",
+  "24",
+  "06",
+  "11",
+  "08",
+  "04",
+  "19",
+  "22",
+  "14",
+  "13",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em BRASÍLIA, DF",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhadores de 15 acertos: Águas de Lindóia/SP, São Paulo/SP, Goiânia/GO e Palmeira/PR.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 394040.4
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 522,
+   "valorPremio": 1294.06
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17915,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 232083,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1337718,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 406,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

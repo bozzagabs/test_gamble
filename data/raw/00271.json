@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 271,
+ "concursoEspecial": false,
+ "data": "12/11/2007",
+ "dataProximoConcurso": "16/11/2007",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "08",
+  "11",
+  "12",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "11",
+  "05",
+  "16",
+  "24",
+  "20",
+  "25",
+  "06",
+  "04",
+  "12",
+  "08",
+  "01",
+  "21",
+  "02",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em BAGÉ, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 3,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhadores de 15 acertos: Rio Grande/RS (02) - Curitiba/PR - Osasco/SP - Campinas/SP - Franca/SP.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 6,
+   "valorPremio": 513005.15
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 449,
+   "valorPremio": 1834.26
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19649,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 247576,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1409801,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 272,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

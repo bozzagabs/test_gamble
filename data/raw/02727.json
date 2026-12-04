@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2727,
+ "concursoEspecial": false,
+ "data": "30/01/2023",
+ "dataProximoConcurso": "31/01/2023",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "20",
+  "11",
+  "02",
+  "12",
+  "23",
+  "17",
+  "18",
+  "04",
+  "10",
+  "16",
+  "03",
+  "19",
+  "08",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 3,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 393204.24
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 312,
+   "valorPremio": 1510.0
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10838,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 128849,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 672622,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2728,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 44640322.44,
+ "valorAcumuladoConcurso_0_5": 1626261.38,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19715230.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

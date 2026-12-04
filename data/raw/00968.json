@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 968,
+ "concursoEspecial": false,
+ "data": "14/10/2013",
+ "dataProximoConcurso": "16/10/2013",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "09",
+  "11",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "07",
+  "09",
+  "20",
+  "19",
+  "05",
+  "03",
+  "04",
+  "02",
+  "18",
+  "14",
+  "16",
+  "21",
+  "13",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "IBIÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURRAIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Sorteio realizado em Estúdio de TV.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 444090.24
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 563,
+   "valorPremio": 1040.16
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19553,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 237192,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1209535,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 969,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 6293755.63,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16770608.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

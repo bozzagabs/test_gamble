@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1942,
+ "concursoEspecial": false,
+ "data": "18/03/2020",
+ "dataProximoConcurso": "20/03/2020",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "18",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "24",
+  "18",
+  "25",
+  "15",
+  "20",
+  "03",
+  "02",
+  "10",
+  "13",
+  "12",
+  "07",
+  "11",
+  "04",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PONTA GROSSA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "AMERICANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 846566.03
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 418,
+   "valorPremio": 1780.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18295,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 218588,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1072421,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 1943,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 45346283.99,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 27050817.5,
+ "valorEstimadoProximoConcurso": 2500000.0
+}

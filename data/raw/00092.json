@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 92,
+ "concursoEspecial": false,
+ "data": "27/06/2005",
+ "dataProximoConcurso": "04/07/2005",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "06",
+  "08",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "06",
+  "04",
+  "01",
+  "08",
+  "15",
+  "02",
+  "19",
+  "14",
+  "13",
+  "12",
+  "18",
+  "21",
+  "24",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JAGUAQUARA, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso: R$1.300.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 290246.68
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 714,
+   "valorPremio": 871.09
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22604,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 257642,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1433995,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 93,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

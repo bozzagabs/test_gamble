@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1250,
+ "concursoEspecial": false,
+ "data": "19/08/2015",
+ "dataProximoConcurso": "21/08/2015",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "09",
+  "10",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "24",
+  "10",
+  "15",
+  "05",
+  "09",
+  "19",
+  "03",
+  "17",
+  "02",
+  "07",
+  "18",
+  "14",
+  "20",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em COLATINA, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TAPIRAÍ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VOLTA REDONDA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 493800.98
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 510,
+   "valorPremio": 1276.79
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19444,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 209582,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1002547,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1251,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 60716021.48,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21198858.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

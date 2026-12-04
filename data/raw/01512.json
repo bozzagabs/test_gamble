@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1512,
+ "concursoEspecial": false,
+ "data": "17/05/2017",
+ "dataProximoConcurso": "19/05/2017",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "19",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "21",
+  "22",
+  "16",
+  "17",
+  "15",
+  "13",
+  "12",
+  "19",
+  "02",
+  "06",
+  "04",
+  "24",
+  "10",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PONTES E LACERDA, MT",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2007937.94
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 447,
+   "valorPremio": 1382.16
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13578,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 159040,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 862389,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1513,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 42171371.44,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21699290.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 950,
+ "concursoEspecial": false,
+ "data": "28/08/2013",
+ "dataProximoConcurso": "30/08/2013",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "07",
+  "08",
+  "09",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "12",
+  "20",
+  "05",
+  "21",
+  "17",
+  "09",
+  "08",
+  "04",
+  "14",
+  "13",
+  "02",
+  "18",
+  "07",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PRESIDENTE VENCESLAU, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MARITUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOSÉ DOS PINHAIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO MANOEL DO PARANÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAPECERICA DA SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 265527.67
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 780,
+   "valorPremio": 748.17
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21614,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 241710,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1244871,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 951,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 53336538.25,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17058010.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

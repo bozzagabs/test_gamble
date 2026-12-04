@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2934,
+ "concursoEspecial": false,
+ "data": "20/10/2023",
+ "dataProximoConcurso": "21/10/2023",
+ "dezenas": [
+  "02",
+  "03",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "18",
+  "19",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "13",
+  "03",
+  "02",
+  "10",
+  "07",
+  "06",
+  "12",
+  "08",
+  "11",
+  "24",
+  "18",
+  "19",
+  "16",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BARBACENA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA LUZIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TIMOTEO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 505242.1
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 207,
+   "valorPremio": 1535.34
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8166,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 105016,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 559634,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2935,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 15384714.62,
+ "valorAcumuladoConcurso_0_5": 1007094.43,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19274355.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

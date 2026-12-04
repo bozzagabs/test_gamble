@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 169,
+ "concursoEspecial": false,
+ "data": "16/11/2006",
+ "dataProximoConcurso": "21/11/2006",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "20",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "16",
+  "24",
+  "06",
+  "08",
+  "11",
+  "15",
+  "10",
+  "01",
+  "21",
+  "05",
+  "12",
+  "09",
+  "07",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em LAJEADO, RS",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "ACUMULOU!!! Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 21/11/2006: R$2.200.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 239,
+   "valorPremio": 1973.03
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8661,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 119123,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 733474,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 170,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1100295.03,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

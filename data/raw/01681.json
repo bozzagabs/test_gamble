@@ -1,0 +1,144 @@
+{
+ "acumulou": false,
+ "concurso": 1681,
+ "concursoEspecial": false,
+ "data": "27/06/2018",
+ "dataProximoConcurso": "29/06/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "17",
+  "20",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "08",
+  "11",
+  "22",
+  "20",
+  "01",
+  "02",
+  "07",
+  "12",
+  "17",
+  "15",
+  "16",
+  "03",
+  "10",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAMPINA GRANDE, PB",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SOBRAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UBERLÂNDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARARAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "COTIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA BARBARA DO OESTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 8,
+   "valorPremio": 178602.81
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 533,
+   "valorPremio": 1178.33
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14709,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 158950,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 828206,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1682,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 57382744.96,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18498284.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

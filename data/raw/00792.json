@@ -1,0 +1,144 @@
+{
+ "acumulou": false,
+ "concurso": 792,
+ "concursoEspecial": false,
+ "data": "15/08/2012",
+ "dataProximoConcurso": "17/08/2012",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "06",
+  "08",
+  "09",
+  "10",
+  "12",
+  "14",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "12",
+  "25",
+  "14",
+  "08",
+  "19",
+  "21",
+  "09",
+  "02",
+  "03",
+  "01",
+  "23",
+  "06",
+  "10",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SOROCABA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRUMADO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BOM JESUS DAS SELVAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BOCAIÚVA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CLEVELÂNDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO BRANCO DO IVAÍ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ANGRA DOS REIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 26.617.398,53",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 7,
+   "valorPremio": 197035.39
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 596,
+   "valorPremio": 1017.21
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19539,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 236290,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1121395,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 793,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16493936.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

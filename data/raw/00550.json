@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 550,
+ "concursoEspecial": false,
+ "data": "22/07/2010",
+ "dataProximoConcurso": "26/07/2010",
+ "dezenas": [
+  "01",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "22",
+  "14",
+  "13",
+  "11",
+  "01",
+  "09",
+  "21",
+  "17",
+  "06",
+  "10",
+  "05",
+  "18",
+  "20",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em IPAMERI, GO",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 364,
+   "valorPremio": 2128.59
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14046,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 182316,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1038543,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 551,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1807877.4,
+ "valorArrecadado": 16749665.0,
+ "valorEstimadoProximoConcurso": 3500000.0
+}

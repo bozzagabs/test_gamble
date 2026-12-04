@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 722,
+ "concursoEspecial": false,
+ "data": "05/03/2012",
+ "dataProximoConcurso": "07/03/2012",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "13",
+  "14",
+  "16",
+  "17",
+  "19",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "01",
+  "23",
+  "19",
+  "06",
+  "08",
+  "05",
+  "20",
+  "03",
+  "14",
+  "10",
+  "17",
+  "24",
+  "13",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO BRANCO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MARAÚ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PAULO RAMOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUARAPUAVA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAJURU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV. \r\nVALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 3.019.354,37.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 333697.24
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 569,
+   "valorPremio": 1288.92
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21560,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 228147,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1236098,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 723,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18554390.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

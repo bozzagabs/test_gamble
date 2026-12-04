@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1534,
+ "concursoEspecial": false,
+ "data": "07/07/2017",
+ "dataProximoConcurso": "10/07/2017",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "19",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "11",
+  "09",
+  "04",
+  "05",
+  "21",
+  "17",
+  "13",
+  "24",
+  "16",
+  "08",
+  "01",
+  "12",
+  "19",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em UBÁ, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA INÊS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2051963.67
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 357,
+   "valorPremio": 1768.55
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13908,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 186284,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1034775,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1535,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 51034869.58,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24031176.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 2928,
+ "concursoEspecial": false,
+ "data": "13/10/2023",
+ "dataProximoConcurso": "14/10/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "03",
+  "07",
+  "14",
+  "24",
+  "15",
+  "13",
+  "09",
+  "01",
+  "16",
+  "21",
+  "18",
+  "04",
+  "19",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "LUZIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TERESINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PALMEIRA DAS MISSOES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO JOSE DO RIO PRETO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 999003.46
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 3996,
+   "valorPremio": 230.94
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18120,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 190070,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 987088,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2929,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 12768630.47,
+ "valorAcumuladoConcurso_0_5": 2655830.69,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 36553092.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

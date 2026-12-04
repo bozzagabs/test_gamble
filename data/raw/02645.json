@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2645,
+ "concursoEspecial": false,
+ "data": "22/10/2022",
+ "dataProximoConcurso": "24/10/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "01",
+  "24",
+  "14",
+  "07",
+  "20",
+  "02",
+  "15",
+  "11",
+  "05",
+  "13",
+  "03",
+  "18",
+  "12",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RONDONOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1509120.86
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 163,
+   "valorPremio": 1941.28
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6987,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 101811,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 614367,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2646,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 13452136.12,
+ "valorAcumuladoConcurso_0_5": 1267839.73,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17858955.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

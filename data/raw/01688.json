@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1688,
+ "concursoEspecial": false,
+ "data": "13/07/2018",
+ "dataProximoConcurso": "16/07/2018",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "13",
+  "15",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "24",
+  "08",
+  "10",
+  "19",
+  "21",
+  "05",
+  "13",
+  "25",
+  "01",
+  "22",
+  "07",
+  "06",
+  "15",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO MIGUEL DO OESTE, SC",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 410,
+   "valorPremio": 1523.65
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15491,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 185881,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1036429,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1689,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 60201818.72,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2030267.46,
+ "valorArrecadado": 24002036.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

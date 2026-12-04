@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3677,
+ "concursoEspecial": false,
+ "data": "05/05/2026",
+ "dataProximoConcurso": "06/05/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "14",
+  "01",
+  "12",
+  "08",
+  "10",
+  "22",
+  "15",
+  "18",
+  "23",
+  "13",
+  "03",
+  "16",
+  "09",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MANAUS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AM"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 1217901.82
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 580,
+   "valorPremio": 1604.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16252,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 171213,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 913725,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3678,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 102047425.27,
+ "valorAcumuladoConcurso_0_5": 2331282.24,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 37726272.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

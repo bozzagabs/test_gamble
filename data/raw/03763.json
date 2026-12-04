@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3763,
+ "concursoEspecial": false,
+ "data": "16/08/2026",
+ "dataProximoConcurso": "17/08/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "09",
+  "14",
+  "15",
+  "17",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "17",
+  "21",
+  "09",
+  "22",
+  "01",
+  "05",
+  "02",
+  "04",
+  "03",
+  "23",
+  "24",
+  "20",
+  "08",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO JOSE DO RIO PRETO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1705616.41
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 167,
+   "valorPremio": 2141.49
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 5944,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 81731,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 477410,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3764,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 147390617.64,
+ "valorAcumuladoConcurso_0_5": 1002519.62,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19694304.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

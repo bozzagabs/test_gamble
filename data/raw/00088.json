@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 88,
+ "concursoEspecial": false,
+ "data": "30/05/2005",
+ "dataProximoConcurso": "06/06/2005",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "17",
+  "18",
+  "19",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "10",
+  "18",
+  "24",
+  "11",
+  "01",
+  "17",
+  "02",
+  "25",
+  "09",
+  "14",
+  "19",
+  "12",
+  "04",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em FRANCISCO MORATO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 ACERTOS) para o próximo concurso, a ser realizado em 06/06/05: R$1.300.000,00 - Hum milhão e trezentos mil reais.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 257018.77
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 853,
+   "valorPremio": 643.22
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 30153,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 318718,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1383793,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 89,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

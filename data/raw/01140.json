@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1140,
+ "concursoEspecial": false,
+ "data": "03/12/2014",
+ "dataProximoConcurso": "05/12/2014",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "15",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "21",
+  "03",
+  "20",
+  "15",
+  "04",
+  "10",
+  "19",
+  "07",
+  "08",
+  "23",
+  "05",
+  "06",
+  "18",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em BARREIRINHAS, MA",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 386,
+   "valorPremio": 1554.6
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15516,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 209836,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1298920,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1141,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 15711007.08,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1950242.52,
+ "valorArrecadado": 21978538.5,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

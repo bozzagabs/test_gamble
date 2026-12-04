@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1748,
+ "concursoEspecial": false,
+ "data": "10/12/2018",
+ "dataProximoConcurso": "12/12/2018",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "10",
+  "01",
+  "03",
+  "09",
+  "19",
+  "17",
+  "11",
+  "18",
+  "07",
+  "22",
+  "25",
+  "12",
+  "21",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CONTAGEM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NITEROI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 892596.18
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 490,
+   "valorPremio": 1601.42
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17225,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 214094,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1132421,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1749,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 18660597.24,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24245928.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

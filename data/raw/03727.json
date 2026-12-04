@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3727,
+ "concursoEspecial": false,
+ "data": "04/07/2026",
+ "dataProximoConcurso": "06/07/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "03",
+  "23",
+  "04",
+  "09",
+  "16",
+  "18",
+  "14",
+  "01",
+  "02",
+  "05",
+  "13",
+  "10",
+  "19",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TAUBATE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 4523720.84
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 329,
+   "valorPremio": 1737.01
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12822,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 156946,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 856594,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3728,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 127346881.58,
+ "valorAcumuladoConcurso_0_5": 2110568.46,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 34076546.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

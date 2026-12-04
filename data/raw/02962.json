@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2962,
+ "concursoEspecial": false,
+ "data": "24/11/2023",
+ "dataProximoConcurso": "25/11/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "06",
+  "07",
+  "09",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "12",
+  "22",
+  "24",
+  "15",
+  "17",
+  "25",
+  "07",
+  "03",
+  "18",
+  "20",
+  "01",
+  "06",
+  "14",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GRAVATAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 346827.63
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 375,
+   "valorPremio": 1108.14
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10808,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 112975,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 542136,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2963,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 26443147.18,
+ "valorAcumuladoConcurso_0_5": 322120.24,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18752766.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

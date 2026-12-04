@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3725,
+ "concursoEspecial": false,
+ "data": "02/07/2026",
+ "dataProximoConcurso": "03/07/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "08",
+  "11",
+  "13",
+  "14",
+  "16",
+  "17",
+  "19",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "14",
+  "24",
+  "17",
+  "11",
+  "05",
+  "06",
+  "02",
+  "25",
+  "16",
+  "21",
+  "08",
+  "19",
+  "01",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA BARBARA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELEM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 903320.97
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 295,
+   "valorPremio": 1834.44
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8139,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 90249,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 468852,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3726,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 126252432.97,
+ "valorAcumuladoConcurso_0_5": 1380936.07,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20536845.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3414,
+ "concursoEspecial": false,
+ "data": "10/06/2025",
+ "dataProximoConcurso": "11/06/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "18",
+  "13",
+  "01",
+  "22",
+  "14",
+  "21",
+  "12",
+  "05",
+  "16",
+  "02",
+  "06",
+  "10",
+  "25",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TRES PASSOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "RIBEIRAO PIRES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 387480.3
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 376,
+   "valorPremio": 1234.73
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11605,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 125227,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 587459,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3415,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 106102395.18,
+ "valorAcumuladoConcurso_0_5": 1093535.24,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20431320.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

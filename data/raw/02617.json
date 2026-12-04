@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2617,
+ "concursoEspecial": false,
+ "data": "19/09/2022",
+ "dataProximoConcurso": "20/09/2022",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "17",
+  "18",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "10",
+  "03",
+  "24",
+  "25",
+  "12",
+  "07",
+  "05",
+  "08",
+  "11",
+  "22",
+  "06",
+  "18",
+  "17",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UBERLANDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 394360.32
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 387,
+   "valorPremio": 915.7
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12574,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 139084,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 699773,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2618,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 2722758.53,
+ "valorAcumuladoConcurso_0_5": 1815172.29,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18293075.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

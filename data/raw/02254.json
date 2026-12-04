@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2254,
+ "concursoEspecial": false,
+ "data": "12/06/2021",
+ "dataProximoConcurso": "14/06/2021",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "13",
+  "14",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "10",
+  "12",
+  "13",
+  "05",
+  "24",
+  "06",
+  "07",
+  "14",
+  "21",
+  "02",
+  "19",
+  "08",
+  "25",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ATIBAIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MOGI DAS CRUZES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ROSANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "As Loterias CAIXA informam que o sorteio do concurso nº 2255 da Lotofácil, previsto para às 20h de hoje (14/06), ainda não foi realizado devido a problemas operacionais, mas será transmitido ao vivo nos perfis da CAIXA no YouTube e Facebook. Acompanhe!",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 343411.22
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 417,
+   "valorPremio": 740.03
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10501,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 108827,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 560792,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2255,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 79628026.34,
+ "valorAcumuladoConcurso_0_5": 891642.39,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15060127.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

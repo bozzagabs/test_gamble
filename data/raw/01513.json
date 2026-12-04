@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1513,
+ "concursoEspecial": false,
+ "data": "19/05/2017",
+ "dataProximoConcurso": "22/05/2017",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "06",
+  "16",
+  "24",
+  "04",
+  "09",
+  "11",
+  "22",
+  "10",
+  "03",
+  "13",
+  "12",
+  "21",
+  "14",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PONTES E LACERDA, MT",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PENÁPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1931178.44
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 351,
+   "valorPremio": 1692.91
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12949,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 155263,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 872250,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1514,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 42617028.02,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21302388.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

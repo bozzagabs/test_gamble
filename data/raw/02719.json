@@ -1,0 +1,144 @@
+{
+ "acumulou": false,
+ "concurso": 2719,
+ "concursoEspecial": false,
+ "data": "20/01/2023",
+ "dataProximoConcurso": "21/01/2023",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "17",
+  "19",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "11",
+  "01",
+  "10",
+  "04",
+  "08",
+  "24",
+  "05",
+  "06",
+  "14",
+  "15",
+  "22",
+  "23",
+  "13",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SETE LAGOAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "APUCARANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARIQUEMES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MOGI DAS CRUZES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO BERNARDO DO CAMPO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 8,
+   "valorPremio": 491740.4
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 730,
+   "valorPremio": 952.75
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20494,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 210101,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1058707,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2720,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 41648785.98,
+ "valorAcumuladoConcurso_0_5": 2467361.73,
+ "valorAcumuladoProximoConcurso": 2467361.73,
+ "valorArrecadado": 30581302.5,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1180,
+ "concursoEspecial": false,
+ "data": "09/03/2015",
+ "dataProximoConcurso": "11/03/2015",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "19",
+  "20",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "10",
+  "22",
+  "11",
+  "07",
+  "23",
+  "02",
+  "13",
+  "19",
+  "06",
+  "20",
+  "01",
+  "14",
+  "15",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Estúdio de TV em OSASCO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR ACUMULADO DO PRÓXIMO CONCURSO: R$ 2.182.774,65.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 299,
+   "valorPremio": 2246.23
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13637,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 185213,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1223802,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1181,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 32155116.58,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2182774.65,
+ "valorArrecadado": 22227936.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

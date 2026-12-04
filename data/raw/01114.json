@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1114,
+ "concursoEspecial": false,
+ "data": "03/10/2014",
+ "dataProximoConcurso": "06/10/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "12",
+  "15",
+  "18",
+  "19",
+  "20",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "05",
+  "08",
+  "18",
+  "12",
+  "06",
+  "22",
+  "04",
+  "11",
+  "10",
+  "19",
+  "01",
+  "15",
+  "02",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESTÚDIO DE TV em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAMAÇARI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITABERABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "COSTA RICA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 501959.52
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 475,
+   "valorPremio": 1300.63
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18773,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 225065,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1357920,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1115,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 5290458.87,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22986765.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

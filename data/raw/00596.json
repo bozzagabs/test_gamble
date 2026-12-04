@@ -1,0 +1,144 @@
+{
+ "acumulou": false,
+ "concurso": 596,
+ "concursoEspecial": false,
+ "data": "30/12/2010",
+ "dataProximoConcurso": "03/01/2011",
+ "dezenas": [
+  "02",
+  "03",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "19",
+  "08",
+  "10",
+  "25",
+  "22",
+  "20",
+  "12",
+  "17",
+  "07",
+  "23",
+  "09",
+  "03",
+  "18",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Angra dos Reis, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "IGARASSU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAXIAS DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TUBARÃO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO BERNARDO DO CAMPO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 7,
+   "valorPremio": 200409.07
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 570,
+   "valorPremio": 1054.79
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21506,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 266520,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1246576,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 597,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17221717.5,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

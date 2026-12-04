@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 273,
+ "concursoEspecial": false,
+ "data": "19/11/2007",
+ "dataProximoConcurso": "22/11/2007",
+ "dezenas": [
+  "01",
+  "05",
+  "06",
+  "07",
+  "10",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "05",
+  "21",
+  "07",
+  "12",
+  "20",
+  "01",
+  "15",
+  "24",
+  "18",
+  "25",
+  "10",
+  "19",
+  "17",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAXIAS DO SUL, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: SÃO ROQUE DE MINAS/MG e BELÉM/PA.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 724498.58
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 4551,
+   "valorPremio": 135.95
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12563,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 161163,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1034372,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 274,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 867,
+ "concursoEspecial": false,
+ "data": "13/02/2013",
+ "dataProximoConcurso": "15/02/2013",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "06",
+  "08",
+  "03",
+  "13",
+  "21",
+  "14",
+  "10",
+  "25",
+  "02",
+  "15",
+  "22",
+  "12",
+  "05",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ARACATI, CE",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "INDAIATUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA: R$ 23.144.134,09.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1671716.32
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 271,
+   "valorPremio": 1898.06
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11860,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 217737,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1146385,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 868,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17667313.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3504,
+ "concursoEspecial": false,
+ "data": "04/10/2025",
+ "dataProximoConcurso": "06/10/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "12",
+  "15",
+  "16",
+  "17",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "06",
+  "23",
+  "12",
+  "02",
+  "21",
+  "22",
+  "17",
+  "10",
+  "09",
+  "16",
+  "15",
+  "04",
+  "01",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1007837.93
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 189,
+   "valorPremio": 2236.2
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7653,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 94783,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 516385,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3505,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 11137869.37,
+ "valorAcumuladoConcurso_0_5": 1214912.63,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22502686.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

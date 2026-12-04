@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3485,
+ "concursoEspecial": false,
+ "data": "12/09/2025",
+ "dataProximoConcurso": "13/09/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "18",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "25",
+  "04",
+  "13",
+  "02",
+  "11",
+  "20",
+  "22",
+  "12",
+  "03",
+  "09",
+  "10",
+  "05",
+  "18",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "AMERICANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1386307.23
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 246,
+   "valorPremio": 1688.02
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9945,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 127088,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 622225,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3486,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 1691103.74,
+ "valorAcumuladoConcurso_0_5": 1127402.44,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22098968.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

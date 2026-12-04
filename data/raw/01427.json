@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1427,
+ "concursoEspecial": false,
+ "data": "24/10/2016",
+ "dataProximoConcurso": "26/10/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "07",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "17",
+  "15",
+  "01",
+  "14",
+  "16",
+  "20",
+  "02",
+  "25",
+  "12",
+  "11",
+  "22",
+  "10",
+  "19",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO CAIXA LOTERIAS em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SARANDI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1030986.64
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 194,
+   "valorPremio": 3270.38
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9485,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 132255,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 829941,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1428,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 8124353.81,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20990690.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

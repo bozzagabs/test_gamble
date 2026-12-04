@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1460,
+ "concursoEspecial": false,
+ "data": "11/01/2017",
+ "dataProximoConcurso": "13/01/2017",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "07",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "16",
+  "11",
+  "07",
+  "18",
+  "14",
+  "20",
+  "03",
+  "21",
+  "01",
+  "19",
+  "05",
+  "15",
+  "24",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em BELÉM, PA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PONTAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1679366.25
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 284,
+   "valorPremio": 1819.47
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12260,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 173748,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1012009,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1461,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 22306098.57,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21624660.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

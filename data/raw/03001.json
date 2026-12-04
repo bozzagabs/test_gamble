@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3001,
+ "concursoEspecial": false,
+ "data": "11/01/2024",
+ "dataProximoConcurso": "12/01/2024",
+ "dezenas": [
+  "02",
+  "04",
+  "06",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "04",
+  "02",
+  "18",
+  "19",
+  "21",
+  "14",
+  "10",
+  "11",
+  "24",
+  "13",
+  "20",
+  "23",
+  "12",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BAMBUI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PARAGOMINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITABORAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MESQUITA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 339339.74
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 278,
+   "valorPremio": 1462.52
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10595,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 122901,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 648271,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3002,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 44367744.08,
+ "valorAcumuladoConcurso_0_5": 218928.86,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20322591.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

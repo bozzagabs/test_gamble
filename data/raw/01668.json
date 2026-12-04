@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1668,
+ "concursoEspecial": false,
+ "data": "28/05/2018",
+ "dataProximoConcurso": "30/05/2018",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "08",
+  "11",
+  "12",
+  "14",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "17",
+  "21",
+  "04",
+  "16",
+  "18",
+  "12",
+  "05",
+  "24",
+  "06",
+  "14",
+  "20",
+  "23",
+  "25",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JARAGUÁ DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PIRACICABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO CAETANO DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 621589.6
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 329,
+   "valorPremio": 1744.0
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12702,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 163577,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 888101,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1669,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 52114142.59,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21253992.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

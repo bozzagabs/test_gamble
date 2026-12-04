@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1724,
+ "concursoEspecial": false,
+ "data": "15/10/2018",
+ "dataProximoConcurso": "17/10/2018",
+ "dezenas": [
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "18",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "22",
+  "20",
+  "09",
+  "11",
+  "10",
+  "07",
+  "16",
+  "13",
+  "23",
+  "21",
+  "06",
+  "05",
+  "18",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 533908.25
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 364,
+   "valorPremio": 1353.95
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11538,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 148459,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 822212,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1725,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 7297445.61,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18979678.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

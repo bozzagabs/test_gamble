@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3782,
+ "concursoEspecial": false,
+ "data": "17/09/2026",
+ "dataProximoConcurso": "18/09/2026",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "11",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "18",
+  "17",
+  "19",
+  "03",
+  "20",
+  "23",
+  "22",
+  "07",
+  "08",
+  "15",
+  "04",
+  "05",
+  "25",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ARAPOEMA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 3876827.04
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 261,
+   "valorPremio": 2008.28
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8881,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 120317,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 695019,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3783,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 937942.05,
+ "valorAcumuladoConcurso_0_5": 625294.68,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 28820358.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

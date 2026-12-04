@@ -1,0 +1,144 @@
+{
+ "acumulou": false,
+ "concurso": 573,
+ "concursoEspecial": false,
+ "data": "11/10/2010",
+ "dataProximoConcurso": "14/10/2010",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "14",
+  "16",
+  "18",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "24",
+  "22",
+  "02",
+  "20",
+  "10",
+  "14",
+  "01",
+  "07",
+  "03",
+  "12",
+  "23",
+  "18",
+  "25",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAMBÉ, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 4,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VITÓRIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CONTAGEM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUANHÃES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JOÃO PESSOA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PB"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO VELHO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 10,
+   "valorPremio": 144750.16
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 738,
+   "valorPremio": 1200.84
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22769,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 237282,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1175010,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 574,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16725980.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

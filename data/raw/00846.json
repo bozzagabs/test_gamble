@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 846,
+ "concursoEspecial": false,
+ "data": "24/12/2012",
+ "dataProximoConcurso": "26/12/2012",
+ "dezenas": [
+  "01",
+  "04",
+  "06",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "10",
+  "24",
+  "20",
+  "15",
+  "23",
+  "14",
+  "01",
+  "21",
+  "11",
+  "06",
+  "04",
+  "19",
+  "13",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA: R$ 16.114.253,87.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1012416.25
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 353,
+   "valorPremio": 1260.67
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15268,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 168718,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 874155,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 847,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 12369433.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

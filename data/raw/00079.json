@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 79,
+ "concursoEspecial": false,
+ "data": "28/03/2005",
+ "dataProximoConcurso": "04/04/2005",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "09",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "14",
+  "17",
+  "02",
+  "22",
+  "24",
+  "05",
+  "23",
+  "20",
+  "09",
+  "12",
+  "18",
+  "25",
+  "01",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em NOVO HAMBURGO, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 ACERTOS) próximo concurso: R$1.300.000,00. (Hum milhão e trezentos mil reais).",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1429789.18
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 443,
+   "valorPremio": 1383.22
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17526,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 230930,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1249856,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 80,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

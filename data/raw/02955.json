@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2955,
+ "concursoEspecial": false,
+ "data": "16/11/2023",
+ "dataProximoConcurso": "17/11/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "08",
+  "11",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "06",
+  "08",
+  "24",
+  "01",
+  "02",
+  "19",
+  "13",
+  "04",
+  "23",
+  "17",
+  "18",
+  "16",
+  "11",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO LUIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 866475.21
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 196,
+   "valorPremio": 1853.88
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7570,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 98681,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 521485,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2956,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 24205998.7,
+ "valorAcumuladoConcurso_0_5": 1244081.65,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19684326.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 261,
+ "concursoEspecial": false,
+ "data": "08/10/2007",
+ "dataProximoConcurso": "11/10/2007",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "11",
+  "13",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "02",
+  "16",
+  "15",
+  "25",
+  "06",
+  "11",
+  "21",
+  "05",
+  "17",
+  "19",
+  "20",
+  "07",
+  "13",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CHAPECÓ, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhadores de 15 acertos: Vitória da Conquista/BA - São Paulo/SP.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 650009.12
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 599,
+   "valorPremio": 930.14
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 27065,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 281319,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1393103,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 262,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

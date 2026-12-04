@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1128,
+ "concursoEspecial": false,
+ "data": "05/11/2014",
+ "dataProximoConcurso": "07/11/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "10",
+  "11",
+  "12",
+  "14",
+  "16",
+  "17",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "07",
+  "10",
+  "01",
+  "11",
+  "02",
+  "24",
+  "16",
+  "14",
+  "04",
+  "25",
+  "06",
+  "17",
+  "20",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em SOROCABA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELÉM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2119600.42
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 454,
+   "valorPremio": 1436.53
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16553,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 193920,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1097782,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1129,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 10930805.95,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21271710.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

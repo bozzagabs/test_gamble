@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 475,
+ "concursoEspecial": false,
+ "data": "03/11/2009",
+ "dataProximoConcurso": "05/11/2009",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "17",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "09",
+  "02",
+  "20",
+  "23",
+  "03",
+  "21",
+  "11",
+  "06",
+  "05",
+  "14",
+  "13",
+  "25",
+  "10",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTA MARIA, RS",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 433,
+   "valorPremio": 1204.84
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13728,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 161087,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 821107,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 476,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 852108.03,
+ "valorArrecadado": 10833466.25,
+ "valorEstimadoProximoConcurso": 2500000.0
+}

@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1461,
+ "concursoEspecial": false,
+ "data": "13/01/2017",
+ "dataProximoConcurso": "16/01/2017",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "15",
+  "17",
+  "18",
+  "19",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "10",
+  "21",
+  "24",
+  "05",
+  "04",
+  "17",
+  "02",
+  "19",
+  "18",
+  "25",
+  "15",
+  "06",
+  "23",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em BELÉM, PA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "AFONSO CUNHA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 625164.78
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 477,
+   "valorPremio": 1728.28
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16714,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 198211,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1006791,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1462,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 22738904.96,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23227830.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

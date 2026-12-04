@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1246,
+ "concursoEspecial": false,
+ "data": "10/08/2015",
+ "dataProximoConcurso": "12/08/2015",
+ "dezenas": [
+  "01",
+  "04",
+  "07",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "24",
+  "08",
+  "18",
+  "13",
+  "10",
+  "17",
+  "22",
+  "07",
+  "01",
+  "12",
+  "16",
+  "09",
+  "04",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "Estúdio de TV em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PATOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PB"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 2270432.38
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 427,
+   "valorPremio": 1656.76
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19415,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 242849,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1302608,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1247,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 59148502.73,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 28611750.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

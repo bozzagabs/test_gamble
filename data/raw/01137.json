@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1137,
+ "concursoEspecial": false,
+ "data": "26/11/2014",
+ "dataProximoConcurso": "28/11/2014",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "15",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "21",
+  "15",
+  "08",
+  "09",
+  "02",
+  "05",
+  "19",
+  "11",
+  "04",
+  "20",
+  "12",
+  "07",
+  "10",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JAÚ, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SEABRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 827881.58
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 560,
+   "valorPremio": 1299.65
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19417,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 232427,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1200513,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1138,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 14397968.16,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20278443.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

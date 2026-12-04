@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3802,
+ "concursoEspecial": false,
+ "data": "11/10/2026",
+ "dataProximoConcurso": "13/10/2026",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "10",
+  "02",
+  "21",
+  "03",
+  "11",
+  "15",
+  "24",
+  "14",
+  "12",
+  "19",
+  "05",
+  "23",
+  "09",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITUMBIARA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 820218.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 344,
+   "valorPremio": 1428.41
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9863,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 106713,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 527843,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3803,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 10156592.18,
+ "valorAcumuladoConcurso_0_5": 472797.03,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21269461.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

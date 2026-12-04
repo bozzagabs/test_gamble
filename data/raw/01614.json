@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1614,
+ "concursoEspecial": false,
+ "data": "19/01/2018",
+ "dataProximoConcurso": "22/01/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "07",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "13",
+  "14",
+  "01",
+  "02",
+  "09",
+  "17",
+  "16",
+  "15",
+  "03",
+  "21",
+  "10",
+  "07",
+  "12",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ITUPEVA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 625323.35
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 611,
+   "valorPremio": 1349.59
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21536,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 252444,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1271281,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1615,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 25874315.14,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 26894118.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

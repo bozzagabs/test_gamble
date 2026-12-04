@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2295,
+ "concursoEspecial": false,
+ "data": "30/07/2021",
+ "dataProximoConcurso": "31/07/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "09",
+  "06",
+  "02",
+  "01",
+  "17",
+  "25",
+  "20",
+  "11",
+  "12",
+  "16",
+  "14",
+  "24",
+  "13",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1587803.38
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 310,
+   "valorPremio": 1534.22
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9440,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 109280,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 611401,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2296,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 93721556.77,
+ "valorAcumuladoConcurso_0_5": 1094056.04,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18556720.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

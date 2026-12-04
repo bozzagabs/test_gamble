@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 267,
+ "concursoEspecial": false,
+ "data": "29/10/2007",
+ "dataProximoConcurso": "01/11/2007",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "11",
+  "23",
+  "09",
+  "12",
+  "06",
+  "14",
+  "13",
+  "17",
+  "24",
+  "21",
+  "02",
+  "05",
+  "04",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JUAZEIRO DO NORTE, CE",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: AMAMBAÍ/MS e SÃO JOSÉ DO RIO PRETO/SP.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 512949.16
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 580,
+   "valorPremio": 755.18
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 25552,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 296938,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1419919,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 268,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

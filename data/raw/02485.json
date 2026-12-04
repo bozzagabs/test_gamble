@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2485,
+ "concursoEspecial": false,
+ "data": "31/03/2022",
+ "dataProximoConcurso": "01/04/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "08",
+  "10",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "03",
+  "23",
+  "21",
+  "10",
+  "18",
+  "25",
+  "12",
+  "02",
+  "14",
+  "20",
+  "08",
+  "01",
+  "24",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 528909.63
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 315,
+   "valorPremio": 1005.89
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10750,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 116712,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 580777,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2486,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 63567776.0,
+ "valorAcumuladoConcurso_0_5": 1039838.68,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15633510.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

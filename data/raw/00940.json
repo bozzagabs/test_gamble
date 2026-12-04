@@ -1,0 +1,136 @@
+{
+ "acumulou": false,
+ "concurso": 940,
+ "concursoEspecial": false,
+ "data": "05/08/2013",
+ "dataProximoConcurso": "07/08/2013",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "14",
+  "18",
+  "24",
+  "04",
+  "17",
+  "03",
+  "02",
+  "09",
+  "20",
+  "19",
+  "16",
+  "13",
+  "07",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em BRASÍLIA, DF",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "BARRA MANSA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MOSSORÓ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RN"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "BERTIOGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "CAPIVARI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 8,
+   "valorPremio": 208026.73
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 451,
+   "valorPremio": 1622.0
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16919,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 239217,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1286223,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 941,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 49547312.26,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18811687.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

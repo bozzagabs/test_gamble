@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1001,
+ "concursoEspecial": false,
+ "data": "03/01/2014",
+ "dataProximoConcurso": "06/01/2014",
+ "dezenas": [
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "08",
+  "06",
+  "17",
+  "14",
+  "25",
+  "21",
+  "13",
+  "12",
+  "10",
+  "19",
+  "11",
+  "05",
+  "20",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "VITÓRIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUARULHOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 872757.74
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 552,
+   "valorPremio": 1389.96
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23908,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 279583,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1512176,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 1002,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 18097927.05,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21157848.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

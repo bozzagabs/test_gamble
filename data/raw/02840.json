@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 2840,
+ "concursoEspecial": false,
+ "data": "17/06/2023",
+ "dataProximoConcurso": "19/06/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "11",
+  "20",
+  "10",
+  "22",
+  "24",
+  "01",
+  "07",
+  "13",
+  "25",
+  "06",
+  "16",
+  "14",
+  "02",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "IMPERATRIZ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "OURO FINO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NATAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RN"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CANGUCU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 1342329.24
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 619,
+   "valorPremio": 1059.79
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17473,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 190409,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 937839,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2841,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 92958275.79,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 31101204.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

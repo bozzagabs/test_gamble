@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 1118,
+ "concursoEspecial": false,
+ "data": "13/10/2014",
+ "dataProximoConcurso": "15/10/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "11",
+  "05",
+  "14",
+  "01",
+  "13",
+  "08",
+  "15",
+  "25",
+  "10",
+  "02",
+  "21",
+  "23",
+  "06",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Estúdio de TV em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ALFENAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 3,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARAGUACEMA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARAGUATINS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 7,
+   "valorPremio": 227454.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 605,
+   "valorPremio": 1156.79
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23163,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 296624,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1309570,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1119,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 6868462.13,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21706902.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

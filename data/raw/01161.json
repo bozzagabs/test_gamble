@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 1161,
+ "concursoEspecial": false,
+ "data": "21/01/2015",
+ "dataProximoConcurso": "23/01/2015",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "15",
+  "17",
+  "18",
+  "19",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "01",
+  "25",
+  "22",
+  "11",
+  "05",
+  "19",
+  "17",
+  "04",
+  "18",
+  "06",
+  "15",
+  "08",
+  "24",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em GURUPI, TO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UBERLÂNDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MAMBORÊ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JARAGUÁ DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Aracaju",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 310457.21
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1035,
+   "valorPremio": 659.24
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 26534,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 280113,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1247330,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1162,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 24401834.7,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20973367.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

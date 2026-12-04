@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3703,
+ "concursoEspecial": false,
+ "data": "05/06/2026",
+ "dataProximoConcurso": "06/06/2026",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "07",
+  "08",
+  "09",
+  "10",
+  "14",
+  "15",
+  "17",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "01",
+  "09",
+  "08",
+  "05",
+  "14",
+  "23",
+  "25",
+  "17",
+  "15",
+  "10",
+  "03",
+  "21",
+  "07",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 3,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO LUIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 1714257.66
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 678,
+   "valorPremio": 1899.5
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 24911,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 314832,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1680551,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3704,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 114360168.55,
+ "valorAcumuladoConcurso_0_5": 1382465.85,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 61543835.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

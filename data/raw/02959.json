@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2959,
+ "concursoEspecial": false,
+ "data": "21/11/2023",
+ "dataProximoConcurso": "22/11/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "08",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "14",
+  "04",
+  "03",
+  "08",
+  "15",
+  "01",
+  "05",
+  "21",
+  "10",
+  "24",
+  "23",
+  "11",
+  "25",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JUNDIAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 582198.82
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 392,
+   "valorPremio": 889.75
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9947,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 124048,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 540448,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2960,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 25353936.78,
+ "valorAcumuladoConcurso_0_5": 2009373.66,
+ "valorAcumuladoProximoConcurso": 2009373.66,
+ "valorArrecadado": 17791506.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

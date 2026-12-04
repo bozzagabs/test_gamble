@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2918,
+ "concursoEspecial": false,
+ "data": "30/09/2023",
+ "dataProximoConcurso": "02/10/2023",
+ "dezenas": [
+  "02",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "10",
+  "18",
+  "08",
+  "12",
+  "23",
+  "07",
+  "20",
+  "16",
+  "15",
+  "11",
+  "14",
+  "25",
+  "06",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PIRACAIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1504093.84
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 777,
+   "valorPremio": 579.83
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9080,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 112165,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 573850,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2919,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 7808582.49,
+ "valorAcumuladoConcurso_0_5": 2246217.21,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19670436.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

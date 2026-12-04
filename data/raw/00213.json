@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 213,
+ "concursoEspecial": false,
+ "data": "23/04/2007",
+ "dataProximoConcurso": "26/04/2007",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "08",
+  "09",
+  "10",
+  "11",
+  "16",
+  "18",
+  "19",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "01",
+  "10",
+  "21",
+  "05",
+  "04",
+  "09",
+  "23",
+  "08",
+  "03",
+  "24",
+  "25",
+  "11",
+  "18",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ITAPETININGA, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "ACUMULOU!!! Estimativa de prêmio (15 acertos) para o próximo concurso a ser realizado em 26/04/2007: R$2.000.000,00",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 331,
+   "valorPremio": 1367.72
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13114,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 188730,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1138481,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 214,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1056335.44,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

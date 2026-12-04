@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 646,
+ "concursoEspecial": false,
+ "data": "24/06/2011",
+ "dataProximoConcurso": "27/06/2011",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "09",
+  "10",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "17",
+  "23",
+  "06",
+  "25",
+  "15",
+  "05",
+  "03",
+  "09",
+  "21",
+  "18",
+  "19",
+  "14",
+  "10",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CARUARU, PE",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 503,
+   "valorPremio": 1470.5
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17721,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 220793,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1104937,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 647,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1208118.21,
+ "valorArrecadado": 14887541.25,
+ "valorEstimadoProximoConcurso": 3500000.0
+}

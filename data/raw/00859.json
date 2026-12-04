@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 859,
+ "concursoEspecial": false,
+ "data": "23/01/2013",
+ "dataProximoConcurso": "25/01/2013",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "20"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "02",
+  "10",
+  "05",
+  "19",
+  "13",
+  "18",
+  "17",
+  "14",
+  "09",
+  "06",
+  "11",
+  "20",
+  "01",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em OURO PRETO DO OESTE, RO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CONSELHEIRO LAFAIETE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA: R$ 20.314.517,82.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 825060.53
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 534,
+   "valorPremio": 1358.29
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16155,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 198163,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1148941,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 860,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17473637.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

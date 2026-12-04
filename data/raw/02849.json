@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2849,
+ "concursoEspecial": false,
+ "data": "28/06/2023",
+ "dataProximoConcurso": "29/06/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "20",
+  "10",
+  "06",
+  "01",
+  "16",
+  "19",
+  "25",
+  "21",
+  "15",
+  "11",
+  "18",
+  "24",
+  "09",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BETIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UBERLANDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PIRACICABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 547632.94
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 296,
+   "valorPremio": 1662.54
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9485,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 95775,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 520002,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2850,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 96342123.55,
+ "valorAcumuladoConcurso_0_5": 2255898.41,
+ "valorAcumuladoProximoConcurso": 2255898.41,
+ "valorArrecadado": 19237239.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

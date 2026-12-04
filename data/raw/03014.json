@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3014,
+ "concursoEspecial": false,
+ "data": "26/01/2024",
+ "dataProximoConcurso": "27/01/2024",
+ "dezenas": [
+  "02",
+  "05",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "19",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "19",
+  "07",
+  "02",
+  "24",
+  "16",
+  "05",
+  "11",
+  "14",
+  "08",
+  "17",
+  "09",
+  "13",
+  "23",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PINHAIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 398778.01
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 374,
+   "valorPremio": 1277.53
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10552,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 113841,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 588474,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3015,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 49814026.44,
+ "valorAcumuladoConcurso_0_5": 1027318.56,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20504889.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 124,
+ "concursoEspecial": false,
+ "data": "06/02/2006",
+ "dataProximoConcurso": "13/02/2006",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "09",
+  "02",
+  "06",
+  "24",
+  "07",
+  "20",
+  "16",
+  "15",
+  "03",
+  "25",
+  "14",
+  "04",
+  "18",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Lavras, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 ACERTOS) para o próximo concurso, a ser realizado em 13/02/2006: R$ 1.400.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1036561.02
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 396,
+   "valorPremio": 2243.64
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15090,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 194421,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1186925,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 125,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

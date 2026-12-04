@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3149,
+ "concursoEspecial": false,
+ "data": "08/07/2024",
+ "dataProximoConcurso": "09/07/2024",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "08",
+  "09",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "11",
+  "05",
+  "21",
+  "14",
+  "08",
+  "03",
+  "15",
+  "19",
+  "20",
+  "23",
+  "09",
+  "06",
+  "17",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ABAETETUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PONTE SERRADA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 337031.31
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 625,
+   "valorPremio": 646.1
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13722,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 128673,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 602997,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3150,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 107339663.81,
+ "valorAcumuladoConcurso_0_5": 2340395.24,
+ "valorAcumuladoProximoConcurso": 2340395.24,
+ "valorArrecadado": 20023062.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

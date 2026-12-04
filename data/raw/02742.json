@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2742,
+ "concursoEspecial": false,
+ "data": "16/02/2023",
+ "dataProximoConcurso": "17/02/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "07",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "04",
+  "09",
+  "13",
+  "14",
+  "15",
+  "20",
+  "05",
+  "01",
+  "07",
+  "11",
+  "18",
+  "17",
+  "22",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO GONCALO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1433696.16
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 283,
+   "valorPremio": 1517.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11239,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 130849,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 693054,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2743,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 51013630.99,
+ "valorAcumuladoConcurso_0_5": 500002.54,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19280697.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

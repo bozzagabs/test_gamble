@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2845,
+ "concursoEspecial": false,
+ "data": "23/06/2023",
+ "dataProximoConcurso": "24/06/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "19",
+  "24",
+  "01",
+  "08",
+  "11",
+  "12",
+  "02",
+  "10",
+  "07",
+  "18",
+  "20",
+  "05",
+  "17",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 3718158.29
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 439,
+   "valorPremio": 1448.23
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14352,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 170991,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 883986,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2846,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 94917970.44,
+ "valorAcumuladoConcurso_0_5": 1306463.04,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 29243205.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1316,
+ "concursoEspecial": false,
+ "data": "27/01/2016",
+ "dataProximoConcurso": "29/01/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "11",
+  "12",
+  "15",
+  "17",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "12",
+  "23",
+  "25",
+  "01",
+  "24",
+  "06",
+  "17",
+  "02",
+  "04",
+  "03",
+  "19",
+  "05",
+  "15",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em LEOPOLDINA, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANOAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 905082.28
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 298,
+   "valorPremio": 1869.04
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11061,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 151994,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 903039,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1317,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 24406101.75,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20825516.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

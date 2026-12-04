@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1607,
+ "concursoEspecial": false,
+ "data": "03/01/2018",
+ "dataProximoConcurso": "05/01/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "18",
+  "09",
+  "15",
+  "24",
+  "06",
+  "03",
+  "07",
+  "11",
+  "01",
+  "12",
+  "17",
+  "08",
+  "02",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em CAMBORIÚ, SC",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 285,
+   "valorPremio": 1408.43
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12289,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 153609,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 745762,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1608,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 22157605.53,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1304553.84,
+ "valorArrecadado": 16897284.0,
+ "valorEstimadoProximoConcurso": 3000000.0
+}

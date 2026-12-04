@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3433,
+ "concursoEspecial": false,
+ "data": "03/07/2025",
+ "dataProximoConcurso": "04/07/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "06",
+  "09",
+  "11",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "19",
+  "06",
+  "09",
+  "21",
+  "13",
+  "18",
+  "12",
+  "02",
+  "24",
+  "17",
+  "11",
+  "23",
+  "16",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CURVELO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPOS DO JORDAO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 848696.12
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 260,
+   "valorPremio": 1955.52
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9129,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 113880,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 576982,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3434,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 115055431.99,
+ "valorAcumuladoConcurso_0_5": 1057811.69,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20583156.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

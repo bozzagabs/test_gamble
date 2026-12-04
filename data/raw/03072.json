@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3072,
+ "concursoEspecial": false,
+ "data": "06/04/2024",
+ "dataProximoConcurso": "08/04/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "11",
+  "13",
+  "14",
+  "15",
+  "17",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "08",
+  "21",
+  "01",
+  "05",
+  "02",
+  "25",
+  "13",
+  "14",
+  "20",
+  "11",
+  "03",
+  "15",
+  "06",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO VICENTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 816208.38
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 245,
+   "valorPremio": 1995.8
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8212,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 110208,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 660294,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3073,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 75821498.9,
+ "valorAcumuladoConcurso_0_5": 480968.58,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21434715.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

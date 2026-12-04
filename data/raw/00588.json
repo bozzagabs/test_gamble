@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 588,
+ "concursoEspecial": false,
+ "data": "02/12/2010",
+ "dataProximoConcurso": "06/12/2010",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "07",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "17",
+  "04",
+  "14",
+  "05",
+  "11",
+  "18",
+  "19",
+  "23",
+  "12",
+  "24",
+  "01",
+  "07",
+  "13",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em RIO NEGRINHO, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PEDRA PRETA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAXIAS DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 711241.44
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 434,
+   "valorPremio": 1404.69
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17732,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 261699,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1400021,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 589,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18022215.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

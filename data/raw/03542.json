@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3542,
+ "concursoEspecial": false,
+ "data": "19/11/2025",
+ "dataProximoConcurso": "21/11/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "08",
+  "11",
+  "12",
+  "13",
+  "15",
+  "18",
+  "19",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "21",
+  "11",
+  "22",
+  "24",
+  "18",
+  "19",
+  "01",
+  "23",
+  "13",
+  "02",
+  "12",
+  "05",
+  "08",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ITUPEVA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "OLIMPIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 2356437.98
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 434,
+   "valorPremio": 2011.17
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14642,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 184964,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1000580,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3543,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 31403518.74,
+ "valorAcumuladoConcurso_0_5": 760141.28,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 38411201.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

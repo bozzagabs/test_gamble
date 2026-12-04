@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 335,
+ "concursoEspecial": false,
+ "data": "26/06/2008",
+ "dataProximoConcurso": "30/06/2008",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "14",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "14",
+  "21",
+  "09",
+  "06",
+  "17",
+  "08",
+  "03",
+  "20",
+  "19",
+  "01",
+  "12",
+  "11",
+  "07",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em BARREIRAS, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhadores de 15 acertos: Barueri/SP, Campo Grande/MS e Arapongas/PR.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 469504.44
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 365,
+   "valorPremio": 1653.83
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13738,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 188747,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1009236,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 336,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 531,
+ "concursoEspecial": false,
+ "data": "17/05/2010",
+ "dataProximoConcurso": "20/05/2010",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "07",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "03",
+  "12",
+  "21",
+  "01",
+  "15",
+  "23",
+  "25",
+  "22",
+  "07",
+  "16",
+  "17",
+  "10",
+  "13",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTA RITA DO PASSA QUATRO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1750987.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 357,
+   "valorPremio": 2102.03
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13299,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 188391,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1214710,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 532,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17534215.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

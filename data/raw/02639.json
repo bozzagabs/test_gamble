@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2639,
+ "concursoEspecial": false,
+ "data": "15/10/2022",
+ "dataProximoConcurso": "17/10/2022",
+ "dezenas": [
+  "02",
+  "03",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "21",
+  "16",
+  "03",
+  "11",
+  "07",
+  "12",
+  "08",
+  "02",
+  "22",
+  "15",
+  "20",
+  "14",
+  "18",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMACARI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 703483.55
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 405,
+   "valorPremio": 1040.59
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12439,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 127874,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 628105,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2640,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 10951243.07,
+ "valorAcumuladoConcurso_0_5": 2112841.85,
+ "valorAcumuladoProximoConcurso": 2112841.85,
+ "valorArrecadado": 18390080.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

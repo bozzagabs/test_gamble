@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3114,
+ "concursoEspecial": false,
+ "data": "27/05/2024",
+ "dataProximoConcurso": "28/05/2024",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "21",
+  "08",
+  "13",
+  "02",
+  "14",
+  "16",
+  "25",
+  "05",
+  "12",
+  "03",
+  "10",
+  "06",
+  "07",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ALTAMIRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1415567.72
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 172,
+   "valorPremio": 1725.66
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7049,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 93908,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 548120,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3115,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 92672191.15,
+ "valorAcumuladoConcurso_0_5": 916853.07,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18197838.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

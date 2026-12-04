@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 2732,
+ "concursoEspecial": false,
+ "data": "04/02/2023",
+ "dataProximoConcurso": "06/02/2023",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "08",
+  "10",
+  "12",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "18",
+  "21",
+  "03",
+  "06",
+  "19",
+  "12",
+  "10",
+  "05",
+  "24",
+  "25",
+  "20",
+  "08",
+  "16",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PLANALTO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MONTES CLAROS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FLORIANOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JARAGUA DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 305293.9
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 665,
+   "valorPremio": 550.06
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21090,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 162207,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 760326,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2733,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 46754082.06,
+ "valorAcumuladoConcurso_0_5": 407583.18,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20218497.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

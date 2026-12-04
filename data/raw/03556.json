@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3556,
+ "concursoEspecial": false,
+ "data": "06/12/2025",
+ "dataProximoConcurso": "08/12/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "09",
+  "10",
+  "12",
+  "14",
+  "16",
+  "17",
+  "19",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "23",
+  "09",
+  "17",
+  "04",
+  "19",
+  "01",
+  "16",
+  "05",
+  "02",
+  "07",
+  "14",
+  "03",
+  "12",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "IPATINGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA JULIANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 342754.14
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 416,
+   "valorPremio": 1233.99
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11641,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 116715,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 588176,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3557,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 38326239.05,
+ "valorAcumuladoConcurso_0_5": 1820275.38,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23081656.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

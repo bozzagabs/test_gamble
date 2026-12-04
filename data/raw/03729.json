@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3729,
+ "concursoEspecial": false,
+ "data": "07/07/2026",
+ "dataProximoConcurso": "08/07/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "22",
+  "06",
+  "11",
+  "21",
+  "15",
+  "02",
+  "20",
+  "12",
+  "16",
+  "03",
+  "14",
+  "01",
+  "05",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1966163.83
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 129,
+   "valorPremio": 3195.82
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 5692,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 85307,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 526260,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3730,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 128286853.7,
+ "valorAcumuladoConcurso_0_5": 2737216.52,
+ "valorAcumuladoProximoConcurso": 2737216.52,
+ "valorArrecadado": 21940327.5,
+ "valorEstimadoProximoConcurso": 8000000.0
+}

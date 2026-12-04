@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1283,
+ "concursoEspecial": false,
+ "data": "11/11/2015",
+ "dataProximoConcurso": "13/11/2015",
+ "dezenas": [
+  "02",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "17",
+  "18",
+  "16",
+  "08",
+  "10",
+  "15",
+  "09",
+  "22",
+  "07",
+  "12",
+  "02",
+  "23",
+  "06",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MANACAPURU, AM",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2020727.99
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 266,
+   "valorPremio": 2337.45
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10748,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 172498,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 916702,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1284,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 11561080.84,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22042486.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

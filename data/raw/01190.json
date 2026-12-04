@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1190,
+ "concursoEspecial": false,
+ "data": "01/04/2015",
+ "dataProximoConcurso": "04/04/2015",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "09",
+  "21",
+  "17",
+  "10",
+  "25",
+  "14",
+  "02",
+  "03",
+  "04",
+  "15",
+  "16",
+  "22",
+  "11",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CABREÚVA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOSÉ DOS CAMPOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2136248.97
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 475,
+   "valorPremio": 1383.81
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15338,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 184727,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1058979,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1191,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 36756277.23,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20923675.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

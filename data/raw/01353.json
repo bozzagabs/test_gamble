@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1353,
+ "concursoEspecial": false,
+ "data": "25/04/2016",
+ "dataProximoConcurso": "27/04/2016",
+ "dezenas": [
+  "03",
+  "05",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "18",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "08",
+  "21",
+  "24",
+  "05",
+  "18",
+  "03",
+  "09",
+  "25",
+  "10",
+  "23",
+  "12",
+  "22",
+  "11",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Caixa Loterias em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CIANORTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1589007.19
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 284,
+   "valorPremio": 1721.57
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12573,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 169011,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 912056,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1354,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 38932283.05,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20171258.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

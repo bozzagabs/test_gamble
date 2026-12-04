@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2194,
+ "concursoEspecial": false,
+ "data": "30/03/2021",
+ "dataProximoConcurso": "31/03/2021",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "13",
+  "15",
+  "17",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "11",
+  "09",
+  "07",
+  "04",
+  "19",
+  "13",
+  "20",
+  "17",
+  "06",
+  "25",
+  "05",
+  "03",
+  "15",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PIEDADE DE PONTE NOVA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 884164.66
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 289,
+   "valorPremio": 916.4
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9567,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 106904,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 536485,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2195,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 57929122.65,
+ "valorAcumuladoConcurso_0_5": 847807.84,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 13905157.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

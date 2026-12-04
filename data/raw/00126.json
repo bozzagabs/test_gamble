@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 126,
+ "concursoEspecial": false,
+ "data": "20/02/2006",
+ "dataProximoConcurso": "01/03/2006",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "13",
+  "14",
+  "16",
+  "18",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "22",
+  "18",
+  "08",
+  "13",
+  "25",
+  "16",
+  "01",
+  "21",
+  "04",
+  "24",
+  "14",
+  "03",
+  "02",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CORUMBÁ, MS",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "ACUMULOU!!! Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 01/03/2006: R$4.000.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 493,
+   "valorPremio": 1516.7
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18073,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 245449,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1428758,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 127,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1744710.64,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

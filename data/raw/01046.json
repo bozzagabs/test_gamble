@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1046,
+ "concursoEspecial": false,
+ "data": "23/04/2014",
+ "dataProximoConcurso": "25/04/2014",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "18",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "14",
+  "21",
+  "03",
+  "07",
+  "12",
+  "18",
+  "04",
+  "11",
+  "25",
+  "20",
+  "05",
+  "22",
+  "08",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em VARGINHA, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPOS DOS GOYTACAZES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 743572.13
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 468,
+   "valorPremio": 1396.77
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20115,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 249230,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1360628,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 1047,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 35004363.3,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18554671.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

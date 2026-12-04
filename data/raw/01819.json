@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1819,
+ "concursoEspecial": false,
+ "data": "27/05/2019",
+ "dataProximoConcurso": "29/05/2019",
+ "dezenas": [
+  "01",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "14",
+  "10",
+  "01",
+  "09",
+  "11",
+  "16",
+  "17",
+  "06",
+  "19",
+  "23",
+  "12",
+  "18",
+  "13",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "IGARASSU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1302201.63
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 407,
+   "valorPremio": 1968.93
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20528,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 137670,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 867519,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1820,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 50743250.77,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24696970.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

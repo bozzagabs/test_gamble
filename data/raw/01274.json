@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1274,
+ "concursoEspecial": false,
+ "data": "21/10/2015",
+ "dataProximoConcurso": "23/10/2015",
+ "dezenas": [
+  "01",
+  "03",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "25",
+  "14",
+  "22",
+  "01",
+  "15",
+  "07",
+  "20",
+  "08",
+  "03",
+  "13",
+  "11",
+  "10",
+  "12",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MANAUS, AM",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 323,
+   "valorPremio": 1545.66
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13275,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 185789,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 985133,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1275,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 7934619.92,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1622554.33,
+ "valorArrecadado": 21032664.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

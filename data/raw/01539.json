@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1539,
+ "concursoEspecial": false,
+ "data": "19/07/2017",
+ "dataProximoConcurso": "21/07/2017",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "16",
+  "21",
+  "13",
+  "20",
+  "14",
+  "18",
+  "12",
+  "17",
+  "19",
+  "08",
+  "01",
+  "03",
+  "25",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ATIBAIA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CARAMBEÍ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAQUAQUECETUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1001752.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 245,
+   "valorPremio": 2516.18
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10488,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 147904,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 902231,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1540,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 52785915.7,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21696378.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

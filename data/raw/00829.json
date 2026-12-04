@@ -1,0 +1,152 @@
+{
+ "acumulou": false,
+ "concurso": 829,
+ "concursoEspecial": false,
+ "data": "14/11/2012",
+ "dataProximoConcurso": "16/11/2012",
+ "dezenas": [
+  "02",
+  "05",
+  "07",
+  "08",
+  "09",
+  "11",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "22",
+  "05",
+  "14",
+  "16",
+  "09",
+  "23",
+  "11",
+  "07",
+  "02",
+  "13",
+  "25",
+  "24",
+  "18",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CASCAVEL, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO ORIENTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BOM DESPACHO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GOIOERÊ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ROLIM DE MOURA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "RIO GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TIMBÓ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "MIRACEMA DO TOCANTINS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA É DE R$ 10.416.358,70.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 10,
+   "valorPremio": 142130.62
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 679,
+   "valorPremio": 920.1
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22284,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 260616,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1362720,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 830,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18428756.25,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

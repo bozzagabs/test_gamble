@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1704,
+ "concursoEspecial": false,
+ "data": "20/08/2018",
+ "dataProximoConcurso": "22/08/2018",
+ "dezenas": [
+  "02",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "20",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "18",
+  "09",
+  "06",
+  "02",
+  "04",
+  "16",
+  "20",
+  "22",
+  "13",
+  "14",
+  "19",
+  "12",
+  "10",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO LUIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1894327.94
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 380,
+   "valorPremio": 1533.87
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14794,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 192804,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 960503,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1705,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 67338820.36,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22707832.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 894,
+ "concursoEspecial": false,
+ "data": "17/04/2013",
+ "dataProximoConcurso": "19/04/2013",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "09",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "02",
+  "18",
+  "15",
+  "22",
+  "06",
+  "09",
+  "13",
+  "12",
+  "19",
+  "24",
+  "25",
+  "14",
+  "05",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em LINS, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PADRE MARCOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JOINVILLE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TAUBATÉ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 1012853.58
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 680,
+   "valorPremio": 1374.93
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 24711,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 296746,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1647289,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 895,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 33306874.16,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24047731.25,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

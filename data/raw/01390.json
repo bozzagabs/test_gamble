@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1390,
+ "concursoEspecial": false,
+ "data": "20/07/2016",
+ "dataProximoConcurso": "22/07/2016",
+ "dezenas": [
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "03",
+  "15",
+  "05",
+  "20",
+  "18",
+  "13",
+  "06",
+  "07",
+  "16",
+  "08",
+  "11",
+  "21",
+  "17",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PRESIDENTE KENNEDY, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "IBIPITANGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "AMERICANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 616220.46
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 2519,
+   "valorPremio": 215.05
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20791,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 247393,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1046971,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1391,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 54333245.71,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21434056.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1167,
+ "concursoEspecial": false,
+ "data": "04/02/2015",
+ "dataProximoConcurso": "06/02/2015",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "18",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "07",
+  "05",
+  "02",
+  "16",
+  "18",
+  "04",
+  "12",
+  "11",
+  "15",
+  "09",
+  "14",
+  "08",
+  "21",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em VALENÇA, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ITUMBIARA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "DIVINÓPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PRAIA GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 473836.81
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 640,
+   "valorPremio": 1301.74
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20502,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 232789,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1234202,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1168,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 26666724.69,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21746151.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

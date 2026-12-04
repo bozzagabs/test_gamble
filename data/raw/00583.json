@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 583,
+ "concursoEspecial": false,
+ "data": "16/11/2010",
+ "dataProximoConcurso": "18/11/2010",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "07",
+  "08",
+  "09",
+  "11",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "04",
+  "07",
+  "17",
+  "14",
+  "19",
+  "18",
+  "01",
+  "09",
+  "23",
+  "03",
+  "16",
+  "21",
+  "24",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PORTO NACIONAL , TO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1266644.04
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 798,
+   "valorPremio": 971.79
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22000,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 207198,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1075231,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 584,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 14957256.25,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

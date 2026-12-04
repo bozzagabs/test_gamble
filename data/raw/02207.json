@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2207,
+ "concursoEspecial": false,
+ "data": "15/04/2021",
+ "dataProximoConcurso": "16/04/2021",
+ "dezenas": [
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "08",
+  "06",
+  "22",
+  "10",
+  "17",
+  "05",
+  "25",
+  "20",
+  "12",
+  "13",
+  "11",
+  "07",
+  "14",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MARACANAU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1143097.52
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 177,
+   "valorPremio": 1354.13
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7174,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 103798,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 601529,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2208,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 62148375.83,
+ "valorAcumuladoConcurso_0_5": 1532049.68,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15822007.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

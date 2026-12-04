@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3393,
+ "concursoEspecial": false,
+ "data": "16/05/2025",
+ "dataProximoConcurso": "17/05/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "10",
+  "19",
+  "23",
+  "07",
+  "17",
+  "08",
+  "25",
+  "01",
+  "15",
+  "11",
+  "12",
+  "02",
+  "14",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUARAMIRIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 372701.15
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 353,
+   "valorPremio": 1265.02
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11028,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 123109,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 623877,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3394,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 96315565.78,
+ "valorAcumuladoConcurso_0_5": 730946.58,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20521680.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

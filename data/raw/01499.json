@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1499,
+ "concursoEspecial": false,
+ "data": "15/04/2017",
+ "dataProximoConcurso": "17/04/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "23",
+  "12",
+  "02",
+  "04",
+  "05",
+  "03",
+  "14",
+  "13",
+  "24",
+  "18",
+  "08",
+  "07",
+  "01",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CANELA, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GUARANTA DO NORTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CHAPECÓ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 454316.92
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 504,
+   "valorPremio": 792.45
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14231,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 169365,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 820044,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1500,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 37076361.87,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15955774.0,
+ "valorEstimadoProximoConcurso": 1000000.0
+}

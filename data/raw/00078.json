@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 78,
+ "concursoEspecial": false,
+ "data": "21/03/2005",
+ "dataProximoConcurso": "28/03/2005",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "05",
+  "17",
+  "23",
+  "01",
+  "08",
+  "07",
+  "20",
+  "16",
+  "06",
+  "12",
+  "18",
+  "03",
+  "02",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em LIMEIRA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 ACERTOS) próximo concurso: R$1.300.000,00 (HUM MILHÃO E TREZENTOS MIL REAIS).",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1007644.94
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 643,
+   "valorPremio": 669.06
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23291,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 317982,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1617133,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 79,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

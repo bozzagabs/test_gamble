@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 2903,
+ "concursoEspecial": false,
+ "data": "13/09/2023",
+ "dataProximoConcurso": "14/09/2023",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "10",
+  "12",
+  "14",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "12",
+  "05",
+  "25",
+  "10",
+  "18",
+  "14",
+  "24",
+  "03",
+  "23",
+  "04",
+  "02",
+  "17",
+  "20",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 170,
+   "valorPremio": 1874.67
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7672,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 109802,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 580599,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2904,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 1132847.42,
+ "valorAcumuladoConcurso_0_5": 755231.59,
+ "valorAcumuladoProximoConcurso": 1519927.7,
+ "valorArrecadado": 19685157.0,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

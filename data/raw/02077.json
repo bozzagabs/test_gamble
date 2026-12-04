@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2077,
+ "concursoEspecial": false,
+ "data": "09/11/2020",
+ "dataProximoConcurso": "10/11/2020",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "16",
+  "15",
+  "12",
+  "21",
+  "07",
+  "13",
+  "11",
+  "14",
+  "08",
+  "25",
+  "05",
+  "03",
+  "04",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "POA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 550697.66
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 211,
+   "valorPremio": 1641.74
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7357,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 103194,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 657667,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2078,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 15763777.34,
+ "valorAcumuladoConcurso_0_5": 1561613.93,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19171547.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

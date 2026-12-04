@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 630,
+ "concursoEspecial": false,
+ "data": "28/04/2011",
+ "dataProximoConcurso": "02/05/2011",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "06",
+  "07",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "22",
+  "20",
+  "13",
+  "02",
+  "17",
+  "18",
+  "07",
+  "24",
+  "12",
+  "01",
+  "14",
+  "25",
+  "04",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em RIBEIRÃO DAS NEVES, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARMAÇÃO DOS BÚZIOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 782676.15
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 638,
+   "valorPremio": 1502.16
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21857,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 246268,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1306143,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 631,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18093281.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

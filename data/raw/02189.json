@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2189,
+ "concursoEspecial": false,
+ "data": "24/03/2021",
+ "dataProximoConcurso": "25/03/2021",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "04",
+  "22",
+  "19",
+  "11",
+  "05",
+  "06",
+  "01",
+  "10",
+  "24",
+  "14",
+  "13",
+  "17",
+  "08",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BOA VISTA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TIETE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 562642.9
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 961,
+   "valorPremio": 350.74
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11251,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 114691,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 546932,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2190,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 56209940.99,
+ "valorAcumuladoConcurso_0_5": 1786422.46,
+ "valorAcumuladoProximoConcurso": 1786422.46,
+ "valorArrecadado": 15584012.5,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

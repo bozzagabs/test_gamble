@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3672,
+ "concursoEspecial": false,
+ "data": "28/04/2026",
+ "dataProximoConcurso": "29/04/2026",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "23",
+  "03",
+  "16",
+  "01",
+  "13",
+  "20",
+  "10",
+  "14",
+  "09",
+  "24",
+  "05",
+  "07",
+  "11",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PIATA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO GABRIEL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARACOIABA DA SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 916809.17
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 505,
+   "valorPremio": 1206.0
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18035,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 198733,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 951885,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3673,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 99437736.52,
+ "valorAcumuladoConcurso_0_5": 591489.78,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 33709861.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

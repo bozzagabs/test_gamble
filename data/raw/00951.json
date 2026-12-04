@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 951,
+ "concursoEspecial": false,
+ "data": "30/08/2013",
+ "dataProximoConcurso": "06/09/2013",
+ "dezenas": [
+  "03",
+  "07",
+  "08",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "07",
+  "25",
+  "19",
+  "10",
+  "17",
+  "14",
+  "09",
+  "15",
+  "03",
+  "22",
+  "08",
+  "13",
+  "20",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PRESIDENTE VENCESLAU, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO FORMOSO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "A Lotofácil da Independência, concurso especial 952, com apostas até 19h de sexta (06/09). O sorteio será realizado às 10h do dia 07/09 (sábado).",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1307191.51
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 531,
+   "valorPremio": 1082.08
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19677,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 259631,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1345575,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 952,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 53638197.84,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17676410.0,
+ "valorEstimadoProximoConcurso": 70000000.0
+}

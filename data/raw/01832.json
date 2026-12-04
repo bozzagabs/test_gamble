@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1832,
+ "concursoEspecial": false,
+ "data": "26/06/2019",
+ "dataProximoConcurso": "28/06/2019",
+ "dezenas": [
+  "02",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "10",
+  "21",
+  "07",
+  "08",
+  "20",
+  "22",
+  "02",
+  "11",
+  "23",
+  "25",
+  "09",
+  "18",
+  "24",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA CRUZ DO ESCALVADO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BOA VISTA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1228186.65
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 319,
+   "valorPremio": 2369.3
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14125,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 146367,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 945488,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1833,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 57271817.26,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24530996.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

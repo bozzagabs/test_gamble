@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1160,
+ "concursoEspecial": false,
+ "data": "19/01/2015",
+ "dataProximoConcurso": "21/01/2015",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "15",
+  "16",
+  "17",
+  "18",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "17",
+  "06",
+  "04",
+  "22",
+  "18",
+  "10",
+  "16",
+  "11",
+  "05",
+  "25",
+  "15",
+  "08",
+  "02",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em GURUPI, TO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELÉM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA INÊS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "OSÓRIO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 688006.87
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 424,
+   "valorPremio": 1497.84
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16434,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 222231,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1185333,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1161,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 24043614.84,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21972724.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

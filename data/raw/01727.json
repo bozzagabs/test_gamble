@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1727,
+ "concursoEspecial": false,
+ "data": "22/10/2018",
+ "dataProximoConcurso": "24/10/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "16",
+  "20",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "01",
+  "13",
+  "05",
+  "10",
+  "06",
+  "20",
+  "22",
+  "02",
+  "16",
+  "24",
+  "15",
+  "09",
+  "14",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CIANORTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BAURU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1108458.91
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 327,
+   "valorPremio": 2086.02
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13021,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 163677,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 952328,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1728,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 8742275.57,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23648592.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

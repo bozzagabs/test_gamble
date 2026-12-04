@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 1361,
+ "concursoEspecial": false,
+ "data": "13/05/2016",
+ "dataProximoConcurso": "16/05/2016",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "14",
+  "11",
+  "19",
+  "04",
+  "25",
+  "18",
+  "15",
+  "20",
+  "12",
+  "23",
+  "17",
+  "13",
+  "01",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SORRISO, MT",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ITAPIPOCA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO BRILHANTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Florianópolis",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MONTE MOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 486538.18
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 319,
+   "valorPremio": 2346.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11848,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 140601,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 841540,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1362,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 42338252.85,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23240296.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

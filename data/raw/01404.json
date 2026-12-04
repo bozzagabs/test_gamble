@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1404,
+ "concursoEspecial": false,
+ "data": "22/08/2016",
+ "dataProximoConcurso": "24/08/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "08",
+  "10",
+  "11",
+  "13",
+  "15",
+  "16",
+  "18",
+  "19",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "25",
+  "01",
+  "02",
+  "03",
+  "16",
+  "15",
+  "18",
+  "21",
+  "13",
+  "19",
+  "10",
+  "04",
+  "08",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Caixa Loterias em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 829,
+   "valorPremio": 844.76
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14065,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 159685,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 865433,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1405,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 60064636.92,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1593201.8,
+ "valorArrecadado": 19659044.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

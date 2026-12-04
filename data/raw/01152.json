@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1152,
+ "concursoEspecial": false,
+ "data": "31/12/2014",
+ "dataProximoConcurso": "02/01/2015",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "09",
+  "10",
+  "12",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "19",
+  "03",
+  "18",
+  "04",
+  "20",
+  "22",
+  "08",
+  "09",
+  "16",
+  "07",
+  "05",
+  "25",
+  "12",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em POSSE, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARACRUZ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 778768.69
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 259,
+   "valorPremio": 1850.36
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9757,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 135337,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 836435,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1153,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 20614754.63,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15654193.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

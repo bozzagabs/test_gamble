@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1869,
+ "concursoEspecial": false,
+ "data": "25/09/2019",
+ "dataProximoConcurso": "27/09/2019",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "24",
+  "23",
+  "04",
+  "17",
+  "25",
+  "13",
+  "21",
+  "22",
+  "02",
+  "01",
+  "14",
+  "11",
+  "10",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2252907.76
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 434,
+   "valorPremio": 1597.24
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17078,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 236418,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1189840,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1870,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 4225981.95,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 27551810.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

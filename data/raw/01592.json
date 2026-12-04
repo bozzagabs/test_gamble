@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1592,
+ "concursoEspecial": false,
+ "data": "29/11/2017",
+ "dataProximoConcurso": "01/12/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "12",
+  "14",
+  "15",
+  "16",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "22",
+  "02",
+  "03",
+  "15",
+  "14",
+  "06",
+  "25",
+  "16",
+  "20",
+  "19",
+  "01",
+  "05",
+  "09",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CARDOSO MOREIRA, RJ",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 337,
+   "valorPremio": 1831.57
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12177,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 168761,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 899895,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1593,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 15978142.65,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2006022.61,
+ "valorArrecadado": 22150422.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

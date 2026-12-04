@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2368,
+ "concursoEspecial": false,
+ "data": "09/11/2021",
+ "dataProximoConcurso": "10/11/2021",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "16",
+  "18",
+  "19",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "04",
+  "16",
+  "12",
+  "03",
+  "23",
+  "22",
+  "10",
+  "07",
+  "18",
+  "11",
+  "14",
+  "09",
+  "19",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PATROCINIO DO MURIAE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NOVA MUTUM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 619697.19
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 424,
+   "valorPremio": 875.58
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12063,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 139829,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 622568,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2369,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 19456399.72,
+ "valorAcumuladoConcurso_0_5": 2276822.22,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17689625.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

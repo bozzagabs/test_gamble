@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 916,
+ "concursoEspecial": false,
+ "data": "10/06/2013",
+ "dataProximoConcurso": "12/06/2013",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "11",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "24",
+  "17",
+  "05",
+  "19",
+  "04",
+  "13",
+  "18",
+  "03",
+  "23",
+  "07",
+  "01",
+  "02",
+  "14",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BALNEÁRIO PIÇARRAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1466315.15
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 595,
+   "valorPremio": 1083.25
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 24818,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 250098,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1382286,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 917,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 41066074.73,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18717087.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

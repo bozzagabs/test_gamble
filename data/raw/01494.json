@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1494,
+ "concursoEspecial": false,
+ "data": "03/04/2017",
+ "dataProximoConcurso": "05/04/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "17",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "09",
+  "13",
+  "11",
+  "03",
+  "20",
+  "19",
+  "04",
+  "25",
+  "15",
+  "10",
+  "22",
+  "12",
+  "17",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Caixa Loterias em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TERESINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOSÉ DO RIO PRETO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 505284.94
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 457,
+   "valorPremio": 1458.0
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16571,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 203250,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1048683,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1495,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 35408994.98,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21877412.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

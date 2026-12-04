@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2493,
+ "concursoEspecial": false,
+ "data": "09/04/2022",
+ "dataProximoConcurso": "11/04/2022",
+ "dezenas": [
+  "02",
+  "03",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "21",
+  "16",
+  "07",
+  "10",
+  "25",
+  "12",
+  "11",
+  "06",
+  "09",
+  "03",
+  "20",
+  "14",
+  "15",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RECIFE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1334431.94
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 264,
+   "valorPremio": 1514.07
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9716,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 115188,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 598842,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2494,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 66990315.36,
+ "valorAcumuladoConcurso_0_5": 845677.82,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17217342.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

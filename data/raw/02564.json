@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2564,
+ "concursoEspecial": false,
+ "data": "05/07/2022",
+ "dataProximoConcurso": "06/07/2022",
+ "dezenas": [
+  "02",
+  "04",
+  "06",
+  "07",
+  "08",
+  "11",
+  "15",
+  "16",
+  "17",
+  "18",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "06",
+  "15",
+  "18",
+  "16",
+  "25",
+  "23",
+  "21",
+  "17",
+  "11",
+  "08",
+  "24",
+  "04",
+  "02",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BARRA DO GARCAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1556317.42
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 201,
+   "valorPremio": 1623.51
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9755,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 102792,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 570055,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2565,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 93748856.45,
+ "valorAcumuladoConcurso_0_5": 955529.23,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17780980.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

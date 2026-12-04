@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 409,
+ "concursoEspecial": false,
+ "data": "16/03/2009",
+ "dataProximoConcurso": "19/03/2009",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "06",
+  "07",
+  "08",
+  "10",
+  "14",
+  "16",
+  "17",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "06",
+  "14",
+  "20",
+  "08",
+  "07",
+  "23",
+  "25",
+  "04",
+  "02",
+  "10",
+  "16",
+  "21",
+  "01",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em UMUARAMA, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 3,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: BARRETOS/SP, NOVA FRIBURGO/RJ, CAPÃO DA CANOA/RS, ALTO GARÇAS/MT, CRUZEIRO/SP, CASCAVEL/PR E ITATIBA/SP.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 7,
+   "valorPremio": 217932.87
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 715,
+   "valorPremio": 914.41
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 34068,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 265339,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1290730,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 410,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1400000.0
+}

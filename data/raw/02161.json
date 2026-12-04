@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2161,
+ "concursoEspecial": false,
+ "data": "19/02/2021",
+ "dataProximoConcurso": "20/02/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "15",
+  "22",
+  "02",
+  "06",
+  "18",
+  "25",
+  "19",
+  "14",
+  "24",
+  "09",
+  "05",
+  "07",
+  "01",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO JERONIMO DA SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1333409.21
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 361,
+   "valorPremio": 1106.39
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11445,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 136557,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 692969,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2162,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 47100258.45,
+ "valorAcumuladoConcurso_0_5": 215066.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18890222.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 566,
+ "concursoEspecial": false,
+ "data": "16/09/2010",
+ "dataProximoConcurso": "20/09/2010",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "07",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "20",
+  "16",
+  "04",
+  "01",
+  "09",
+  "07",
+  "17",
+  "03",
+  "14",
+  "15",
+  "21",
+  "11",
+  "19",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em TEIXEIRA DE FREITAS, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RESENDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1442873.72
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 597,
+   "valorPremio": 1479.71
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19734,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 269743,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1352743,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 567,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17996462.5,
+ "valorEstimadoProximoConcurso": 1400000.0
+}

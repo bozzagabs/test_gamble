@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2968,
+ "concursoEspecial": false,
+ "data": "01/12/2023",
+ "dataProximoConcurso": "02/12/2023",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "07",
+  "20",
+  "19",
+  "05",
+  "02",
+  "04",
+  "06",
+  "18",
+  "13",
+  "14",
+  "09",
+  "21",
+  "10",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARMAZEM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 754666.63
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 285,
+   "valorPremio": 1586.33
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9477,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 113095,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 587971,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2969,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 28549528.01,
+ "valorAcumuladoConcurso_0_5": 1726374.07,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19946949.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

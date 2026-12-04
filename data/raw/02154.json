@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2154,
+ "concursoEspecial": false,
+ "data": "09/02/2021",
+ "dataProximoConcurso": "10/02/2021",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "20",
+  "16",
+  "11",
+  "19",
+  "04",
+  "18",
+  "03",
+  "23",
+  "05",
+  "24",
+  "10",
+  "08",
+  "12",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 741317.57
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 296,
+   "valorPremio": 1500.36
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9517,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 109908,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 601670,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2155,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 44324533.47,
+ "valorAcumuladoConcurso_0_5": 960095.55,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17904417.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

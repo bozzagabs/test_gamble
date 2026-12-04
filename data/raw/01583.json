@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1583,
+ "concursoEspecial": false,
+ "data": "08/11/2017",
+ "dataProximoConcurso": "10/11/2017",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "04",
+  "19",
+  "16",
+  "07",
+  "09",
+  "15",
+  "25",
+  "17",
+  "10",
+  "14",
+  "23",
+  "20",
+  "02",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em BRASÍLIA, DF",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MINEIROS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1186191.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 350,
+   "valorPremio": 2085.61
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13874,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 172953,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 953436,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1584,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 12170931.34,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24657558.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

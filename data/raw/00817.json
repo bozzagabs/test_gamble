@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 817,
+ "concursoEspecial": false,
+ "data": "17/10/2012",
+ "dataProximoConcurso": "19/10/2012",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "10",
+  "11",
+  "12",
+  "17",
+  "18",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "23",
+  "08",
+  "04",
+  "25",
+  "12",
+  "17",
+  "24",
+  "11",
+  "20",
+  "18",
+  "02",
+  "03",
+  "05",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTA CRUZ DO SUL, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANTO DO BURITI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 6.058.490,86.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 722468.13
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 610,
+   "valorPremio": 1041.2
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21700,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 260178,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1373657,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 818,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18587293.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

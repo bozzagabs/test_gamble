@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 454,
+ "concursoEspecial": false,
+ "data": "20/08/2009",
+ "dataProximoConcurso": "24/08/2009",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "07",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "06",
+  "04",
+  "24",
+  "20",
+  "17",
+  "22",
+  "19",
+  "25",
+  "03",
+  "13",
+  "11",
+  "15",
+  "07",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTANA, AP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 485,
+   "valorPremio": 1420.19
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20691,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 261766,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1519792,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 455,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1607172.77,
+ "valorArrecadado": 17205022.0,
+ "valorEstimadoProximoConcurso": 3500000.0
+}

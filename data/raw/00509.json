@@ -1,0 +1,160 @@
+{
+ "acumulou": false,
+ "concurso": 509,
+ "concursoEspecial": false,
+ "data": "01/03/2010",
+ "dataProximoConcurso": "04/03/2010",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "09",
+  "11",
+  "12",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "11",
+  "17",
+  "01",
+  "03",
+  "24",
+  "15",
+  "09",
+  "25",
+  "05",
+  "12",
+  "06",
+  "19",
+  "16",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO JOÃO BATISTA, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "POJUCA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOÃO DEL REI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MANDAGUARI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAXIAS DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Aracaju",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MOITA BONITA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARAÇATUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 9,
+   "valorPremio": 160612.17
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 898,
+   "valorPremio": 985.52
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 25538,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 265722,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1269135,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 510,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17652985.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

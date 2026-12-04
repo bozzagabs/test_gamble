@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1054,
+ "concursoEspecial": false,
+ "data": "12/05/2014",
+ "dataProximoConcurso": "14/05/2014",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "15",
+  "09",
+  "05",
+  "03",
+  "24",
+  "17",
+  "12",
+  "06",
+  "16",
+  "04",
+  "02",
+  "25",
+  "18",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em OSASCO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 426,
+   "valorPremio": 1366.15
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15144,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 200998,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1138535,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1055,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 38044110.06,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1891434.18,
+ "valorArrecadado": 20458717.5,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

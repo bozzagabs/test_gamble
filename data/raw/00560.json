@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 560,
+ "concursoEspecial": false,
+ "data": "26/08/2010",
+ "dataProximoConcurso": "30/08/2010",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "09",
+  "10",
+  "12",
+  "14",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "04",
+  "18",
+  "21",
+  "23",
+  "25",
+  "12",
+  "24",
+  "10",
+  "19",
+  "09",
+  "20",
+  "02",
+  "14",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAÇAPAVA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO FÉLIX DO ARAGUAIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "AMPARO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARAÇATUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO VICENTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 314489.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 604,
+   "valorPremio": 1275.13
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20649,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 244953,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1235083,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 561,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16215326.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

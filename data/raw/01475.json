@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1475,
+ "concursoEspecial": false,
+ "data": "15/02/2017",
+ "dataProximoConcurso": "17/02/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "09",
+  "10",
+  "12",
+  "13",
+  "15",
+  "18",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "15",
+  "18",
+  "13",
+  "02",
+  "20",
+  "03",
+  "01",
+  "21",
+  "09",
+  "06",
+  "10",
+  "25",
+  "12",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em LAGOA DA PRATA, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "VITÓRIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO MOURÃO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 288501.08
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 724,
+   "valorPremio": 875.78
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19115,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 205439,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1044763,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1476,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 28169012.48,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21627130.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

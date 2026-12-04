@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2377,
+ "concursoEspecial": false,
+ "data": "20/11/2021",
+ "dataProximoConcurso": "22/11/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "10",
+  "12",
+  "14",
+  "18",
+  "19",
+  "20",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "01",
+  "02",
+  "08",
+  "18",
+  "14",
+  "12",
+  "24",
+  "04",
+  "06",
+  "05",
+  "03",
+  "09",
+  "20",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 371197.33
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 238,
+   "valorPremio": 1401.53
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11845,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 100542,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 532942,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2378,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 23264243.75,
+ "valorAcumuladoConcurso_0_5": 1922326.7,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15068362.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

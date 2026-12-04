@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 2013,
+ "concursoEspecial": false,
+ "data": "17/08/2020",
+ "dataProximoConcurso": "18/08/2020",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "07",
+  "08",
+  "10",
+  "11",
+  "14",
+  "16",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "25",
+  "01",
+  "21",
+  "19",
+  "14",
+  "11",
+  "23",
+  "02",
+  "16",
+  "24",
+  "20",
+  "10",
+  "04",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO LUIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PINHAIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "AVARE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 547050.76
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 578,
+   "valorPremio": 905.44
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16161,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 169887,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 825856,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2014,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 78958145.21,
+ "valorAcumuladoConcurso_0_5": 672601.03,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23663052.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

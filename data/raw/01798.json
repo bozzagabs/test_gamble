@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1798,
+ "concursoEspecial": false,
+ "data": "08/04/2019",
+ "dataProximoConcurso": "10/04/2019",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "09",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "19",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "09",
+  "03",
+  "02",
+  "13",
+  "12",
+  "16",
+  "14",
+  "23",
+  "21",
+  "15",
+  "04",
+  "19",
+  "07",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO VELHO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VIAMÃO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1029167.23
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 388,
+   "valorPremio": 1632.31
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16474,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 205735,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1101576,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1799,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 41453024.6,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 25157224.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3709,
+ "concursoEspecial": false,
+ "data": "12/06/2026",
+ "dataProximoConcurso": "13/06/2026",
+ "dezenas": [
+  "01",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "18",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "09",
+  "24",
+  "14",
+  "01",
+  "19",
+  "10",
+  "25",
+  "23",
+  "07",
+  "06",
+  "18",
+  "20",
+  "04",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO JOAO DAS MISSOES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 574502.08
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 288,
+   "valorPremio": 1792.56
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9453,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 100816,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 552305,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3710,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 117161677.23,
+ "valorAcumuladoConcurso_0_5": 3250138.24,
+ "valorAcumuladoProximoConcurso": 3250138.24,
+ "valorArrecadado": 21876288.0,
+ "valorEstimadoProximoConcurso": 8000000.0
+}

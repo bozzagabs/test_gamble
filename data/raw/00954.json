@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 954,
+ "concursoEspecial": false,
+ "data": "11/09/2013",
+ "dataProximoConcurso": "13/09/2013",
+ "dezenas": [
+  "03",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "14",
+  "25",
+  "23",
+  "06",
+  "20",
+  "13",
+  "08",
+  "24",
+  "03",
+  "16",
+  "18",
+  "12",
+  "10",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em NOVA ODESSA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "NILÓPOIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BOTUCATU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUARATINGUETÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 348758.66
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1216,
+   "valorPremio": 504.27
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 41600,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 399445,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1612147,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 955,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 627405.6,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21839597.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

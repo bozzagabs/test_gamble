@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 355,
+ "concursoEspecial": false,
+ "data": "04/09/2008",
+ "dataProximoConcurso": "08/09/2008",
+ "dezenas": [
+  "02",
+  "04",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "18",
+  "19",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "11",
+  "23",
+  "13",
+  "08",
+  "04",
+  "19",
+  "25",
+  "18",
+  "07",
+  "10",
+  "06",
+  "09",
+  "15",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em TABOÃO DA SERRA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: SÃO PAULO/SP, PASSOS/MG, CAÇAPAVA DO SUL/RS E NITERÓI/RJ.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 289376.69
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 591,
+   "valorPremio": 839.38
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18493,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 253429,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1444467,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 356,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2196,
+ "concursoEspecial": false,
+ "data": "01/04/2021",
+ "dataProximoConcurso": "03/04/2021",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "13",
+  "15",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "04",
+  "11",
+  "23",
+  "24",
+  "25",
+  "20",
+  "18",
+  "21",
+  "17",
+  "05",
+  "06",
+  "08",
+  "15",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GUARATUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VIDEIRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 435600.93
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 682,
+   "valorPremio": 382.63
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15723,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 147426,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 586650,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2197,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 58396190.14,
+ "valorAcumuladoConcurso_0_5": 1159186.14,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15704642.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

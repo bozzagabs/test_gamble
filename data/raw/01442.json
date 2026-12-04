@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1442,
+ "concursoEspecial": false,
+ "data": "30/11/2016",
+ "dataProximoConcurso": "02/12/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "07",
+  "09",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "12",
+  "15",
+  "16",
+  "20",
+  "11",
+  "09",
+  "21",
+  "03",
+  "02",
+  "19",
+  "13",
+  "07",
+  "17",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO GABRIEL DA PALHA, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ANDRADINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 852233.93
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 318,
+   "valorPremio": 1649.22
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12537,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 165425,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 896706,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1443,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 14712203.29,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20547162.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

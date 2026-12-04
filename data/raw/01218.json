@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1218,
+ "concursoEspecial": false,
+ "data": "05/06/2015",
+ "dataProximoConcurso": "08/06/2015",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "18",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "02",
+  "21",
+  "05",
+  "13",
+  "18",
+  "03",
+  "07",
+  "09",
+  "14",
+  "23",
+  "10",
+  "20",
+  "04",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "ESTÚDIO DE TV em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "UBATUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1052205.73
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 621,
+   "valorPremio": 744.77
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 24018,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 187786,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 928005,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1219,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 47793240.06,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18190288.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

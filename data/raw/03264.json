@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3264,
+ "concursoEspecial": false,
+ "data": "09/12/2024",
+ "dataProximoConcurso": "10/12/2024",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "13",
+  "23",
+  "20",
+  "09",
+  "14",
+  "10",
+  "06",
+  "05",
+  "25",
+  "07",
+  "04",
+  "16",
+  "03",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SITIO NOVO DO TOCANTINS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1426307.71
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 287,
+   "valorPremio": 1488.62
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10496,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 125957,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 630737,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3265,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 32598981.62,
+ "valorAcumuladoConcurso_0_5": 1220178.31,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20317902.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1843,
+ "concursoEspecial": false,
+ "data": "22/07/2019",
+ "dataProximoConcurso": "24/07/2019",
+ "dezenas": [
+  "04",
+  "06",
+  "07",
+  "08",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "06",
+  "17",
+  "21",
+  "08",
+  "14",
+  "12",
+  "24",
+  "19",
+  "22",
+  "16",
+  "20",
+  "11",
+  "04",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPINA VERDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Canal Eletrônico",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "XX"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "O GANHADOR DO CANAL ELETRÔNICO, DO PRÊMIO PRINCIPAL, É DE BARRA MANSA/RJ.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1238406.24
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 374,
+   "valorPremio": 2037.69
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13126,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 169792,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 990216,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1844,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 62893445.8,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 25433556.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

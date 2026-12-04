@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 3445,
+ "concursoEspecial": false,
+ "data": "17/07/2025",
+ "dataProximoConcurso": "18/07/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "09",
+  "11",
+  "12",
+  "14",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "12",
+  "14",
+  "01",
+  "18",
+  "09",
+  "04",
+  "20",
+  "19",
+  "02",
+  "25",
+  "21",
+  "06",
+  "22",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 205,
+   "valorPremio": 1777.14
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6963,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 83711,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 473198,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3446,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 120416889.91,
+ "valorAcumuladoConcurso_0_5": 1258942.37,
+ "valorAcumuladoProximoConcurso": 1737490.56,
+ "valorArrecadado": 19939437.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

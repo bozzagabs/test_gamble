@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2793,
+ "concursoEspecial": false,
+ "data": "20/04/2023",
+ "dataProximoConcurso": "22/04/2023",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "13",
+  "14",
+  "15",
+  "18",
+  "20",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "03",
+  "21",
+  "22",
+  "13",
+  "05",
+  "14",
+  "02",
+  "15",
+  "04",
+  "06",
+  "24",
+  "08",
+  "07",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO MOURAO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1570690.53
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 308,
+   "valorPremio": 1527.54
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9799,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 121070,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 654210,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2794,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 71861375.65,
+ "valorAcumuladoConcurso_0_5": 681203.57,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19252197.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1797,
+ "concursoEspecial": false,
+ "data": "05/04/2019",
+ "dataProximoConcurso": "08/04/2019",
+ "dezenas": [
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "06",
+  "05",
+  "07",
+  "24",
+  "11",
+  "18",
+  "09",
+  "14",
+  "03",
+  "15",
+  "25",
+  "17",
+  "10",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UBERABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Florianópolis",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 790231.48
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 366,
+   "valorPremio": 1993.02
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14511,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 197184,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1169331,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1798,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 40978024.34,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 27117712.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

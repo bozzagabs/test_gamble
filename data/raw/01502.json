@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1502,
+ "concursoEspecial": false,
+ "data": "22/04/2017",
+ "dataProximoConcurso": "24/04/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "11",
+  "12",
+  "13",
+  "15",
+  "17",
+  "18",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "18",
+  "22",
+  "03",
+  "17",
+  "13",
+  "15",
+  "11",
+  "24",
+  "02",
+  "12",
+  "05",
+  "20",
+  "07",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em SÃO FIDÉLIS, RJ",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 454,
+   "valorPremio": 1071.28
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19681,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 165975,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 841016,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1503,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 38053020.86,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1106475.68,
+ "valorArrecadado": 17341230.0,
+ "valorEstimadoProximoConcurso": 3500000.0
+}

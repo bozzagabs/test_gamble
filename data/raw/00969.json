@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 969,
+ "concursoEspecial": false,
+ "data": "16/10/2013",
+ "dataProximoConcurso": "18/10/2013",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "09",
+  "10",
+  "11",
+  "12",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "17",
+  "20",
+  "18",
+  "05",
+  "01",
+  "04",
+  "12",
+  "24",
+  "03",
+  "10",
+  "22",
+  "19",
+  "11",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTA HELENA DE GOIÁS, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PALMAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1852893.52
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 349,
+   "valorPremio": 1633.59
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14365,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 213655,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1241095,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 970,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 6721346.44,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19134560.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

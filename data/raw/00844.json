@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 844,
+ "concursoEspecial": false,
+ "data": "19/12/2012",
+ "dataProximoConcurso": "21/12/2012",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "07",
+  "08",
+  "09",
+  "10",
+  "12",
+  "15",
+  "16",
+  "17",
+  "19",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "24",
+  "08",
+  "17",
+  "22",
+  "12",
+  "19",
+  "01",
+  "03",
+  "15",
+  "10",
+  "16",
+  "05",
+  "09",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MACEIÓ, AL",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ANANINDEUA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PATO BRANCO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PALMEIRA DAS MISSÕES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA: R$ 15.585.060,78.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 428223.99
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1228,
+   "valorPremio": 459.84
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 27512,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 263661,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1262197,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 845,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17358705.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

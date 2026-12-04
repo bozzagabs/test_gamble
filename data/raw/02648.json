@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2648,
+ "concursoEspecial": false,
+ "data": "26/10/2022",
+ "dataProximoConcurso": "27/10/2022",
+ "dezenas": [
+  "04",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "18",
+  "11",
+  "16",
+  "12",
+  "07",
+  "25",
+  "14",
+  "10",
+  "15",
+  "13",
+  "08",
+  "04",
+  "22",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GUAXUPE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RONDONOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 703410.94
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 209,
+   "valorPremio": 1411.38
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9188,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 117537,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 630572,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2649,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 14413399.35,
+ "valorAcumuladoConcurso_0_5": 1908681.86,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17991822.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

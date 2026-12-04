@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 561,
+ "concursoEspecial": false,
+ "data": "30/08/2010",
+ "dataProximoConcurso": "02/09/2010",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "17",
+  "18",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "12",
+  "15",
+  "06",
+  "02",
+  "03",
+  "17",
+  "09",
+  "11",
+  "21",
+  "10",
+  "20",
+  "04",
+  "13",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTA ROSA DE VITERBO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TERESINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARARAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 755984.07
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 715,
+   "valorPremio": 1294.67
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18107,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 220613,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1249894,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 562,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17128428.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

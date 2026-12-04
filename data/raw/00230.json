@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 230,
+ "concursoEspecial": false,
+ "data": "21/06/2007",
+ "dataProximoConcurso": "25/06/2007",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "17",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "01",
+  "04",
+  "24",
+  "17",
+  "22",
+  "08",
+  "11",
+  "02",
+  "05",
+  "15",
+  "13",
+  "14",
+  "03",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTA TERESA, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Rateio em processamento. Tente mais tarde.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 912992.46
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 656,
+   "valorPremio": 594.21
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21649,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 267144,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1107051,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 231,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1100000.0
+}

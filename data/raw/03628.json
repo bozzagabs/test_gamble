@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3628,
+ "concursoEspecial": false,
+ "data": "05/03/2026",
+ "dataProximoConcurso": "06/03/2026",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "13",
+  "15",
+  "16",
+  "17",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "16",
+  "24",
+  "15",
+  "02",
+  "03",
+  "06",
+  "20",
+  "23",
+  "10",
+  "09",
+  "25",
+  "17",
+  "21",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SENHOR DO BONFIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CASTILHO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 829367.37
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 288,
+   "valorPremio": 1725.19
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9924,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 115558,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 572811,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3629,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 76740646.92,
+ "valorAcumuladoConcurso_0_5": 2987652.85,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22372227.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1802,
+ "concursoEspecial": false,
+ "data": "17/04/2019",
+ "dataProximoConcurso": "20/04/2019",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "08",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "12",
+  "02",
+  "21",
+  "05",
+  "16",
+  "25",
+  "15",
+  "20",
+  "08",
+  "24",
+  "23",
+  "19",
+  "14",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "NANUQUE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTANA DO JACARÉ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1077204.33
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 370,
+   "valorPremio": 1791.61
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14256,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 180514,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1055994,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1803,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 43215470.53,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24655938.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

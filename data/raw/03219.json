@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3219,
+ "concursoEspecial": false,
+ "data": "14/10/2024",
+ "dataProximoConcurso": "15/10/2024",
+ "dezenas": [
+  "01",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "13",
+  "01",
+  "10",
+  "18",
+  "24",
+  "20",
+  "19",
+  "14",
+  "25",
+  "23",
+  "16",
+  "12",
+  "08",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PIRACICABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 812659.82
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 304,
+   "valorPremio": 1601.47
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11840,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 125901,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 684113,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3220,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 12071738.66,
+ "valorAcumuladoConcurso_0_5": 2579601.25,
+ "valorAcumuladoProximoConcurso": 2579601.25,
+ "valorArrecadado": 22412148.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

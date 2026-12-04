@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2513,
+ "concursoEspecial": false,
+ "data": "05/05/2022",
+ "dataProximoConcurso": "06/05/2022",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "11",
+  "12",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "19",
+  "12",
+  "02",
+  "17",
+  "04",
+  "06",
+  "24",
+  "20",
+  "03",
+  "23",
+  "07",
+  "11",
+  "16",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ELDORADO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 790992.44
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 321,
+   "valorPremio": 1476.21
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9529,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 108440,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 564719,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2514,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 74085409.72,
+ "valorAcumuladoConcurso_0_5": 707610.34,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17973117.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,152 @@
+{
+ "acumulou": false,
+ "concurso": 559,
+ "concursoEspecial": false,
+ "data": "23/08/2010",
+ "dataProximoConcurso": "26/08/2010",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "07",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "14",
+  "16",
+  "01",
+  "07",
+  "11",
+  "05",
+  "10",
+  "21",
+  "23",
+  "02",
+  "20",
+  "22",
+  "13",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAÇAPAVA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "LEOPOLDINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PARÁ DE MINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UBERLÂNDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FAGUNDES VARELA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NOVO HAMBURGO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOSÉ DOS CAMPOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 8,
+   "valorPremio": 201461.22
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 686,
+   "valorPremio": 1438.4
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19343,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 226706,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1195704,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 560,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17387301.25,
+ "valorEstimadoProximoConcurso": 1400000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2503,
+ "concursoEspecial": false,
+ "data": "23/04/2022",
+ "dataProximoConcurso": "25/04/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "18",
+  "19",
+  "20",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "09",
+  "01",
+  "20",
+  "06",
+  "02",
+  "22",
+  "18",
+  "12",
+  "07",
+  "11",
+  "04",
+  "19",
+  "13",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ANAPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 630795.01
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 253,
+   "valorPremio": 1493.65
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8772,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 106906,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 572862,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2504,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 70617065.64,
+ "valorAcumuladoConcurso_0_5": 673128.03,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16285027.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

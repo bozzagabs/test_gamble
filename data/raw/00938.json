@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 938,
+ "concursoEspecial": false,
+ "data": "31/07/2013",
+ "dataProximoConcurso": "02/08/2013",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "10",
+  "11",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "06",
+  "07",
+  "17",
+  "20",
+  "15",
+  "11",
+  "25",
+  "13",
+  "16",
+  "18",
+  "03",
+  "04",
+  "10",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JOÃO PESSOA, PB",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "EMBU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 837484.55
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 345,
+   "valorPremio": 1493.84
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12679,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 194650,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1132978,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 939,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 48773755.55,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17368430.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

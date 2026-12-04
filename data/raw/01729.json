@@ -1,0 +1,144 @@
+{
+ "acumulou": false,
+ "concurso": 1729,
+ "concursoEspecial": false,
+ "data": "26/10/2018",
+ "dataProximoConcurso": "29/10/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "16",
+  "18",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "12",
+  "09",
+  "25",
+  "10",
+  "14",
+  "06",
+  "18",
+  "16",
+  "02",
+  "01",
+  "04",
+  "11",
+  "24",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JEQUIÉ, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MACEIÓ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AL"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UBERLÂNDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO NOVO DO PARECIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CASCAVEL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAQUI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 7,
+   "valorPremio": 327645.55
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 633,
+   "valorPremio": 1592.63
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19093,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 196840,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 986735,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1730,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 9711301.25,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 25246602.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

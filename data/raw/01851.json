@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1851,
+ "concursoEspecial": false,
+ "data": "09/08/2019",
+ "dataProximoConcurso": "12/08/2019",
+ "dezenas": [
+  "01",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "13",
+  "16",
+  "19",
+  "20",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "19",
+  "01",
+  "20",
+  "16",
+  "05",
+  "25",
+  "13",
+  "23",
+  "22",
+  "06",
+  "11",
+  "07",
+  "08",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BENTO GONÇALVES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2535410.34
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 355,
+   "valorPremio": 2197.54
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15157,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 207380,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1230670,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1852,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 67030126.61,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 28736786.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

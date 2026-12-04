@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 327,
+ "concursoEspecial": false,
+ "data": "29/05/2008",
+ "dataProximoConcurso": "02/06/2008",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "08",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "08",
+  "04",
+  "14",
+  "03",
+  "16",
+  "01",
+  "15",
+  "13",
+  "12",
+  "17",
+  "21",
+  "23",
+  "02",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CONCEIÇÃO DE MACABU, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: VARGINHA/MG, IPATINGA/MG, BELO JARDIM/PE, MEDIANEIRA/PR.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 241255.81
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 418,
+   "valorPremio": 989.43
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16121,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 223081,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1259895,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 328,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

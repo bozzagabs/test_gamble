@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3095,
+ "concursoEspecial": false,
+ "data": "04/05/2024",
+ "dataProximoConcurso": "06/05/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "19",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "05",
+  "21",
+  "06",
+  "04",
+  "10",
+  "19",
+  "23",
+  "12",
+  "24",
+  "08",
+  "02",
+  "22",
+  "07",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ITABIRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1850733.51
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 151,
+   "valorPremio": 2569.91
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6501,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 94171,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 554735,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3096,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 84878899.22,
+ "valorAcumuladoConcurso_0_5": 1216633.37,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20571753.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

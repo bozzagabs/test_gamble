@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2764,
+ "concursoEspecial": false,
+ "data": "16/03/2023",
+ "dataProximoConcurso": "17/03/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "16",
+  "12",
+  "10",
+  "02",
+  "23",
+  "13",
+  "04",
+  "19",
+  "20",
+  "24",
+  "11",
+  "07",
+  "25",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TRES COROAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1303617.03
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 377,
+   "valorPremio": 1035.76
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11633,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 129628,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 688972,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2765,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 59914985.84,
+ "valorAcumuladoConcurso_0_5": 1008050.08,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18536772.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

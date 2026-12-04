@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 632,
+ "concursoEspecial": false,
+ "data": "05/05/2011",
+ "dataProximoConcurso": "09/05/2011",
+ "dezenas": [
+  "01",
+  "04",
+  "06",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "17",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "10",
+  "13",
+  "06",
+  "16",
+  "25",
+  "11",
+  "21",
+  "08",
+  "22",
+  "17",
+  "14",
+  "01",
+  "20",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CONTAGEM, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ITARANTIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ANÁPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VIANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "LAVRAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 506328.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 762,
+   "valorPremio": 1139.09
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21365,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 229826,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1156578,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 633,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19175585.0,
+ "valorEstimadoProximoConcurso": 1600000.0
+}

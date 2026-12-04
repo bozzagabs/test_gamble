@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3525,
+ "concursoEspecial": false,
+ "data": "29/10/2025",
+ "dataProximoConcurso": "30/10/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "07",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "18",
+  "14",
+  "24",
+  "02",
+  "01",
+  "11",
+  "07",
+  "10",
+  "15",
+  "23",
+  "21",
+  "16",
+  "03",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PEDRO DA ALDEIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTO ANDRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 847987.42
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 236,
+   "valorPremio": 2152.58
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6259,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 75501,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 434957,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3526,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 21815630.86,
+ "valorAcumuladoConcurso_0_5": 1498424.11,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18790943.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

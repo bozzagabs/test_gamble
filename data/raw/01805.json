@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1805,
+ "concursoEspecial": false,
+ "data": "24/04/2019",
+ "dataProximoConcurso": "26/04/2019",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "18",
+  "24",
+  "01",
+  "15",
+  "22",
+  "10",
+  "23",
+  "02",
+  "20",
+  "04",
+  "05",
+  "14",
+  "09",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PARACATU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ALTAMIRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1043460.67
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 480,
+   "valorPremio": 1337.77
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15174,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 181411,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 942037,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1806,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 44291411.4,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23321162.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

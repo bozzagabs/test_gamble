@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2599,
+ "concursoEspecial": false,
+ "data": "15/08/2022",
+ "dataProximoConcurso": "16/08/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "13",
+  "17",
+  "18",
+  "19",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "22",
+  "23",
+  "19",
+  "08",
+  "17",
+  "06",
+  "03",
+  "04",
+  "18",
+  "13",
+  "09",
+  "02",
+  "01",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MAFRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO VICENTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 1183110.65
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 445,
+   "valorPremio": 1491.6
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15253,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 186167,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 939489,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2600,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 107673014.24,
+ "valorAcumuladoConcurso_0_5": 2845685.48,
+ "valorAcumuladoProximoConcurso": 2845685.48,
+ "valorArrecadado": 27788535.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

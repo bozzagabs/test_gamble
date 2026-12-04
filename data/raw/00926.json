@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 926,
+ "concursoEspecial": false,
+ "data": "03/07/2013",
+ "dataProximoConcurso": "05/07/2013",
+ "dezenas": [
+  "01",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "19",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "01",
+  "11",
+  "19",
+  "15",
+  "05",
+  "13",
+  "24",
+  "09",
+  "12",
+  "07",
+  "06",
+  "10",
+  "08",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MINEIROS, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ALCANTARAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BOTUCATU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 878225.88
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 318,
+   "valorPremio": 1699.52
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11117,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 210197,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1104449,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 927,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 44598355.51,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17745471.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

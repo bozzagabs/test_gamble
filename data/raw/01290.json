@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1290,
+ "concursoEspecial": false,
+ "data": "27/11/2015",
+ "dataProximoConcurso": "30/11/2015",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "11",
+  "13",
+  "14",
+  "16",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "23",
+  "11",
+  "16",
+  "03",
+  "13",
+  "06",
+  "14",
+  "20",
+  "04",
+  "21",
+  "05",
+  "22",
+  "01",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CÂNDIDO MOTA, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 255,
+   "valorPremio": 2186.98
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11112,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 147112,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 892183,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1291,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 14208360.02,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1812456.23,
+ "valorArrecadado": 20334992.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

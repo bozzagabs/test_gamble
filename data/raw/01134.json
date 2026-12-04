@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 1134,
+ "concursoEspecial": false,
+ "data": "19/11/2014",
+ "dataProximoConcurso": "21/11/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "02",
+  "17",
+  "13",
+  "14",
+  "23",
+  "11",
+  "04",
+  "20",
+  "01",
+  "25",
+  "18",
+  "08",
+  "12",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MACATUBA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "POÇÕES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NITEROI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOSÉ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PIRACICABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 326065.77
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 554,
+   "valorPremio": 1293.55
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20193,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 253694,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1279332,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1135,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 13180596.03,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21004944.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

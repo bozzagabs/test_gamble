@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 11,
+ "concursoEspecial": false,
+ "data": "08/12/2003",
+ "dataProximoConcurso": "15/12/2003",
+ "dezenas": [
+  "02",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "16",
+  "19",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "09",
+  "08",
+  "19",
+  "20",
+  "22",
+  "06",
+  "10",
+  "11",
+  "16",
+  "07",
+  "25",
+  "23",
+  "02",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em VOTORANTIM, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "ACUMULOU!!! Estimativa de prêmio (15 ACERTOS) próximo concurso: R$4.000.000,00 (QUATRO MILHÕES DE REAIS).",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 306,
+   "valorPremio": 1855.82
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14249,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 216679,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1343171,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 12,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2351000.93,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

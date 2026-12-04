@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2135,
+ "concursoEspecial": false,
+ "data": "18/01/2021",
+ "dataProximoConcurso": "19/01/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "13",
+  "15",
+  "16",
+  "18",
+  "19",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "15",
+  "19",
+  "13",
+  "16",
+  "08",
+  "01",
+  "18",
+  "25",
+  "04",
+  "02",
+  "06",
+  "21",
+  "23",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FLORIANOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 755985.02
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 495,
+   "valorPremio": 914.93
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12670,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 151289,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 685274,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2136,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 36980352.18,
+ "valorAcumuladoConcurso_0_5": 1314116.96,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20161042.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

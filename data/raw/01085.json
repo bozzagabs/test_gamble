@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1085,
+ "concursoEspecial": false,
+ "data": "23/07/2014",
+ "dataProximoConcurso": "25/07/2014",
+ "dezenas": [
+  "03",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "14",
+  "16",
+  "18",
+  "19",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "19",
+  "21",
+  "07",
+  "09",
+  "14",
+  "06",
+  "10",
+  "18",
+  "23",
+  "08",
+  "03",
+  "24",
+  "16",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO MIGUEL DO ARAGUAIA, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BUENÓPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JARDIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 494269.81
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 384,
+   "valorPremio": 1584.2
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17836,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 170952,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1024860,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1086,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 50644166.05,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19793802.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

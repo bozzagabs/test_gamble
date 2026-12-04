@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 334,
+ "concursoEspecial": false,
+ "data": "23/06/2008",
+ "dataProximoConcurso": "26/06/2008",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "07",
+  "08",
+  "11",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "08",
+  "13",
+  "15",
+  "11",
+  "22",
+  "21",
+  "06",
+  "01",
+  "02",
+  "18",
+  "23",
+  "25",
+  "07",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em BARREIRAS, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: BRASÍLIA/DF, RANCHARIA/SP, MACAPÁ/AP, SANTANA DO LIVRAMENTO/RS e PETROLINA DE GOIÁS/GO.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 249447.01
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 564,
+   "valorPremio": 947.75
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 27218,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 227334,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1327880,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 335,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1100000.0
+}

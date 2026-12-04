@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 924,
+ "concursoEspecial": false,
+ "data": "28/06/2013",
+ "dataProximoConcurso": "01/07/2013",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "12",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "08",
+  "17",
+  "02",
+  "20",
+  "07",
+  "06",
+  "12",
+  "18",
+  "01",
+  "10",
+  "19",
+  "14",
+  "24",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTA TERESA, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO FIDÉLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1800682.99
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 672,
+   "valorPremio": 1177.84
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14155,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 191662,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1056793,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 925,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 43846047.58,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17571391.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

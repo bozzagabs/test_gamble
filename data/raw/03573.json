@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3573,
+ "concursoEspecial": false,
+ "data": "27/12/2025",
+ "dataProximoConcurso": "29/12/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "20",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "14",
+  "07",
+  "08",
+  "10",
+  "17",
+  "20",
+  "12",
+  "23",
+  "01",
+  "25",
+  "15",
+  "02",
+  "11",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ABAETETUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARAGUAINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 569570.73
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 266,
+   "valorPremio": 1924.15
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8212,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 97309,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 504315,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3574,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 46380251.12,
+ "valorAcumuladoConcurso_0_5": 770711.46,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20819995.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

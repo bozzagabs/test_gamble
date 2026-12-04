@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2330,
+ "concursoEspecial": false,
+ "data": "23/09/2021",
+ "dataProximoConcurso": "24/09/2021",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "15",
+  "13",
+  "11",
+  "14",
+  "02",
+  "23",
+  "12",
+  "16",
+  "08",
+  "20",
+  "18",
+  "22",
+  "10",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SAO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "VACARIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 3,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 1299104.32
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 603,
+   "valorPremio": 1089.57
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19346,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 212689,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1025666,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2331,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 4504516.47,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 29510500.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

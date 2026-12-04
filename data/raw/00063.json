@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 63,
+ "concursoEspecial": false,
+ "data": "06/12/2004",
+ "dataProximoConcurso": "13/12/2004",
+ "dezenas": [
+  "04",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "19",
+  "22",
+  "17",
+  "10",
+  "04",
+  "25",
+  "09",
+  "24",
+  "08",
+  "16",
+  "11",
+  "21",
+  "12",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em FARROUPILHA, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso: R$1.500.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 870856.42
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 379,
+   "valorPremio": 1969.52
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15221,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 209528,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1301392,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 64,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1821,
+ "concursoEspecial": false,
+ "data": "31/05/2019",
+ "dataProximoConcurso": "03/06/2019",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "09",
+  "10",
+  "13",
+  "14",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "10",
+  "21",
+  "05",
+  "17",
+  "07",
+  "03",
+  "04",
+  "16",
+  "13",
+  "09",
+  "20",
+  "14",
+  "19",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SALVADOR, BA",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 476,
+   "valorPremio": 1650.66
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20673,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 245434,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1211583,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1822,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 51644652.11,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1787508.55,
+ "valorArrecadado": 25725580.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

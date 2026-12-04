@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1914,
+ "concursoEspecial": false,
+ "data": "10/01/2020",
+ "dataProximoConcurso": "13/01/2020",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "08",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "15",
+  "14",
+  "12",
+  "08",
+  "21",
+  "18",
+  "05",
+  "20",
+  "19",
+  "17",
+  "02",
+  "04",
+  "10",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 445,
+   "valorPremio": 1685.25
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17607,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 222425,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1178198,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 1915,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 29618698.51,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2437286.67,
+ "valorArrecadado": 32092477.5,
+ "valorEstimadoProximoConcurso": 6500000.0
+}

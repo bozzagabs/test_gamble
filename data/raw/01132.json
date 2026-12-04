@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1132,
+ "concursoEspecial": false,
+ "data": "14/11/2014",
+ "dataProximoConcurso": "17/11/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "22",
+  "01",
+  "23",
+  "12",
+  "07",
+  "09",
+  "08",
+  "14",
+  "11",
+  "21",
+  "06",
+  "02",
+  "13",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em REALEZA, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "NOVA ERA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PORTEL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 916916.68
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 402,
+   "valorPremio": 1403.62
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16714,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 248052,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1289600,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1133,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 12498292.24,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21895533.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

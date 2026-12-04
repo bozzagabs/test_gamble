@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3462,
+ "concursoEspecial": false,
+ "data": "06/08/2025",
+ "dataProximoConcurso": "07/08/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "17",
+  "13",
+  "16",
+  "24",
+  "19",
+  "01",
+  "20",
+  "10",
+  "18",
+  "15",
+  "02",
+  "09",
+  "14",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JOINVILLE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUARULHOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 1117843.62
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 344,
+   "valorPremio": 1907.7
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13050,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 162791,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 920363,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3463,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 129527283.37,
+ "valorAcumuladoConcurso_0_5": 721189.43,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 37428363.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

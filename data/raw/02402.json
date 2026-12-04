@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2402,
+ "concursoEspecial": false,
+ "data": "20/12/2021",
+ "dataProximoConcurso": "21/12/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "18",
+  "20",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "04",
+  "03",
+  "02",
+  "09",
+  "14",
+  "13",
+  "25",
+  "06",
+  "20",
+  "23",
+  "05",
+  "11",
+  "10",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CARAZINHO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CACHOEIRA PAULISTA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 370337.82
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 321,
+   "valorPremio": 1036.73
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13409,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 144941,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 741668,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2403,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 32851669.79,
+ "valorAcumuladoConcurso_0_5": 410529.74,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18576502.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

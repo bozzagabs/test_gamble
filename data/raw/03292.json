@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3292,
+ "concursoEspecial": false,
+ "data": "13/01/2025",
+ "dataProximoConcurso": "14/01/2025",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "17",
+  "18",
+  "19",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "08",
+  "05",
+  "13",
+  "25",
+  "10",
+  "03",
+  "01",
+  "09",
+  "17",
+  "06",
+  "24",
+  "21",
+  "12",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NOVA LIMA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PINHAIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA MARIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 1223338.55
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 782,
+   "valorPremio": 1150.25
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 24625,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 272500,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1381224,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3293,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 45727659.16,
+ "valorAcumuladoConcurso_0_5": 789250.68,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 43880613.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

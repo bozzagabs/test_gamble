@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 265,
+ "concursoEspecial": false,
+ "data": "22/10/2007",
+ "dataProximoConcurso": "25/10/2007",
+ "dezenas": [
+  "01",
+  "05",
+  "07",
+  "08",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "12",
+  "22",
+  "05",
+  "19",
+  "11",
+  "18",
+  "08",
+  "13",
+  "16",
+  "17",
+  "24",
+  "01",
+  "20",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SIQUEIRA CAMPOS, PR",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 366,
+   "valorPremio": 1649.5
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15895,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 206626,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1269650,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 266,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1408672.99,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 3000000.0
+}

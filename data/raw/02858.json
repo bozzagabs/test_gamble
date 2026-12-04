@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 2858,
+ "concursoEspecial": false,
+ "data": "08/07/2023",
+ "dataProximoConcurso": "10/07/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "08",
+  "11",
+  "12",
+  "13",
+  "15",
+  "17",
+  "19",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "11",
+  "06",
+  "20",
+  "17",
+  "13",
+  "12",
+  "05",
+  "02",
+  "19",
+  "24",
+  "15",
+  "04",
+  "22",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JUINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PARANAVAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO JOSE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CEDRAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 1159430.39
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 591,
+   "valorPremio": 1282.28
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18141,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 201396,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 992649,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2859,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 100643312.03,
+ "valorAcumuladoConcurso_0_5": 2403731.09,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 34016904.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

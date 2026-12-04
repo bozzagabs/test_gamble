@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1652,
+ "concursoEspecial": false,
+ "data": "20/04/2018",
+ "dataProximoConcurso": "23/04/2018",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "10",
+  "11",
+  "14",
+  "16",
+  "17",
+  "18",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "25",
+  "18",
+  "02",
+  "05",
+  "10",
+  "14",
+  "06",
+  "16",
+  "07",
+  "17",
+  "11",
+  "03",
+  "04",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em GOVERNADOR VALADARES, MG",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 355,
+   "valorPremio": 2139.67
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12982,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 164223,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 986224,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1653,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 44433775.19,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2468636.1,
+ "valorArrecadado": 25245848.0,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

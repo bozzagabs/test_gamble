@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 38,
+ "concursoEspecial": false,
+ "data": "14/06/2004",
+ "dataProximoConcurso": "21/06/2004",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "16",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "13",
+  "08",
+  "16",
+  "01",
+  "10",
+  "03",
+  "07",
+  "15",
+  "25",
+  "09",
+  "02",
+  "24",
+  "06",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ASSU, RN",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "ACUMULOU!!! Estimativa de prêmio (QUINZE ACERTOS) próximo concurso: R$3.000.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 298,
+   "valorPremio": 2240.91
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12361,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 181763,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1122407,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 39,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1558182.5,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

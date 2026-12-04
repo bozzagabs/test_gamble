@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2807,
+ "concursoEspecial": false,
+ "data": "09/05/2023",
+ "dataProximoConcurso": "10/05/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "01",
+  "12",
+  "05",
+  "07",
+  "03",
+  "13",
+  "24",
+  "10",
+  "11",
+  "16",
+  "22",
+  "09",
+  "15",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 2377168.35
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 381,
+   "valorPremio": 2087.09
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13800,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 197530,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 958580,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2808,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 77936706.4,
+ "valorAcumuladoConcurso_0_5": 2277455.18,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 33800784.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

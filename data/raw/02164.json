@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2164,
+ "concursoEspecial": false,
+ "data": "23/02/2021",
+ "dataProximoConcurso": "24/02/2021",
+ "dezenas": [
+  "02",
+  "03",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "08",
+  "24",
+  "21",
+  "13",
+  "11",
+  "10",
+  "03",
+  "14",
+  "02",
+  "19",
+  "15",
+  "17",
+  "25",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MANAUS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AM"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 622086.4
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 182,
+   "valorPremio": 1433.38
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7250,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 95388,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 527793,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2165,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 48031682.17,
+ "valorAcumuladoConcurso_0_5": 836015.13,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15319152.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

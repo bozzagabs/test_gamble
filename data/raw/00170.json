@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 170,
+ "concursoEspecial": false,
+ "data": "21/11/2006",
+ "dataProximoConcurso": "23/11/2006",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "13",
+  "16",
+  "18",
+  "20",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "22",
+  "25",
+  "04",
+  "13",
+  "23",
+  "06",
+  "05",
+  "01",
+  "20",
+  "03",
+  "10",
+  "18",
+  "08",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Vilhena, RO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RN"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 23/11/2006: R$1.300.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2382496.82
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 614,
+   "valorPremio": 894.98
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 25288,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 329486,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1467483,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 171,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

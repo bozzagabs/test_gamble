@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1683,
+ "concursoEspecial": false,
+ "data": "02/07/2018",
+ "dataProximoConcurso": "04/07/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "09",
+  "10",
+  "11",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "13",
+  "02",
+  "18",
+  "15",
+  "01",
+  "10",
+  "17",
+  "05",
+  "23",
+  "24",
+  "16",
+  "03",
+  "25",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "VARGINHA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "DUQUE DE CAXIAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NOVA IGUAÇU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 398698.11
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 544,
+   "valorPremio": 966.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17141,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 190734,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 964295,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1684,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 58066519.51,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19272870.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

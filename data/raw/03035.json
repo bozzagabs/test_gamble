@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 3035,
+ "concursoEspecial": false,
+ "data": "22/02/2024",
+ "dataProximoConcurso": "23/02/2024",
+ "dezenas": [
+  "01",
+  "05",
+  "07",
+  "08",
+  "09",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "01",
+  "07",
+  "18",
+  "17",
+  "13",
+  "09",
+  "12",
+  "05",
+  "21",
+  "25",
+  "14",
+  "20",
+  "24",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 3,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UMUARAMA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITABORAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 7,
+   "valorPremio": 477778.61
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 748,
+   "valorPremio": 723.36
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19079,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 195531,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 952780,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3036,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 58925832.8,
+ "valorAcumuladoConcurso_0_5": 1221443.84,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 29521437.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

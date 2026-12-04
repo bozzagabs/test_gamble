@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3256,
+ "concursoEspecial": false,
+ "data": "29/11/2024",
+ "dataProximoConcurso": "30/11/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "06",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "11",
+  "03",
+  "10",
+  "18",
+  "09",
+  "24",
+  "15",
+  "06",
+  "14",
+  "13",
+  "16",
+  "02",
+  "01",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAQUAQUECETUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 4005945.3
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 521,
+   "valorPremio": 1582.08
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17492,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 215517,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1203518,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3257,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 28915327.98,
+ "valorAcumuladoConcurso_0_5": 1988255.13,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 44728782.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

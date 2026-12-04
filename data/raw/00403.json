@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 403,
+ "concursoEspecial": false,
+ "data": "19/02/2009",
+ "dataProximoConcurso": "26/02/2009",
+ "dezenas": [
+  "02",
+  "04",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "19",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "21",
+  "08",
+  "14",
+  "24",
+  "13",
+  "02",
+  "09",
+  "07",
+  "04",
+  "12",
+  "15",
+  "06",
+  "11",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ARACATI, CE",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhador de 15 acertos: Avaré/SP.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1372832.11
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 319,
+   "valorPremio": 1844.38
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13940,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 218692,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1337929,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 404,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

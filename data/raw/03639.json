@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3639,
+ "concursoEspecial": false,
+ "data": "18/03/2026",
+ "dataProximoConcurso": "19/03/2026",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "18",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "10",
+  "09",
+  "05",
+  "25",
+  "01",
+  "23",
+  "07",
+  "11",
+  "15",
+  "04",
+  "18",
+  "13",
+  "12",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO JOSE DOS CAMPOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 576079.82
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 271,
+   "valorPremio": 1273.49
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8796,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 121341,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 566212,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3640,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 81997360.57,
+ "valorAcumuladoConcurso_0_5": 2624158.88,
+ "valorAcumuladoProximoConcurso": 2624158.88,
+ "valorArrecadado": 19695966.5,
+ "valorEstimadoProximoConcurso": 7000000.0
+}

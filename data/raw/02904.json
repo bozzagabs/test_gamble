@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2904,
+ "concursoEspecial": false,
+ "data": "14/09/2023",
+ "dataProximoConcurso": "15/09/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "08",
+  "09",
+  "10",
+  "11",
+  "14",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "11",
+  "05",
+  "18",
+  "09",
+  "17",
+  "10",
+  "14",
+  "01",
+  "08",
+  "24",
+  "22",
+  "02",
+  "04",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JUNDIAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 1212764.77
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 624,
+   "valorPremio": 1016.88
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17211,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 173504,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 865437,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2905,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 1645355.49,
+ "valorAcumuladoConcurso_0_5": 1096903.62,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 29231901.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1585,
+ "concursoEspecial": false,
+ "data": "13/11/2017",
+ "dataProximoConcurso": "16/11/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "11",
+  "17",
+  "18",
+  "19",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "09",
+  "18",
+  "17",
+  "05",
+  "19",
+  "23",
+  "01",
+  "04",
+  "02",
+  "25",
+  "07",
+  "24",
+  "21",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO LUIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 5060374.07
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 490,
+   "valorPremio": 1632.64
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22052,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 295431,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1499128,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1586,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 13338709.98,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 33484424.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

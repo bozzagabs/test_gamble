@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 694,
+ "concursoEspecial": false,
+ "data": "08/12/2011",
+ "dataProximoConcurso": "12/12/2011",
+ "dezenas": [
+  "01",
+  "03",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "16",
+  "15",
+  "11",
+  "10",
+  "06",
+  "21",
+  "08",
+  "14",
+  "01",
+  "09",
+  "24",
+  "19",
+  "18",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em BIRIGUI, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BALNEÁRIO CAMBORIÚ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MARÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1116865.64
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 501,
+   "valorPremio": 1910.81
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20072,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 241026,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1360830,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 695,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21392377.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

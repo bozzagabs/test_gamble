@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3436,
+ "concursoEspecial": false,
+ "data": "07/07/2025",
+ "dataProximoConcurso": "08/07/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "06",
+  "08",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "20",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "15",
+  "06",
+  "01",
+  "25",
+  "16",
+  "11",
+  "13",
+  "17",
+  "23",
+  "14",
+  "03",
+  "22",
+  "20",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PACO DO LUMIAR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1806333.97
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 248,
+   "valorPremio": 2181.72
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9800,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 111936,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 627357,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3437,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 116314453.69,
+ "valorAcumuladoConcurso_0_5": 1897159.46,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21839310.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

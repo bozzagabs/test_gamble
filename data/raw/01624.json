@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1624,
+ "concursoEspecial": false,
+ "data": "14/02/2018",
+ "dataProximoConcurso": "16/02/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "01",
+  "18",
+  "17",
+  "14",
+  "15",
+  "16",
+  "09",
+  "11",
+  "24",
+  "06",
+  "23",
+  "02",
+  "08",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em VINHEDO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 247,
+   "valorPremio": 2978.34
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9742,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 140074,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 866367,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1625,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 30812348.24,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2390861.19,
+ "valorArrecadado": 23150418.0,
+ "valorEstimadoProximoConcurso": 5500000.0
+}

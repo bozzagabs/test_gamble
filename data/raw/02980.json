@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2980,
+ "concursoEspecial": false,
+ "data": "15/12/2023",
+ "dataProximoConcurso": "16/12/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "07",
+  "08",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "15",
+  "01",
+  "20",
+  "02",
+  "21",
+  "07",
+  "14",
+  "04",
+  "12",
+  "08",
+  "24",
+  "16",
+  "19",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BIGUACU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 6361479.95
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 464,
+   "valorPremio": 1900.83
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18700,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 180835,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 967228,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2981,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 34876952.26,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 35337744.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

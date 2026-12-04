@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 404,
+ "concursoEspecial": false,
+ "data": "26/02/2009",
+ "dataProximoConcurso": "02/03/2009",
+ "dezenas": [
+  "01",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "18",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "08",
+  "14",
+  "01",
+  "06",
+  "13",
+  "20",
+  "11",
+  "18",
+  "16",
+  "24",
+  "25",
+  "22",
+  "05",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO JOÃO DA BARRA, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 8,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: CAMPINAS/SP, CAPÃO BONITO/SP(2), ITAPIRA/SP, JAGUARIÚNA/SP, SÃO LUIS/MA(2), SÃO PAULO/SP, SERTÃOZINHO/SP E TAUBATÉ/SP.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 10,
+   "valorPremio": 140051.17
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1945,
+   "valorPremio": 308.6
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 38916,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 340364,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1333220,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 405,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

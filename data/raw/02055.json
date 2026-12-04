@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2055,
+ "concursoEspecial": false,
+ "data": "13/10/2020",
+ "dataProximoConcurso": "14/10/2020",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "11",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "15",
+  "03",
+  "21",
+  "04",
+  "01",
+  "02",
+  "07",
+  "18",
+  "05",
+  "23",
+  "16",
+  "19",
+  "11",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 504509.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 218,
+   "valorPremio": 1455.75
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9740,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 113412,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 633765,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2056,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 8127521.58,
+ "valorAcumuladoConcurso_0_5": 1051316.26,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18532490.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2111,
+ "concursoEspecial": false,
+ "data": "18/12/2020",
+ "dataProximoConcurso": "19/12/2020",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "20",
+  "12",
+  "24",
+  "21",
+  "19",
+  "16",
+  "04",
+  "01",
+  "09",
+  "05",
+  "03",
+  "14",
+  "11",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "LONDRINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "HORTOLANDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 2114335.4
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 567,
+   "valorPremio": 1202.98
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20998,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 229369,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1176802,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2112,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 28489887.56,
+ "valorAcumuladoConcurso_0_5": 367281.32,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 32178837.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

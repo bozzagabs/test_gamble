@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1676,
+ "concursoEspecial": false,
+ "data": "15/06/2018",
+ "dataProximoConcurso": "18/06/2018",
+ "dezenas": [
+  "03",
+  "04",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "25",
+  "23",
+  "13",
+  "08",
+  "18",
+  "16",
+  "03",
+  "20",
+  "15",
+  "09",
+  "12",
+  "04",
+  "14",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PELOTAS, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "LAGAMAR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 392218.88
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 526,
+   "valorPremio": 1311.05
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23483,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 212728,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1070914,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1677,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 55277483.29,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22845172.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

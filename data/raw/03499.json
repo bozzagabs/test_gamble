@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3499,
+ "concursoEspecial": false,
+ "data": "29/09/2025",
+ "dataProximoConcurso": "30/09/2025",
+ "dezenas": [
+  "01",
+  "05",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "01",
+  "07",
+  "13",
+  "05",
+  "12",
+  "24",
+  "25",
+  "18",
+  "09",
+  "14",
+  "11",
+  "17",
+  "23",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1073167.21
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 295,
+   "valorPremio": 1089.68
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9759,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 115198,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 563568,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3500,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 8403511.72,
+ "valorAcumuladoConcurso_0_5": 2489254.44,
+ "valorAcumuladoProximoConcurso": 2489254.44,
+ "valorArrecadado": 19118631.0,
+ "valorEstimadoProximoConcurso": 6000000.0
+}

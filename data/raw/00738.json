@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 738,
+ "concursoEspecial": false,
+ "data": "11/04/2012",
+ "dataProximoConcurso": "13/04/2012",
+ "dezenas": [
+  "02",
+  "06",
+  "07",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "23",
+  "13",
+  "06",
+  "14",
+  "11",
+  "16",
+  "18",
+  "09",
+  "07",
+  "02",
+  "24",
+  "19",
+  "20",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ITAJAÍ, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MATINHOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 8.405.919,96.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1565780.93
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 378,
+   "valorPremio": 1274.55
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14364,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 203984,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1222290,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 739,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17484376.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

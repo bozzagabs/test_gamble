@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 96,
+ "concursoEspecial": false,
+ "data": "25/07/2005",
+ "dataProximoConcurso": "02/08/2005",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "12",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "17",
+  "24",
+  "06",
+  "16",
+  "10",
+  "23",
+  "18",
+  "14",
+  "19",
+  "04",
+  "03",
+  "12",
+  "21",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PASSA QUATRO, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa prêmio (15 ACERTOS) próx conc: R$1.300.000,00. Em razão de problemas técnicos, a CAIXA informa o adiamento do sorteio do conc 97 para 02/08/2005, terça-feira, às 20:00hs.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1793190.45
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 454,
+   "valorPremio": 1692.75
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16790,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 220370,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1209732,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 97,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

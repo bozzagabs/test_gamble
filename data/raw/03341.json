@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3341,
+ "concursoEspecial": false,
+ "data": "13/03/2025",
+ "dataProximoConcurso": "14/03/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "06",
+  "07",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "19",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "12",
+  "17",
+  "06",
+  "13",
+  "21",
+  "14",
+  "19",
+  "11",
+  "02",
+  "25",
+  "07",
+  "04",
+  "24",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "OSASCO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 866532.68
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 260,
+   "valorPremio": 1996.61
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9640,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 108446,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 557513,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3342,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 71534154.47,
+ "valorAcumuladoConcurso_0_5": 279526.67,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20390199.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

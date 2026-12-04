@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 379,
+ "concursoEspecial": false,
+ "data": "27/11/2008",
+ "dataProximoConcurso": "01/12/2008",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "07",
+  "14",
+  "17",
+  "16",
+  "13",
+  "04",
+  "22",
+  "05",
+  "03",
+  "12",
+  "25",
+  "18",
+  "11",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em EMBU-GUAÇU, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhador de 15 acertos: Sete Lagoas/MG.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1583155.69
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 379,
+   "valorPremio": 1790.23
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13149,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 182312,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1113168,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 380,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1400000.0
+}

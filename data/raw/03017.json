@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3017,
+ "concursoEspecial": false,
+ "data": "30/01/2024",
+ "dataProximoConcurso": "31/01/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "11",
+  "12",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "19",
+  "05",
+  "11",
+  "02",
+  "09",
+  "07",
+  "06",
+  "17",
+  "21",
+  "16",
+  "20",
+  "01",
+  "12",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MEDIANEIRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PANAMBI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 781073.18
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 243,
+   "valorPremio": 1925.61
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8331,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 107015,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 562154,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3018,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 50858368.4,
+ "valorAcumuladoConcurso_0_5": 1723546.51,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19622721.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

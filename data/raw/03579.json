@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 3579,
+ "concursoEspecial": false,
+ "data": "05/01/2026",
+ "dataProximoConcurso": "06/01/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "08",
+  "10",
+  "11",
+  "13",
+  "15",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "04",
+  "23",
+  "20",
+  "08",
+  "10",
+  "02",
+  "11",
+  "15",
+  "21",
+  "19",
+  "01",
+  "17",
+  "03",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURIONOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NATAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RN"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BERTIOGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 768413.77
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1138,
+   "valorPremio": 574.55
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 27967,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 248629,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1157192,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3580,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 49234285.38,
+ "valorAcumuladoConcurso_0_5": 2673400.88,
+ "valorAcumuladoProximoConcurso": 2673400.88,
+ "valorArrecadado": 40168079.0,
+ "valorEstimadoProximoConcurso": 7500000.0
+}

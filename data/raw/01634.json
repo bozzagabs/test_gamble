@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1634,
+ "concursoEspecial": false,
+ "data": "09/03/2018",
+ "dataProximoConcurso": "12/03/2018",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "09",
+  "07",
+  "04",
+  "14",
+  "25",
+  "21",
+  "13",
+  "05",
+  "19",
+  "10",
+  "24",
+  "22",
+  "15",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PALMEIRA DOS ÍNDIOS, AL",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA RITA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PB"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1110149.18
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 478,
+   "valorPremio": 1429.22
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16667,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 202067,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1198452,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1635,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 35780083.35,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 26813502.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

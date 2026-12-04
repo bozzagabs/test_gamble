@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1782,
+ "concursoEspecial": false,
+ "data": "27/02/2019",
+ "dataProximoConcurso": "01/03/2019",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "07",
+  "08",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "01",
+  "25",
+  "07",
+  "20",
+  "22",
+  "13",
+  "08",
+  "03",
+  "17",
+  "02",
+  "15",
+  "14",
+  "12",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em VIDEIRA, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ALVORADA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 865973.6
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 544,
+   "valorPremio": 1399.44
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18707,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 226758,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1195144,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1783,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 34244100.75,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24856830.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

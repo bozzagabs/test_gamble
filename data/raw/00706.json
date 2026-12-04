@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 706,
+ "concursoEspecial": false,
+ "data": "19/01/2012",
+ "dataProximoConcurso": "23/01/2012",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "08",
+  "12",
+  "13",
+  "16",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "18",
+  "21",
+  "16",
+  "08",
+  "01",
+  "25",
+  "12",
+  "19",
+  "24",
+  "03",
+  "13",
+  "06",
+  "02",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PRAIA GRANDE, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CARIACICA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITABIRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "APUCARANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "IÇARA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 480327.17
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 627,
+   "valorPremio": 1313.27
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23978,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 281830,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1531310,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 707,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21486536.25,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

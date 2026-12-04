@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 400,
+ "concursoEspecial": false,
+ "data": "09/02/2009",
+ "dataProximoConcurso": "12/02/2009",
+ "dezenas": [
+  "01",
+  "05",
+  "09",
+  "10",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "20",
+  "23",
+  "24",
+  "15",
+  "01",
+  "09",
+  "22",
+  "10",
+  "19",
+  "17",
+  "14",
+  "16",
+  "21",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ILHÉUS, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: ABELARDO LUZ/SC E RIO DE JANEIRO/RJ.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 869374.43
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 394,
+   "valorPremio": 1891.31
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16987,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 247550,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1282388,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 401,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3571,
+ "concursoEspecial": false,
+ "data": "24/12/2025",
+ "dataProximoConcurso": "26/12/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "17",
+  "20",
+  "14",
+  "22",
+  "24",
+  "08",
+  "05",
+  "02",
+  "03",
+  "06",
+  "04",
+  "11",
+  "13",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAPECERICA DA SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 607560.15
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 148,
+   "valorPremio": 1721.51
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6457,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 84735,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 427664,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3572,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 45518164.63,
+ "valorAcumuladoConcurso_0_5": 195987.15,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16455239.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

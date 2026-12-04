@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1391,
+ "concursoEspecial": false,
+ "data": "22/07/2016",
+ "dataProximoConcurso": "25/07/2016",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "15",
+  "16",
+  "21",
+  "05",
+  "24",
+  "01",
+  "25",
+  "19",
+  "11",
+  "06",
+  "10",
+  "12",
+  "20",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em PRESIDENTE KENNEDY, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "URBELÂNDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VILHENA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "OSASCO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 408525.42
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 647,
+   "valorPremio": 1110.17
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18464,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 199698,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1018676,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1392,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 54710346.1,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22221822.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

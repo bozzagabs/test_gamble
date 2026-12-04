@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1296,
+ "concursoEspecial": false,
+ "data": "11/12/2015",
+ "dataProximoConcurso": "14/12/2015",
+ "dezenas": [
+  "05",
+  "07",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "07",
+  "18",
+  "10",
+  "20",
+  "15",
+  "17",
+  "09",
+  "05",
+  "14",
+  "11",
+  "25",
+  "19",
+  "16",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em VILHENA, RO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "Curitiba",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1638944.19
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 415,
+   "valorPremio": 1735.93
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16444,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 226130,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1115664,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1297,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 16942856.56,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23177762.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

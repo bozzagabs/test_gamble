@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3666,
+ "concursoEspecial": false,
+ "data": "20/04/2026",
+ "dataProximoConcurso": "22/04/2026",
+ "dezenas": [
+  "01",
+  "04",
+  "06",
+  "07",
+  "09",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "21",
+  "06",
+  "07",
+  "23",
+  "09",
+  "22",
+  "20",
+  "01",
+  "15",
+  "17",
+  "12",
+  "19",
+  "04",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "DOM AQUINO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1969104.93
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 193,
+   "valorPremio": 2139.26
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7173,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 87152,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 465627,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3667,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 96559531.23,
+ "valorAcumuladoConcurso_0_5": 2257567.72,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21163919.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

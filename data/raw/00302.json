@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 302,
+ "concursoEspecial": false,
+ "data": "03/03/2008",
+ "dataProximoConcurso": "06/03/2008",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "20",
+  "09",
+  "06",
+  "11",
+  "25",
+  "02",
+  "16",
+  "15",
+  "14",
+  "04",
+  "22",
+  "12",
+  "10",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO LOURENÇO DO SUL, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: CURITIBA/PR, SANTO ANDRE/SP, RIO DE JANEIRO/RJ (02), CARUARU/PE, SÃO JOSÉ/SC, ITU/SP, JOINVILLE/SC, CASCAVEL/PR.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 9,
+   "valorPremio": 154317.67
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 906,
+   "valorPremio": 656.98
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 26568,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 243704,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1152753,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 303,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

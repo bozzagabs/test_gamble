@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1304,
+ "concursoEspecial": false,
+ "data": "30/12/2015",
+ "dataProximoConcurso": "02/01/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "07",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "20",
+  "13",
+  "10",
+  "18",
+  "07",
+  "01",
+  "19",
+  "25",
+  "02",
+  "17",
+  "11",
+  "14",
+  "21",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MANHUMIRIM, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JOÃO PINHEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "COSMÓPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 503584.09
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 500,
+   "valorPremio": 1328.13
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17101,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 208067,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1032067,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1305,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 19951903.89,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21479654.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

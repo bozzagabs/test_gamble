@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 539,
+ "concursoEspecial": false,
+ "data": "14/06/2010",
+ "dataProximoConcurso": "17/06/2010",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "19",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "04",
+  "05",
+  "16",
+  "06",
+  "14",
+  "02",
+  "13",
+  "08",
+  "01",
+  "21",
+  "09",
+  "15",
+  "23",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ITAPERUNA, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "LONDRINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 701454.48
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 575,
+   "valorPremio": 1493.78
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20840,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 234195,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1245413,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 540,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16829241.25,
+ "valorEstimadoProximoConcurso": 1100000.0
+}

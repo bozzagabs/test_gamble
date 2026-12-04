@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3353,
+ "concursoEspecial": false,
+ "data": "27/03/2025",
+ "dataProximoConcurso": "28/03/2025",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "07",
+  "08",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "24",
+  "20",
+  "08",
+  "12",
+  "25",
+  "05",
+  "13",
+  "07",
+  "18",
+  "17",
+  "16",
+  "01",
+  "14",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO LUIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ALFENAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 780888.64
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 675,
+   "valorPremio": 1084.55
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20429,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 220145,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1073571,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3354,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 77240182.12,
+ "valorAcumuladoConcurso_0_5": 883850.43,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 35002008.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

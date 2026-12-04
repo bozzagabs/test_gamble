@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 298,
+ "concursoEspecial": false,
+ "data": "18/02/2008",
+ "dataProximoConcurso": "21/02/2008",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "06",
+  "07",
+  "16",
+  "04",
+  "24",
+  "21",
+  "08",
+  "13",
+  "03",
+  "11",
+  "15",
+  "14",
+  "12",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAPÃO DA CANOA, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhadores de 15 acertos: Sete Lagoas/MG e Barra Bonita/SP.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1712831.75
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 421,
+   "valorPremio": 1972.31
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15894,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 227004,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1522778,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 299,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

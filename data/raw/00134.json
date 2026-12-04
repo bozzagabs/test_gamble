@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 134,
+ "concursoEspecial": false,
+ "data": "17/04/2006",
+ "dataProximoConcurso": "24/04/2006",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "19",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "16",
+  "05",
+  "07",
+  "11",
+  "19",
+  "08",
+  "25",
+  "22",
+  "17",
+  "14",
+  "01",
+  "03",
+  "10",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em São Luiz Gonzaga, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 3,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 24/04/2006: R$1.500.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 325378.91
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1345,
+   "valorPremio": 413.15
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 32243,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 321650,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1628816,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 135,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 496,
+ "concursoEspecial": false,
+ "data": "14/01/2010",
+ "dataProximoConcurso": "18/01/2010",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "07",
+  "09",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "11",
+  "21",
+  "22",
+  "17",
+  "14",
+  "05",
+  "16",
+  "07",
+  "09",
+  "24",
+  "13",
+  "15",
+  "04",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em TORRES, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ITABIRINHA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NITEROI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MOGI DAS CRUZES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 270015.19
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1104,
+   "valorPremio": 598.96
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 28763,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 286168,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1332039,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 497,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16639763.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 2691,
+ "concursoEspecial": false,
+ "data": "17/12/2022",
+ "dataProximoConcurso": "19/12/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "17",
+  "18",
+  "19",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "12",
+  "24",
+  "13",
+  "06",
+  "17",
+  "21",
+  "02",
+  "18",
+  "09",
+  "19",
+  "11",
+  "15",
+  "10",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "AVARE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CANDIDO MOTA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA FE DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 335500.04
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 320,
+   "valorPremio": 1256.19
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9390,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 104825,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 578212,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2692,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 29939707.26,
+ "valorAcumuladoConcurso_0_5": 216451.64,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16761767.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1716,
+ "concursoEspecial": false,
+ "data": "26/09/2018",
+ "dataProximoConcurso": "28/09/2018",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "17",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "11",
+  "12",
+  "24",
+  "23",
+  "04",
+  "17",
+  "16",
+  "05",
+  "10",
+  "07",
+  "01",
+  "22",
+  "03",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PALMAS, PR",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 371,
+   "valorPremio": 1533.2
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15517,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 201660,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1112582,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1717,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 3744689.21,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1848654.08,
+ "valorArrecadado": 24076348.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

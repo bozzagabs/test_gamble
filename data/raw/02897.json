@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2897,
+ "concursoEspecial": false,
+ "data": "23/08/2023",
+ "dataProximoConcurso": "24/08/2023",
+ "dezenas": [
+  "01",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "14",
+  "12",
+  "18",
+  "19",
+  "17",
+  "25",
+  "21",
+  "24",
+  "13",
+  "10",
+  "09",
+  "07",
+  "01",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 555270.8
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 209,
+   "valorPremio": 1591.63
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8902,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 113874,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 582616,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2898,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 117348705.04,
+ "valorAcumuladoConcurso_0_5": 1906412.75,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17734938.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

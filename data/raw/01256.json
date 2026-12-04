@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1256,
+ "concursoEspecial": false,
+ "data": "09/09/2015",
+ "dataProximoConcurso": "11/09/2015",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "11",
+  "06",
+  "18",
+  "19",
+  "23",
+  "01",
+  "15",
+  "12",
+  "22",
+  "08",
+  "10",
+  "02",
+  "14",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JUIZ DE FORA, MG",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 223,
+   "valorPremio": 1890.78
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8037,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 105232,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 618173,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1257,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 316232.83,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1370342.19,
+ "valorArrecadado": 14736838.0,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

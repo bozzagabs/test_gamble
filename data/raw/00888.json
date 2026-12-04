@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 888,
+ "concursoEspecial": false,
+ "data": "03/04/2013",
+ "dataProximoConcurso": "05/04/2013",
+ "dezenas": [
+  "01",
+  "03",
+  "06",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "20",
+  "12",
+  "22",
+  "06",
+  "11",
+  "01",
+  "18",
+  "17",
+  "19",
+  "14",
+  "24",
+  "16",
+  "03",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em VASSOURAS, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PALOTINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1815769.98
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 393,
+   "valorPremio": 1837.47
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15434,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 261790,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1404803,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 889,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 30784121.81,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23107931.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1058,
+ "concursoEspecial": false,
+ "data": "21/05/2014",
+ "dataProximoConcurso": "23/05/2014",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "09",
+  "24",
+  "17",
+  "06",
+  "12",
+  "25",
+  "18",
+  "13",
+  "04",
+  "21",
+  "20",
+  "07",
+  "05",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAMPO GRANDE, MS",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 435,
+   "valorPremio": 1777.35
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17006,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 220051,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1128874,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1059,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 39769572.29,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1758915.72,
+ "valorArrecadado": 20054383.5,
+ "valorEstimadoProximoConcurso": 3500000.0
+}

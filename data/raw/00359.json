@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 359,
+ "concursoEspecial": false,
+ "data": "18/09/2008",
+ "dataProximoConcurso": "22/09/2008",
+ "dezenas": [
+  "04",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "21",
+  "12",
+  "04",
+  "25",
+  "13",
+  "08",
+  "24",
+  "16",
+  "11",
+  "07",
+  "17",
+  "19",
+  "18",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO MATEUS DO SUL, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADOR DE 15 ACERTOS: ANGRA DOS REIS/RJ.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1481108.4
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 300,
+   "valorPremio": 2115.87
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13923,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 188972,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1182581,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 360,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

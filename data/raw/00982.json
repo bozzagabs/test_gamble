@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 982,
+ "concursoEspecial": false,
+ "data": "16/11/2013",
+ "dataProximoConcurso": "18/11/2013",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "13",
+  "14",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "05",
+  "23",
+  "03",
+  "04",
+  "21",
+  "09",
+  "07",
+  "01",
+  "13",
+  "17",
+  "18",
+  "06",
+  "24",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTA BÁRBARA D OESTE, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELA VISTA DE MINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA BÁRBARA D OESTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA CRUZ DO RIO PARDO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO CAETANO DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 235343.01
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 777,
+   "valorPremio": 665.68
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21758,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 231267,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1182844,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 983,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 11560269.17,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15837672.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

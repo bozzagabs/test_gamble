@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 577,
+ "concursoEspecial": false,
+ "data": "25/10/2010",
+ "dataProximoConcurso": "28/10/2010",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "10",
+  "12",
+  "15",
+  "16",
+  "18",
+  "19",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "16",
+  "15",
+  "04",
+  "03",
+  "02",
+  "22",
+  "10",
+  "19",
+  "01",
+  "23",
+  "05",
+  "21",
+  "18",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JUAZEIRO DO NORTE, CE",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "OSASCO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 828762.36
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 507,
+   "valorPremio": 1401.12
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23593,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 209147,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1185808,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 578,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17464837.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

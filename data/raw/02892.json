@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2892,
+ "concursoEspecial": false,
+ "data": "17/08/2023",
+ "dataProximoConcurso": "18/08/2023",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "10",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "10",
+  "22",
+  "16",
+  "20",
+  "06",
+  "09",
+  "14",
+  "05",
+  "04",
+  "17",
+  "23",
+  "08",
+  "21",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BEQUIMAO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "DUQUE DE CAXIAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 883327.84
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 118,
+   "valorPremio": 3139.22
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 4683,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 67472,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 421180,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2893,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 115255893.48,
+ "valorAcumuladoConcurso_0_5": 511205.09,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17411463.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3806,
+ "concursoEspecial": false,
+ "data": "16/10/2026",
+ "dataProximoConcurso": "18/10/2026",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "13",
+  "16",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "05",
+  "04",
+  "06",
+  "07",
+  "11",
+  "21",
+  "23",
+  "09",
+  "08",
+  "13",
+  "20",
+  "16",
+  "25",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JOAO DOURADO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 806564.34
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 128,
+   "valorPremio": 2642.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6346,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 85921,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 499520,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3807,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 12001341.39,
+ "valorAcumuladoConcurso_0_5": 1702629.77,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19727176.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

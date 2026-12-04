@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2166,
+ "concursoEspecial": false,
+ "data": "25/02/2021",
+ "dataProximoConcurso": "26/02/2021",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "20",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "06",
+  "09",
+  "10",
+  "11",
+  "20",
+  "02",
+  "13",
+  "04",
+  "18",
+  "24",
+  "21",
+  "14",
+  "03",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BARUERI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 565171.46
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 203,
+   "valorPremio": 1667.89
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6944,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 92764,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 531242,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2167,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 48612386.47,
+ "valorAcumuladoConcurso_0_5": 1223151.3,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 14675725.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

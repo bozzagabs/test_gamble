@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1943,
+ "concursoEspecial": false,
+ "data": "20/03/2020",
+ "dataProximoConcurso": "23/03/2020",
+ "dezenas": [
+  "02",
+  "03",
+  "06",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "20",
+  "10",
+  "03",
+  "09",
+  "15",
+  "13",
+  "18",
+  "14",
+  "23",
+  "17",
+  "02",
+  "16",
+  "06",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1072981.26
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 271,
+   "valorPremio": 2436.52
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9992,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 131986,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 753871,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 1944,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 45841506.11,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23195885.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

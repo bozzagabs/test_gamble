@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1149,
+ "concursoEspecial": false,
+ "data": "24/12/2014",
+ "dataProximoConcurso": "26/12/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "15",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "19",
+  "08",
+  "02",
+  "01",
+  "23",
+  "18",
+  "06",
+  "12",
+  "07",
+  "15",
+  "22",
+  "10",
+  "03",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Iguatu, CE",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PALMEIRA DAS MISSÕES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 719185.53
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 429,
+   "valorPremio": 1473.77
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14289,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 186969,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 984735,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1150,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 19551839.34,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16928112.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1354,
+ "concursoEspecial": false,
+ "data": "27/04/2016",
+ "dataProximoConcurso": "29/04/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "07",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "20",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "12",
+  "20",
+  "09",
+  "07",
+  "11",
+  "03",
+  "02",
+  "24",
+  "13",
+  "21",
+  "15",
+  "18",
+  "05",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em GUAÍRA, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BARRETOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1351856.57
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 398,
+   "valorPremio": 1493.02
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14350,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 177710,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 938810,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1355,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 39244249.96,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19458300.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

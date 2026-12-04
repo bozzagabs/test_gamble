@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3005,
+ "concursoEspecial": false,
+ "data": "16/01/2024",
+ "dataProximoConcurso": "17/01/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "07",
+  "09",
+  "10",
+  "12",
+  "13",
+  "16",
+  "18",
+  "19",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "12",
+  "19",
+  "13",
+  "05",
+  "16",
+  "09",
+  "01",
+  "21",
+  "10",
+  "03",
+  "02",
+  "07",
+  "18",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "DIVINOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PARA DE MINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 598940.31
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 409,
+   "valorPremio": 877.29
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12300,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 130874,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 637149,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3006,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 46028643.86,
+ "valorAcumuladoConcurso_0_5": 1326195.34,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19659690.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2884,
+ "concursoEspecial": false,
+ "data": "08/08/2023",
+ "dataProximoConcurso": "09/08/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "06",
+  "07",
+  "10",
+  "11",
+  "12",
+  "14",
+  "16",
+  "18",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "06",
+  "03",
+  "12",
+  "23",
+  "22",
+  "16",
+  "20",
+  "02",
+  "18",
+  "11",
+  "21",
+  "14",
+  "10",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SAO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ANANINDEUA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARARAQUARA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 774296.49
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 277,
+   "valorPremio": 1674.6
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9148,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 109859,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 567992,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2885,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 112129167.27,
+ "valorAcumuladoConcurso_0_5": 1133079.56,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19766751.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

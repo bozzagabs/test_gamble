@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3381,
+ "concursoEspecial": false,
+ "data": "02/05/2025",
+ "dataProximoConcurso": "03/05/2025",
+ "dezenas": [
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "21",
+  "15",
+  "14",
+  "17",
+  "10",
+  "11",
+  "18",
+  "20",
+  "16",
+  "07",
+  "19",
+  "08",
+  "25",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CERQUILHO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2291867.94
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 554,
+   "valorPremio": 1239.17
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14864,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 104253,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 630404,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3382,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 90488407.34,
+ "valorAcumuladoConcurso_0_5": 369656.12,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24572235.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

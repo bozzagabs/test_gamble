@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 75,
+ "concursoEspecial": false,
+ "data": "28/02/2005",
+ "dataProximoConcurso": "07/03/2005",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "13",
+  "15",
+  "16",
+  "17",
+  "20",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "08",
+  "03",
+  "16",
+  "07",
+  "25",
+  "20",
+  "04",
+  "13",
+  "06",
+  "11",
+  "15",
+  "17",
+  "05",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MARAU, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 ACERTOS) próximo concurso: R$1.400.000,00 (HUM MILHÃO E QUATROCENTOS MIL REAIS).",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 531264.65
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 564,
+   "valorPremio": 807.39
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22764,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 330303,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1538522,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 76,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

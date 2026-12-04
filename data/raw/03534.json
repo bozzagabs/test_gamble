@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3534,
+ "concursoEspecial": false,
+ "data": "08/11/2025",
+ "dataProximoConcurso": "10/11/2025",
+ "dezenas": [
+  "01",
+  "03",
+  "07",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "22",
+  "01",
+  "19",
+  "03",
+  "13",
+  "07",
+  "11",
+  "15",
+  "21",
+  "20",
+  "14",
+  "09",
+  "16",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MONTE SIAO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PASSOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 565361.37
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 207,
+   "valorPremio": 1718.02
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9202,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 111088,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 615492,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3535,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 26620347.92,
+ "valorAcumuladoConcurso_0_5": 1498405.37,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23050408.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

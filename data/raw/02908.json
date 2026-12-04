@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2908,
+ "concursoEspecial": false,
+ "data": "19/09/2023",
+ "dataProximoConcurso": "20/09/2023",
+ "dezenas": [
+  "05",
+  "06",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "06",
+  "22",
+  "05",
+  "07",
+  "14",
+  "19",
+  "11",
+  "17",
+  "18",
+  "12",
+  "20",
+  "16",
+  "24",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1595626.13
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 141,
+   "valorPremio": 2372.82
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 5318,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 80680,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 478556,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2909,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 3193693.64,
+ "valorAcumuladoConcurso_0_5": 2129129.03,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17706099.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

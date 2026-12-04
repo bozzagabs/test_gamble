@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1063,
+ "concursoEspecial": false,
+ "data": "02/06/2014",
+ "dataProximoConcurso": "04/06/2014",
+ "dezenas": [
+  "02",
+  "05",
+  "06",
+  "07",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "24",
+  "06",
+  "10",
+  "16",
+  "25",
+  "15",
+  "07",
+  "13",
+  "02",
+  "22",
+  "05",
+  "21",
+  "12",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PARAGOMINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MOGI GUAÇU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 960674.9
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 499,
+   "valorPremio": 1692.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17705,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 223742,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1209942,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1064,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 42022541.46,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21492015.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

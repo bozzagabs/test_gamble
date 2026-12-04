@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3689,
+ "concursoEspecial": false,
+ "data": "19/05/2026",
+ "dataProximoConcurso": "20/05/2026",
+ "dezenas": [
+  "03",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "20",
+  "11",
+  "14",
+  "07",
+  "23",
+  "19",
+  "13",
+  "08",
+  "03",
+  "12",
+  "16",
+  "18",
+  "15",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PAULISTA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 4220209.13
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 376,
+   "valorPremio": 1861.69
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13868,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 173622,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 901367,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3690,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 107217409.55,
+ "valorAcumuladoConcurso_0_5": 2445184.86,
+ "valorAcumuladoProximoConcurso": 2445184.86,
+ "valorArrecadado": 33364387.0,
+ "valorEstimadoProximoConcurso": 7000000.0
+}

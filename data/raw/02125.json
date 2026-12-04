@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2125,
+ "concursoEspecial": false,
+ "data": "06/01/2021",
+ "dataProximoConcurso": "07/01/2021",
+ "dezenas": [
+  "01",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "08",
+  "25",
+  "01",
+  "20",
+  "17",
+  "21",
+  "10",
+  "24",
+  "12",
+  "19",
+  "15",
+  "16",
+  "13",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ALFREDO MARCONDES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1389553.45
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 227,
+   "valorPremio": 1833.59
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9284,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 135312,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 684738,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2126,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 33138369.33,
+ "valorAcumuladoConcurso_0_5": 1073532.28,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18940360.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

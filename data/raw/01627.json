@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1627,
+ "concursoEspecial": false,
+ "data": "21/02/2018",
+ "dataProximoConcurso": "23/02/2018",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "08",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "20",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "17",
+  "13",
+  "04",
+  "03",
+  "24",
+  "11",
+  "06",
+  "21",
+  "02",
+  "14",
+  "09",
+  "08",
+  "15",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em CAMPO BELO, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MARÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2000192.65
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 439,
+   "valorPremio": 1401.92
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16412,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 206558,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1150717,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1628,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 32367490.22,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 25328216.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

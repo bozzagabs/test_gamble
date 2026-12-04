@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 696,
+ "concursoEspecial": false,
+ "data": "15/12/2011",
+ "dataProximoConcurso": "19/12/2011",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "07",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "20",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "20",
+  "15",
+  "04",
+  "09",
+  "07",
+  "22",
+  "13",
+  "24",
+  "16",
+  "11",
+  "21",
+  "01",
+  "10",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ITAPETINGA, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "JOINVILLE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 522483.41
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 700,
+   "valorPremio": 1279.56
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23639,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 285765,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1425029,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 697,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21699778.75,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

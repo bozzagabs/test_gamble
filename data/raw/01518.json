@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1518,
+ "concursoEspecial": false,
+ "data": "31/05/2017",
+ "dataProximoConcurso": "02/06/2017",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "11",
+  "12",
+  "14",
+  "16",
+  "17",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "02",
+  "07",
+  "03",
+  "11",
+  "20",
+  "24",
+  "04",
+  "14",
+  "17",
+  "25",
+  "16",
+  "05",
+  "22",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PARAÍBA DO SUL, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 440990.32
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 381,
+   "valorPremio": 1424.56
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12852,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 157866,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 854588,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1519,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 44531983.95,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20335188.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

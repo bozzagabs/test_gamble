@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2289,
+ "concursoEspecial": false,
+ "data": "23/07/2021",
+ "dataProximoConcurso": "24/07/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "07",
+  "08",
+  "10",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "16",
+  "02",
+  "07",
+  "15",
+  "05",
+  "20",
+  "10",
+  "08",
+  "14",
+  "12",
+  "19",
+  "25",
+  "17",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "AMERICANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1263167.88
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 482,
+   "valorPremio": 784.99
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12626,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 132316,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 650904,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2290,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 91749661.83,
+ "valorAcumuladoConcurso_0_5": 1934326.84,
+ "valorAcumuladoProximoConcurso": 1934326.84,
+ "valorArrecadado": 18001972.5,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

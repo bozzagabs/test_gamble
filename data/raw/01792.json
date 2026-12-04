@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1792,
+ "concursoEspecial": false,
+ "data": "25/03/2019",
+ "dataProximoConcurso": "27/03/2019",
+ "dezenas": [
+  "02",
+  "03",
+  "06",
+  "07",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "15",
+  "13",
+  "06",
+  "07",
+  "24",
+  "10",
+  "25",
+  "14",
+  "22",
+  "03",
+  "02",
+  "16",
+  "17",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FEIRA DE SANTANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2311483.71
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 305,
+   "valorPremio": 2331.89
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12827,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 161973,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 944692,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1793,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 38775156.41,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24017182.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

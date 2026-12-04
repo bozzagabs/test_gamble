@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 465,
+ "concursoEspecial": false,
+ "data": "28/09/2009",
+ "dataProximoConcurso": "01/10/2009",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "13",
+  "18",
+  "19",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "10",
+  "01",
+  "22",
+  "09",
+  "18",
+  "06",
+  "25",
+  "11",
+  "03",
+  "21",
+  "02",
+  "19",
+  "13",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MANAUS, AM",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CRUZEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 830150.42
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 455,
+   "valorPremio": 1563.86
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20974,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 246908,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1400828,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 466,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19053426.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

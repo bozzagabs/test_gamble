@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2506,
+ "concursoEspecial": false,
+ "data": "27/04/2022",
+ "dataProximoConcurso": "28/04/2022",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "08",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "25",
+  "08",
+  "10",
+  "09",
+  "15",
+  "19",
+  "05",
+  "04",
+  "20",
+  "03",
+  "16",
+  "22",
+  "11",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ROLANDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 629367.41
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 312,
+   "valorPremio": 1208.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10917,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 130230,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 655810,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2507,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 71577676.1,
+ "valorAcumuladoConcurso_0_5": 1313534.99,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17888317.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

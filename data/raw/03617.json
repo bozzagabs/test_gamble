@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3617,
+ "concursoEspecial": false,
+ "data": "20/02/2026",
+ "dataProximoConcurso": "21/02/2026",
+ "dezenas": [
+  "02",
+  "04",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "08",
+  "16",
+  "25",
+  "19",
+  "11",
+  "02",
+  "04",
+  "22",
+  "23",
+  "12",
+  "21",
+  "20",
+  "07",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 804951.07
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 263,
+   "valorPremio": 1833.56
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9216,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 106316,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 551152,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3618,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 70377408.85,
+ "valorAcumuladoConcurso_0_5": 2043054.44,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21416990.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

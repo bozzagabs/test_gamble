@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2931,
+ "concursoEspecial": false,
+ "data": "17/10/2023",
+ "dataProximoConcurso": "18/10/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "11",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "06",
+  "05",
+  "11",
+  "01",
+  "02",
+  "20",
+  "18",
+  "19",
+  "21",
+  "13",
+  "07",
+  "04",
+  "17",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ITAQUIRAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1778998.99
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 165,
+   "valorPremio": 2260.7
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 5499,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 75446,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 461392,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2932,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 14304475.9,
+ "valorAcumuladoConcurso_0_5": 286935.32,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18310842.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

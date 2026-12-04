@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2469,
+ "concursoEspecial": false,
+ "data": "12/03/2022",
+ "dataProximoConcurso": "14/03/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "11",
+  "13",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "20",
+  "06",
+  "11",
+  "04",
+  "13",
+  "25",
+  "21",
+  "01",
+  "19",
+  "24",
+  "07",
+  "17",
+  "05",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "COXIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 678450.88
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 152,
+   "valorPremio": 1871.79
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7641,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 99662,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 581724,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2470,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 57716747.16,
+ "valorAcumuladoConcurso_0_5": 1773101.25,
+ "valorAcumuladoProximoConcurso": 1773101.25,
+ "valorArrecadado": 16661515.0,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

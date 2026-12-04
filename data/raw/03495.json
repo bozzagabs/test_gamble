@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3495,
+ "concursoEspecial": false,
+ "data": "24/09/2025",
+ "dataProximoConcurso": "25/09/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "06",
+  "08",
+  "09",
+  "11",
+  "12",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "08",
+  "03",
+  "19",
+  "02",
+  "09",
+  "12",
+  "16",
+  "23",
+  "11",
+  "20",
+  "15",
+  "22",
+  "25",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CASCAVEL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NITEROI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "OSASCO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "POPULINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 1110392.69
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 577,
+   "valorPremio": 1452.83
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15454,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 166902,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 859193,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3496,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 6893556.94,
+ "valorAcumuladoConcurso_0_5": 1482617.97,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 35031370.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

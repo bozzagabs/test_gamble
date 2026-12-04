@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 882,
+ "concursoEspecial": false,
+ "data": "20/03/2013",
+ "dataProximoConcurso": "22/03/2013",
+ "dezenas": [
+  "01",
+  "02",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "02",
+  "12",
+  "19",
+  "07",
+  "17",
+  "22",
+  "25",
+  "14",
+  "13",
+  "18",
+  "24",
+  "11",
+  "08",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em POUSO ALEGRE, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "DUQUE DE CAXIAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MARICÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JUNDIAÍ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 284119.18
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1528,
+   "valorPremio": 326.93
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 30723,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 283011,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1349117,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 883,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 28642541.65,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17423412.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

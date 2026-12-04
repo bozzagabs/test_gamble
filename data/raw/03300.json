@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3300,
+ "concursoEspecial": false,
+ "data": "22/01/2025",
+ "dataProximoConcurso": "23/01/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "18",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "25",
+  "24",
+  "18",
+  "05",
+  "08",
+  "03",
+  "02",
+  "21",
+  "11",
+  "15",
+  "14",
+  "04",
+  "12",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SANTOS DUMONT",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 3323456.67
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 593,
+   "valorPremio": 1713.88
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18799,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 236065,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1199548,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3301,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 49424656.12,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 42046143.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

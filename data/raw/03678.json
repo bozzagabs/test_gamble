@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3678,
+ "concursoEspecial": false,
+ "data": "06/05/2026",
+ "dataProximoConcurso": "07/05/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "14",
+  "18",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "14",
+  "10",
+  "11",
+  "20",
+  "24",
+  "05",
+  "03",
+  "04",
+  "08",
+  "01",
+  "23",
+  "06",
+  "18",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SIMAO DIAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTO ANDRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 442263.76
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 279,
+   "valorPremio": 1424.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11115,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 121343,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 604383,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3679,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 102368423.18,
+ "valorAcumuladoConcurso_0_5": 2545280.83,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21410438.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

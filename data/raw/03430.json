@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3430,
+ "concursoEspecial": false,
+ "data": "30/06/2025",
+ "dataProximoConcurso": "01/07/2025",
+ "dezenas": [
+  "02",
+  "05",
+  "07",
+  "09",
+  "10",
+  "12",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "17",
+  "09",
+  "07",
+  "02",
+  "25",
+  "23",
+  "05",
+  "12",
+  "10",
+  "21",
+  "18",
+  "22",
+  "24",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ARIQUEMES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRODOWSKI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 3158947.66
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 342,
+   "valorPremio": 1919.55
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15659,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 200279,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1090210,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3431,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 113468714.43,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 37973292.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

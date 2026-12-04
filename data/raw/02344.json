@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2344,
+ "concursoEspecial": false,
+ "data": "09/10/2021",
+ "dataProximoConcurso": "11/10/2021",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "04",
+  "16",
+  "06",
+  "11",
+  "10",
+  "12",
+  "03",
+  "01",
+  "20",
+  "13",
+  "21",
+  "19",
+  "07",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "VIEIRAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUARAPUAVA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 655041.73
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 333,
+   "valorPremio": 1178.44
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9881,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 119051,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 623162,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2345,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 9872275.73,
+ "valorAcumuladoConcurso_0_5": 1120932.71,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17467060.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

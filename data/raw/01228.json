@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1228,
+ "concursoEspecial": false,
+ "data": "29/06/2015",
+ "dataProximoConcurso": "01/07/2015",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "12",
+  "13",
+  "17",
+  "20",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "09",
+  "04",
+  "12",
+  "03",
+  "10",
+  "01",
+  "02",
+  "17",
+  "23",
+  "06",
+  "22",
+  "24",
+  "13",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Estúdio de TV em Osasco, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MACEIÓ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AL"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 766948.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 388,
+   "valorPremio": 1737.73
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15319,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 176317,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 943283,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1229,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 51747032.91,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20130444.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

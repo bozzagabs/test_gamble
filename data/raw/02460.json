@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2460,
+ "concursoEspecial": false,
+ "data": "02/03/2022",
+ "dataProximoConcurso": "03/03/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "11",
+  "12",
+  "14",
+  "15",
+  "18",
+  "19",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "12",
+  "15",
+  "18",
+  "23",
+  "11",
+  "03",
+  "06",
+  "04",
+  "02",
+  "01",
+  "14",
+  "09",
+  "25",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BOA VISTA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUAIRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 1725542.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 396,
+   "valorPremio": 1423.94
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14997,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 203313,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1138198,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2461,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 55057095.14,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 32977072.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 471,
+ "concursoEspecial": false,
+ "data": "19/10/2009",
+ "dataProximoConcurso": "22/10/2009",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "25",
+  "20",
+  "12",
+  "24",
+  "16",
+  "13",
+  "15",
+  "11",
+  "06",
+  "09",
+  "03",
+  "10",
+  "14",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em TIMBÓ, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PILAR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AL"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1727808.67
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 314,
+   "valorPremio": 2358.25
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14393,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 182221,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1128926,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 472,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16900541.25,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

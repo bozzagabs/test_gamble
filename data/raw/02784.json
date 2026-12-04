@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2784,
+ "concursoEspecial": false,
+ "data": "10/04/2023",
+ "dataProximoConcurso": "11/04/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "14",
+  "15",
+  "19",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "03",
+  "14",
+  "11",
+  "01",
+  "22",
+  "25",
+  "08",
+  "04",
+  "15",
+  "02",
+  "10",
+  "21",
+  "19",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1586800.74
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 188,
+   "valorPremio": 1769.77
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8442,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 99053,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 599086,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2785,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 68078384.17,
+ "valorAcumuladoConcurso_0_5": 1109473.09,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18115877.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

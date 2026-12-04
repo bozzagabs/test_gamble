@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 933,
+ "concursoEspecial": false,
+ "data": "19/07/2013",
+ "dataProximoConcurso": "22/07/2013",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "17",
+  "19",
+  "15",
+  "07",
+  "05",
+  "11",
+  "24",
+  "23",
+  "02",
+  "16",
+  "04",
+  "10",
+  "06",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em IPAMERI, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JEQUIÉ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MARICÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAXIAS DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JACAREÍ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 389910.27
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 519,
+   "valorPremio": 1320.91
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18529,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 225802,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1185113,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 934,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 47057215.97,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17608676.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

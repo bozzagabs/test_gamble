@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1577,
+ "concursoEspecial": false,
+ "data": "25/10/2017",
+ "dataProximoConcurso": "27/10/2017",
+ "dezenas": [
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "17",
+  "24",
+  "07",
+  "11",
+  "10",
+  "06",
+  "03",
+  "16",
+  "09",
+  "19",
+  "05",
+  "13",
+  "21",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CARANDAÍ, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ESMERALDAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VÁRZEA PAULISTA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 722458.99
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 568,
+   "valorPremio": 1118.18
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20008,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 229079,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1094091,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1578,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 9168494.47,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22572000.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

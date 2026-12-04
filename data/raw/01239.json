@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1239,
+ "concursoEspecial": false,
+ "data": "24/07/2015",
+ "dataProximoConcurso": "27/07/2015",
+ "dezenas": [
+  "05",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "24",
+  "16",
+  "12",
+  "09",
+  "15",
+  "10",
+  "18",
+  "08",
+  "11",
+  "20",
+  "06",
+  "22",
+  "13",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Estúdio de TV em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "POÇOS DE CALDAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Curitiba",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 875384.91
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 395,
+   "valorPremio": 1363.79
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15556,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 190547,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 892606,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1240,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 56118728.63,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21022142.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1410,
+ "concursoEspecial": false,
+ "data": "12/09/2016",
+ "dataProximoConcurso": "14/09/2016",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "14",
+  "15",
+  "16",
+  "17",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "07",
+  "23",
+  "04",
+  "02",
+  "05",
+  "06",
+  "10",
+  "15",
+  "16",
+  "17",
+  "20",
+  "21",
+  "03",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em RIO DE JANEIRO, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ROLIM DE MOURA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1917825.68
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 628,
+   "valorPremio": 1342.35
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19893,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 180444,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 963967,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1411,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 984853.79,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22866080.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

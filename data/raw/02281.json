@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2281,
+ "concursoEspecial": false,
+ "data": "14/07/2021",
+ "dataProximoConcurso": "15/07/2021",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "17",
+  "06",
+  "07",
+  "16",
+  "20",
+  "21",
+  "11",
+  "05",
+  "15",
+  "09",
+  "03",
+  "02",
+  "18",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CASCAVEL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VOLTA REDONDA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PINDAMONHANGABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 474271.28
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 333,
+   "valorPremio": 1279.84
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10485,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 119732,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 657248,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2282,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 89192400.62,
+ "valorAcumuladoConcurso_0_5": 229486.11,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18509937.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

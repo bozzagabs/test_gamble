@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1376,
+ "concursoEspecial": false,
+ "data": "17/06/2016",
+ "dataProximoConcurso": "20/06/2016",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "06",
+  "03",
+  "15",
+  "18",
+  "19",
+  "22",
+  "13",
+  "14",
+  "16",
+  "05",
+  "20",
+  "24",
+  "04",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CARATINGA, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO GONÇALO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2003207.53
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 283,
+   "valorPremio": 2177.99
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11980,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 151311,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 848045,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1377,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 48401595.18,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21326586.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

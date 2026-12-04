@@ -38,7 +38,8 @@ src/lf/
   wheels/     # geradores de fechamento (cobertura)
   backtest/   # simulador contra histórico
   report/     # geração de relatórios
-data/raw/     # json cru, imutável
+data/source/  # bundle original baixado (um único JSON)
+data/raw/     # json cru, imutável (split do bundle)
 data/curated/ # parquet normalizado
 out/          # relatórios e jogos gerados
 ```
@@ -72,7 +73,9 @@ Baseline sempre hipergeométrico: P(k acertos) = C(15,k)·C(10,15-k)/C(25,15).
 Desvios do baseline são o objeto de estudo, não a exceção a ser ignorada.
 
 Testes obrigatórios no relatório de diagnóstico:
-- qui-quadrado de uniformidade por dezena (24 gl), com resíduos padronizados
+- qui-quadrado de uniformidade por dezena (24 gl), com resíduos padronizados. Usar Σ(c−e)²/(0,25·N),
+  NÃO o Pearson Σ(c−e)²/e: as contagens de inclusão têm var N·0,24 e cov negativa, e o Pearson
+  subestima a estatística por 2,4× (validado por simulação em `stats/diagnostics.py::calibration`)
 - KS da soma contra a distribuição exata (obtida por programação dinâmica)
 - teste de corridas na paridade por concurso
 - autocorrelação de ordem 1..5 na taxa de repetição

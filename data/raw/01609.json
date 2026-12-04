@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1609,
+ "concursoEspecial": false,
+ "data": "08/01/2018",
+ "dataProximoConcurso": "10/01/2018",
+ "dezenas": [
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "13",
+  "14",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "06",
+  "21",
+  "05",
+  "18",
+  "08",
+  "20",
+  "17",
+  "24",
+  "25",
+  "07",
+  "23",
+  "11",
+  "09",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RUSSAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 905064.54
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 470,
+   "valorPremio": 1692.89
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17235,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 211658,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1156345,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1610,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 23192358.14,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24548618.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

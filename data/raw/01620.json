@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1620,
+ "concursoEspecial": false,
+ "data": "02/02/2018",
+ "dataProximoConcurso": "05/02/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "18",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "04",
+  "11",
+  "01",
+  "10",
+  "13",
+  "09",
+  "21",
+  "14",
+  "18",
+  "12",
+  "02",
+  "25",
+  "24",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MACAPÁ, AP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SORRISO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MARABÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUARUJÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 469994.73
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 755,
+   "valorPremio": 1094.52
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23190,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 253914,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1273424,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1621,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 28866076.07,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 27037656.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

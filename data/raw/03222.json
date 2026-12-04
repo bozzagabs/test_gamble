@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3222,
+ "concursoEspecial": false,
+ "data": "17/10/2024",
+ "dataProximoConcurso": "18/10/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "07",
+  "08",
+  "09",
+  "12",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "08",
+  "21",
+  "24",
+  "06",
+  "15",
+  "18",
+  "02",
+  "19",
+  "09",
+  "07",
+  "20",
+  "16",
+  "01",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIBEIRAO PRETO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 880796.63
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 203,
+   "valorPremio": 1819.54
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6512,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 79275,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 461691,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3223,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 13409989.09,
+ "valorAcumuladoConcurso_0_5": 468238.57,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18398562.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

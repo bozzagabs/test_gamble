@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1702,
+ "concursoEspecial": false,
+ "data": "15/08/2018",
+ "dataProximoConcurso": "17/08/2018",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "10",
+  "03",
+  "04",
+  "07",
+  "17",
+  "18",
+  "14",
+  "25",
+  "05",
+  "22",
+  "19",
+  "16",
+  "11",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CORIBE, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 976117.09
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 406,
+   "valorPremio": 1479.52
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15138,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 177312,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 982850,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1703,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 66371772.72,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22937590.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 243,
+ "concursoEspecial": false,
+ "data": "06/08/2007",
+ "dataProximoConcurso": "09/08/2007",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "03",
+  "13",
+  "25",
+  "07",
+  "23",
+  "16",
+  "21",
+  "18",
+  "01",
+  "20",
+  "04",
+  "02",
+  "12",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ANÁPOLIS, GO",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 395,
+   "valorPremio": 1431.01
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15691,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 239166,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1305797,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 244,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1318918.79,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 2800000.0
+}

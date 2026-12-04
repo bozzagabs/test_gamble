@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1131,
+ "concursoEspecial": false,
+ "data": "12/11/2014",
+ "dataProximoConcurso": "14/11/2014",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "03",
+  "25",
+  "06",
+  "14",
+  "15",
+  "04",
+  "21",
+  "20",
+  "12",
+  "24",
+  "22",
+  "17",
+  "16",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em REALEZA, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO TINTO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PB"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NATAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RN"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 955752.26
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 2117,
+   "valorPremio": 396.89
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16081,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 214646,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1236658,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1132,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 12075099.92,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21445612.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

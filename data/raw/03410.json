@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3410,
+ "concursoEspecial": false,
+ "data": "05/06/2025",
+ "dataProximoConcurso": "06/06/2025",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "16",
+  "10",
+  "08",
+  "07",
+  "23",
+  "12",
+  "13",
+  "01",
+  "04",
+  "14",
+  "09",
+  "05",
+  "18",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANESIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 4303339.8
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 682,
+   "valorPremio": 1672.47
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17604,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 235412,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1327222,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3411,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 104462092.28,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 45879147.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

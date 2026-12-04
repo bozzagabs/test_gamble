@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2999,
+ "concursoEspecial": false,
+ "data": "09/01/2024",
+ "dataProximoConcurso": "10/01/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "07",
+  "10",
+  "11",
+  "13",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "25",
+  "13",
+  "20",
+  "07",
+  "11",
+  "19",
+  "01",
+  "24",
+  "17",
+  "04",
+  "02",
+  "22",
+  "03",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ESTEIO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1834846.54
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 709,
+   "valorPremio": 767.33
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23622,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 243299,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1122916,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3000,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 43290700.37,
+ "valorAcumuladoConcurso_0_5": 2877833.9,
+ "valorAcumuladoProximoConcurso": 2877833.9,
+ "valorArrecadado": 33565533.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

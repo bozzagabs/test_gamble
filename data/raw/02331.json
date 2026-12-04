@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2331,
+ "concursoEspecial": false,
+ "data": "24/09/2021",
+ "dataProximoConcurso": "25/09/2021",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "16",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "14",
+  "20",
+  "16",
+  "09",
+  "05",
+  "03",
+  "08",
+  "10",
+  "04",
+  "22",
+  "13",
+  "25",
+  "24",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "POCO DAS TRINCHEIRAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AL"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VILA VELHA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "COROMANDEL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 487298.54
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 298,
+   "valorPremio": 1469.44
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10255,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 128395,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 691325,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2332,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 4858200.9,
+ "valorAcumuladoConcurso_0_5": 235789.61,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19297285.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

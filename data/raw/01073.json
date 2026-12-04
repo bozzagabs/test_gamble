@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1073,
+ "concursoEspecial": false,
+ "data": "25/06/2014",
+ "dataProximoConcurso": "27/06/2014",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "13",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "20",
+  "17",
+  "16",
+  "23",
+  "05",
+  "03",
+  "06",
+  "01",
+  "19",
+  "22",
+  "04",
+  "07",
+  "24",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em NOVA VENEZA, SC",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 281,
+   "valorPremio": 1823.63
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10753,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 165239,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 942582,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1074,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 45820938.01,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1665431.86,
+ "valorArrecadado": 17357824.5,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

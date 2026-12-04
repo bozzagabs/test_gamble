@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1687,
+ "concursoEspecial": false,
+ "data": "11/07/2018",
+ "dataProximoConcurso": "13/07/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "19",
+  "01",
+  "24",
+  "02",
+  "04",
+  "06",
+  "20",
+  "17",
+  "10",
+  "14",
+  "07",
+  "18",
+  "03",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em SÃO MIGUEL DO OESTE, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JUIZ DE FORA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO BERNARDO DO CAMPO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1132890.5
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 426,
+   "valorPremio": 1636.53
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14727,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 135226,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 820768,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1688,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 59733295.45,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22236028.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

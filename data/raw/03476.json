@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3476,
+ "concursoEspecial": false,
+ "data": "22/08/2025",
+ "dataProximoConcurso": "23/08/2025",
+ "dezenas": [
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "15",
+  "19",
+  "25",
+  "05",
+  "20",
+  "08",
+  "07",
+  "17",
+  "06",
+  "23",
+  "12",
+  "24",
+  "10",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO LUIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TOBIAS BARRETO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 2033503.06
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 330,
+   "valorPremio": 2405.99
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12632,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 154225,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 822890,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3477,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 136303531.83,
+ "valorAcumuladoConcurso_0_5": 1636298.23,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 33041827.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

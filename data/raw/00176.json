@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 176,
+ "concursoEspecial": false,
+ "data": "11/12/2006",
+ "dataProximoConcurso": "14/12/2006",
+ "dezenas": [
+  "02",
+  "04",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "25",
+  "15",
+  "21",
+  "10",
+  "04",
+  "24",
+  "16",
+  "11",
+  "13",
+  "18",
+  "02",
+  "22",
+  "17",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Campinas, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 14/12/2006: R$1.000.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1219699.48
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 807,
+   "valorPremio": 645.28
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 33717,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 236870,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1292800,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 177,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

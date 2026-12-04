@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2187,
+ "concursoEspecial": false,
+ "data": "22/03/2021",
+ "dataProximoConcurso": "23/03/2021",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "13",
+  "15",
+  "16",
+  "17",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "07",
+  "17",
+  "13",
+  "08",
+  "10",
+  "09",
+  "15",
+  "24",
+  "21",
+  "06",
+  "22",
+  "04",
+  "03",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA MARIA DE JETIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1590345.77
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 260,
+   "valorPremio": 1693.29
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9994,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 129904,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 748692,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2188,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 55683405.82,
+ "valorAcumuladoConcurso_0_5": 1435399.03,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23368672.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

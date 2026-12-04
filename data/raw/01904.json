@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1904,
+ "concursoEspecial": false,
+ "data": "16/12/2019",
+ "dataProximoConcurso": "18/12/2019",
+ "dezenas": [
+  "01",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "08",
+  "13",
+  "10",
+  "07",
+  "12",
+  "15",
+  "11",
+  "14",
+  "18",
+  "23",
+  "17",
+  "06",
+  "01",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TAUBATE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2386362.7
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 255,
+   "valorPremio": 2879.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11460,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 178200,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1007702,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 1905,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 24308155.26,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 28493110.0,
+ "valorEstimadoProximoConcurso": 2500000.0
+}

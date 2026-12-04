@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3117,
+ "concursoEspecial": false,
+ "data": "31/05/2024",
+ "dataProximoConcurso": "01/06/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "07",
+  "09",
+  "11",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "09",
+  "04",
+  "17",
+  "18",
+  "21",
+  "01",
+  "23",
+  "19",
+  "16",
+  "07",
+  "11",
+  "02",
+  "15",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PRATAPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FIGUEIRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 445808.61
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 248,
+   "valorPremio": 2153.82
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9233,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 106477,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 584703,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3118,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 93738877.31,
+ "valorAcumuladoConcurso_0_5": 1627977.14,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21157479.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

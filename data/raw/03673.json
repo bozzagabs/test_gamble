@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3673,
+ "concursoEspecial": false,
+ "data": "29/04/2026",
+ "dataProximoConcurso": "30/04/2026",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "08",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "19",
+  "10",
+  "22",
+  "12",
+  "18",
+  "21",
+  "25",
+  "16",
+  "03",
+  "08",
+  "15",
+  "20",
+  "04",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "IMPERATRIZ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JOAO PESSOA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PB"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CRICIUMA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 509795.63
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 228,
+   "valorPremio": 2009.26
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8173,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 90862,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 488953,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3674,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 99807749.49,
+ "valorAcumuladoConcurso_0_5": 838165.09,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19421619.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

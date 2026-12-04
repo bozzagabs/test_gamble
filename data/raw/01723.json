@@ -1,0 +1,136 @@
+{
+ "acumulou": false,
+ "concurso": 1723,
+ "concursoEspecial": false,
+ "data": "13/10/2018",
+ "dataProximoConcurso": "15/10/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "06",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "01",
+  "06",
+  "11",
+  "22",
+  "07",
+  "02",
+  "04",
+  "17",
+  "14",
+  "13",
+  "19",
+  "21",
+  "18",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em JOAÇABA, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PIRITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "APUCARANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "LOANDA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUARATINGUETA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PRESIDENTE EPITÁCIO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JAÚ DO TOCANTINS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 6,
+   "valorPremio": 272156.13
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 440,
+   "valorPremio": 1631.3
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13684,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 178170,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 884994,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1724,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 6927816.82,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20364554.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

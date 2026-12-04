@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 2314,
+ "concursoEspecial": false,
+ "data": "21/08/2021",
+ "dataProximoConcurso": "23/08/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "07",
+  "08",
+  "09",
+  "11",
+  "13",
+  "14",
+  "15",
+  "17",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "02",
+  "07",
+  "13",
+  "11",
+  "25",
+  "14",
+  "08",
+  "15",
+  "19",
+  "20",
+  "09",
+  "17",
+  "24",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARAUCARIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO JOAO DA BARRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BAURU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 517967.11
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 413,
+   "valorPremio": 938.55
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12083,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 146052,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 748914,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2315,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 100351818.12,
+ "valorAcumuladoConcurso_0_5": 897293.72,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19582230.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

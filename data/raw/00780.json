@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 780,
+ "concursoEspecial": false,
+ "data": "18/07/2012",
+ "dataProximoConcurso": "20/07/2012",
+ "dezenas": [
+  "03",
+  "06",
+  "07",
+  "08",
+  "10",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "20",
+  "15",
+  "08",
+  "13",
+  "17",
+  "16",
+  "03",
+  "19",
+  "24",
+  "06",
+  "07",
+  "18",
+  "25",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em GUAXUPÉ, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARAGUAINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 22.253.688,34",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 770043.9
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 352,
+   "valorPremio": 1346.23
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14837,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 195277,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1205995,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 781,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17178081.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2879,
+ "concursoEspecial": false,
+ "data": "02/08/2023",
+ "dataProximoConcurso": "03/08/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "10",
+  "12",
+  "13",
+  "16",
+  "17",
+  "19",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "12",
+  "17",
+  "16",
+  "01",
+  "19",
+  "13",
+  "25",
+  "03",
+  "06",
+  "04",
+  "24",
+  "02",
+  "10",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FRUTAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1728082.07
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 199,
+   "valorPremio": 1820.8
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8092,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 99566,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 560415,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2880,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 109914461.65,
+ "valorAcumuladoConcurso_0_5": 2380173.18,
+ "valorAcumuladoProximoConcurso": 2380173.18,
+ "valorArrecadado": 20257896.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

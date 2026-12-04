@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 747,
+ "concursoEspecial": false,
+ "data": "02/05/2012",
+ "dataProximoConcurso": "04/05/2012",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "10",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "04",
+  "10",
+  "23",
+  "12",
+  "15",
+  "07",
+  "20",
+  "02",
+  "13",
+  "06",
+  "16",
+  "17",
+  "01",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ANASTÁCIO, MS",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 11.389.275,71.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 356,
+   "valorPremio": 1467.92
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12561,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 158421,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 831838,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 748,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1188871.85,
+ "valorArrecadado": 12816283.75,
+ "valorEstimadoProximoConcurso": 3300000.0
+}

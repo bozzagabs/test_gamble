@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1935,
+ "concursoEspecial": false,
+ "data": "02/03/2020",
+ "dataProximoConcurso": "04/03/2020",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "07",
+  "15",
+  "17",
+  "01",
+  "03",
+  "24",
+  "16",
+  "23",
+  "08",
+  "10",
+  "05",
+  "06",
+  "18",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MACAPA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CONSELHEIRO LAFAIETE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "COSMORAMA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 853336.08
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 486,
+   "valorPremio": 1620.77
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15620,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 193540,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1046238,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 1936,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 41424624.25,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 30411722.5,
+ "valorEstimadoProximoConcurso": 2500000.0
+}

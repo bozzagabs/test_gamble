@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 193,
+ "concursoEspecial": false,
+ "data": "08/02/2007",
+ "dataProximoConcurso": "12/02/2007",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "09",
+  "10",
+  "14",
+  "15",
+  "16",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "16",
+  "21",
+  "02",
+  "09",
+  "19",
+  "20",
+  "03",
+  "04",
+  "10",
+  "25",
+  "01",
+  "15",
+  "05",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Cabo Frio, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 12/02/2007: R$ 800.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 670419.19
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 316,
+   "valorPremio": 1818.5
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11974,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 141482,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 846030,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 194,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

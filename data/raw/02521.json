@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 2521,
+ "concursoEspecial": false,
+ "data": "14/05/2022",
+ "dataProximoConcurso": "16/05/2022",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "03",
+  "24",
+  "22",
+  "07",
+  "25",
+  "04",
+  "16",
+  "21",
+  "18",
+  "14",
+  "02",
+  "08",
+  "06",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "DOUTOR CAMARGO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO JOSE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO JOSE DO RIO PRETO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO VICENTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 377378.53
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 419,
+   "valorPremio": 1079.13
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9668,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 107774,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 542873,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2522,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 77313258.34,
+ "valorAcumuladoConcurso_0_5": 243470.02,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17328600.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

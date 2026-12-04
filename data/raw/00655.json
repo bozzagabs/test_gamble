@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 655,
+ "concursoEspecial": false,
+ "data": "25/07/2011",
+ "dataProximoConcurso": "28/07/2011",
+ "dezenas": [
+  "02",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "13",
+  "21",
+  "19",
+  "11",
+  "25",
+  "05",
+  "14",
+  "08",
+  "02",
+  "15",
+  "07",
+  "24",
+  "10",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ROSEIRA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1579836.12
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 667,
+   "valorPremio": 1450.14
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 25036,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 285756,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1478659,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 656,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19679015.0,
+ "valorEstimadoProximoConcurso": 1600000.0
+}

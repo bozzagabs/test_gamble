@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 323,
+ "concursoEspecial": false,
+ "data": "15/05/2008",
+ "dataProximoConcurso": "19/05/2008",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "14",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "17",
+  "02",
+  "21",
+  "14",
+  "01",
+  "03",
+  "20",
+  "06",
+  "07",
+  "10",
+  "25",
+  "23",
+  "09",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em DUQUE DE CAXIAS, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhador de 15 acertos: Jequié/BA.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1207120.36
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 362,
+   "valorPremio": 1429.11
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15703,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 205418,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1101654,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 324,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

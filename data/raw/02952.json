@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2952,
+ "concursoEspecial": false,
+ "data": "11/11/2023",
+ "dataProximoConcurso": "13/11/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "11",
+  "12",
+  "16",
+  "19",
+  "20",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "05",
+  "19",
+  "20",
+  "09",
+  "03",
+  "11",
+  "04",
+  "12",
+  "21",
+  "01",
+  "08",
+  "16",
+  "22",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TIANGUA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "LONDRINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SOROCABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 623165.29
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 224,
+   "valorPremio": 1749.96
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6882,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 86167,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 496450,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2953,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 23212666.03,
+ "valorAcumuladoConcurso_0_5": 581859.89,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19669569.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

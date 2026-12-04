@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 42,
+ "concursoEspecial": false,
+ "data": "12/07/2004",
+ "dataProximoConcurso": "19/07/2004",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "24",
+  "12",
+  "25",
+  "04",
+  "03",
+  "21",
+  "08",
+  "11",
+  "06",
+  "15",
+  "22",
+  "14",
+  "17",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MAIRIPORÃ, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 ACERTOS) próximo concurso: R$1.400.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1731431.15
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 351,
+   "valorPremio": 2114.08
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14288,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 205537,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1065540,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 43,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

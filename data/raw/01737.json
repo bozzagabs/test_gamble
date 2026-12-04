@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1737,
+ "concursoEspecial": false,
+ "data": "14/11/2018",
+ "dataProximoConcurso": "16/11/2018",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "04",
+  "12",
+  "16",
+  "25",
+  "11",
+  "22",
+  "18",
+  "06",
+  "19",
+  "05",
+  "24",
+  "15",
+  "02",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em NAZARÉ PAULISTA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "Curitiba",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JACAREÍ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 703793.67
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 562,
+   "valorPremio": 1651.38
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19844,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 201111,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 994753,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1738,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 13102570.61,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24510620.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3558,
+ "concursoEspecial": false,
+ "data": "09/12/2025",
+ "dataProximoConcurso": "10/12/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "07",
+  "09",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "22",
+  "04",
+  "20",
+  "12",
+  "03",
+  "25",
+  "24",
+  "18",
+  "14",
+  "09",
+  "15",
+  "23",
+  "07",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1167329.13
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 347,
+   "valorPremio": 1007.66
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11912,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 129232,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 613056,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3559,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 39013809.04,
+ "valorAcumuladoConcurso_0_5": 2278655.35,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21025938.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

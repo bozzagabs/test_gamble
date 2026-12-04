@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1763,
+ "concursoEspecial": false,
+ "data": "14/01/2019",
+ "dataProximoConcurso": "16/01/2019",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "24",
+  "10",
+  "01",
+  "08",
+  "05",
+  "09",
+  "11",
+  "14",
+  "04",
+  "15",
+  "02",
+  "13",
+  "03",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PASSO FUNDO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2266729.14
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 310,
+   "valorPremio": 2249.85
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13042,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 211076,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1075935,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1764,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 25578884.22,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 25917408.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1373,
+ "concursoEspecial": false,
+ "data": "10/06/2016",
+ "dataProximoConcurso": "13/06/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "12",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "04",
+  "06",
+  "18",
+  "17",
+  "07",
+  "03",
+  "20",
+  "24",
+  "08",
+  "12",
+  "02",
+  "21",
+  "23",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em IGUATU, CE",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2060113.87
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 299,
+   "valorPremio": 2120.0
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11758,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 159675,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 910610,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1374,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 47166991.26,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22336524.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2933,
+ "concursoEspecial": false,
+ "data": "19/10/2023",
+ "dataProximoConcurso": "20/10/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "10",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "08",
+  "07",
+  "22",
+  "15",
+  "02",
+  "17",
+  "01",
+  "06",
+  "04",
+  "18",
+  "14",
+  "25",
+  "10",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 3,
+   "municipio": "AVARE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 356910.94
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 180,
+   "valorPremio": 1663.03
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6739,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 89166,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 494863,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2934,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 15018006.63,
+ "valorAcumuladoConcurso_0_5": 762622.45,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17372184.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

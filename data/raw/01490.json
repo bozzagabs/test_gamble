@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1490,
+ "concursoEspecial": false,
+ "data": "24/03/2017",
+ "dataProximoConcurso": "27/03/2017",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "09",
+  "11",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "20",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "22",
+  "19",
+  "04",
+  "20",
+  "15",
+  "11",
+  "09",
+  "18",
+  "07",
+  "03",
+  "01",
+  "14",
+  "08",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em TEODORO SAMPAIO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAMAÇARI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 756297.48
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 486,
+   "valorPremio": 1368.05
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16503,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 198499,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1062665,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1491,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 34028881.7,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21899086.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

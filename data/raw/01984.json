@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1984,
+ "concursoEspecial": false,
+ "data": "24/06/2020",
+ "dataProximoConcurso": "26/06/2020",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "21",
+  "13",
+  "05",
+  "19",
+  "14",
+  "11",
+  "24",
+  "02",
+  "25",
+  "16",
+  "23",
+  "10",
+  "12",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 385,
+   "valorPremio": 1577.95
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15471,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 197167,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1022299,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 1985,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 64789590.6,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1974410.15,
+ "valorArrecadado": 27241760.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

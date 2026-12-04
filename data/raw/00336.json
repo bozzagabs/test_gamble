@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 336,
+ "concursoEspecial": false,
+ "data": "30/06/2008",
+ "dataProximoConcurso": "03/07/2008",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "15",
+  "16",
+  "11",
+  "03",
+  "25",
+  "01",
+  "14",
+  "19",
+  "05",
+  "22",
+  "02",
+  "17",
+  "06",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CRAVINHOS, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AL"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RR"
+  },
+  {
+   "ganhadores": 3,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: RIO DE JANEIRO/RJ, BOA VISTA/RR, TEOTÔNIO VILELA/AL, ITATIBA/SP, SÃO JOSÉ DOS CAMPOS/SP, MATELANDIA/PR e SÃO PAULO/SP.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 7,
+   "valorPremio": 199505.51
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 655,
+   "valorPremio": 913.76
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21173,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 230794,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1182316,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 337,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1100000.0
+}

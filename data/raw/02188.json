@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2188,
+ "concursoEspecial": false,
+ "data": "23/03/2021",
+ "dataProximoConcurso": "24/03/2021",
+ "dezenas": [
+  "01",
+  "03",
+  "06",
+  "08",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "20",
+  "10",
+  "03",
+  "24",
+  "25",
+  "06",
+  "19",
+  "01",
+  "11",
+  "08",
+  "14",
+  "23",
+  "15",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MAIRINQUE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1051059.51
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 238,
+   "valorPremio": 1322.82
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8451,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 99987,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 522125,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2189,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 55937694.42,
+ "valorAcumuladoConcurso_0_5": 1604924.75,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 14402690.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

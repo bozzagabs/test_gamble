@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 777,
+ "concursoEspecial": false,
+ "data": "11/07/2012",
+ "dataProximoConcurso": "13/07/2012",
+ "dezenas": [
+  "02",
+  "03",
+  "06",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "15",
+  "09",
+  "25",
+  "02",
+  "11",
+  "14",
+  "12",
+  "24",
+  "03",
+  "06",
+  "13",
+  "20",
+  "23",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em IPAMERI, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "NATAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RN"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 21.177.597,54.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1621299.97
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 323,
+   "valorPremio": 1544.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13366,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 197717,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1232550,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 778,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17720318.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

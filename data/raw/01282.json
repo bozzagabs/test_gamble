@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1282,
+ "concursoEspecial": false,
+ "data": "09/11/2015",
+ "dataProximoConcurso": "11/11/2015",
+ "dezenas": [
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "07",
+  "12",
+  "06",
+  "11",
+  "19",
+  "20",
+  "17",
+  "05",
+  "14",
+  "10",
+  "09",
+  "22",
+  "25",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MANACAPURU, AM",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CUIABÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1975430.8
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 325,
+   "valorPremio": 1870.23
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12960,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 156471,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 867838,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1283,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 11094758.99,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21181528.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1245,
+ "concursoEspecial": false,
+ "data": "07/08/2015",
+ "dataProximoConcurso": "10/08/2015",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "11",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "06",
+  "25",
+  "16",
+  "05",
+  "09",
+  "18",
+  "19",
+  "03",
+  "11",
+  "08",
+  "15",
+  "17",
+  "04",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "ESTÚDIO DE TV em OSASCO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 294,
+   "valorPremio": 2346.1
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11311,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 161088,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 926795,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1246,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 58617924.93,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2241694.31,
+ "valorArrecadado": 23055664.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2519,
+ "concursoEspecial": false,
+ "data": "12/05/2022",
+ "dataProximoConcurso": "13/05/2022",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "18",
+  "19",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "11",
+  "19",
+  "10",
+  "22",
+  "08",
+  "02",
+  "24",
+  "05",
+  "12",
+  "25",
+  "13",
+  "18",
+  "03",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "VITORINO FREIRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 930965.75
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 340,
+   "valorPremio": 820.17
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13249,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 152389,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 716492,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2520,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 76256387.74,
+ "valorAcumuladoConcurso_0_5": 2154928.96,
+ "valorAcumuladoProximoConcurso": 2154928.96,
+ "valorArrecadado": 17491712.5,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2771,
+ "concursoEspecial": false,
+ "data": "24/03/2023",
+ "dataProximoConcurso": "25/03/2023",
+ "dezenas": [
+  "04",
+  "06",
+  "07",
+  "08",
+  "09",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "25",
+  "16",
+  "18",
+  "23",
+  "04",
+  "08",
+  "17",
+  "22",
+  "12",
+  "19",
+  "06",
+  "09",
+  "15",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELEM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 612845.82
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 148,
+   "valorPremio": 2604.73
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7095,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 97451,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 572190,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2772,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 62882295.78,
+ "valorAcumuladoConcurso_0_5": 296538.3,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19029057.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

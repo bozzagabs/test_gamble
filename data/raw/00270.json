@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 270,
+ "concursoEspecial": false,
+ "data": "08/11/2007",
+ "dataProximoConcurso": "12/11/2007",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "14",
+  "16",
+  "18",
+  "19",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "01",
+  "14",
+  "05",
+  "09",
+  "18",
+  "08",
+  "03",
+  "06",
+  "25",
+  "07",
+  "19",
+  "23",
+  "04",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PARANAGUÁ, PR",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 456,
+   "valorPremio": 1086.78
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18099,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 265177,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1328618,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 271,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1156332.26,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 3000000.0
+}

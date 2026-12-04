@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 1758,
+ "concursoEspecial": false,
+ "data": "02/01/2019",
+ "dataProximoConcurso": "04/01/2019",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "07",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "17",
+  "19",
+  "20",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "22",
+  "09",
+  "04",
+  "17",
+  "20",
+  "12",
+  "19",
+  "02",
+  "10",
+  "14",
+  "01",
+  "07",
+  "08",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAIBI, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA TERESA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PALMINÓPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAJAÍ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 538690.21
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 743,
+   "valorPremio": 887.04
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21249,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 228422,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1056567,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1759,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 22830492.68,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22547106.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

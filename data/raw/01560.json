@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1560,
+ "concursoEspecial": false,
+ "data": "15/09/2017",
+ "dataProximoConcurso": "18/09/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "09",
+  "11",
+  "14",
+  "17",
+  "18",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "01",
+  "24",
+  "17",
+  "18",
+  "08",
+  "03",
+  "04",
+  "20",
+  "09",
+  "07",
+  "11",
+  "25",
+  "05",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em ITUIUTABA, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "LAVRAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "DUAS BARRAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTO ANDRÉ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 606249.54
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 448,
+   "valorPremio": 1784.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18121,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 231295,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1187773,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1561,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 1705041.33,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 25285590.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

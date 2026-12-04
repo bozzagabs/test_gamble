@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3151,
+ "concursoEspecial": false,
+ "data": "10/07/2024",
+ "dataProximoConcurso": "11/07/2024",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "14",
+  "15",
+  "16",
+  "18",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "22",
+  "25",
+  "14",
+  "06",
+  "16",
+  "07",
+  "05",
+  "12",
+  "15",
+  "03",
+  "08",
+  "23",
+  "18",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "COLORADO DO OESTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 645744.13
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 583,
+   "valorPremio": 663.55
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13403,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 127220,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 598005,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3152,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 108274380.64,
+ "valorAcumuladoConcurso_0_5": 208304.56,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19590633.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 518,
+ "concursoEspecial": false,
+ "data": "01/04/2010",
+ "dataProximoConcurso": "05/04/2010",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "19",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "13",
+  "11",
+  "20",
+  "14",
+  "17",
+  "24",
+  "10",
+  "05",
+  "16",
+  "12",
+  "06",
+  "04",
+  "07",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JACAREÍ, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1704237.56
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 309,
+   "valorPremio": 2363.72
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12294,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 175675,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 964462,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 519,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15723253.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

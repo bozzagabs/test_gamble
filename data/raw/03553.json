@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3553,
+ "concursoEspecial": false,
+ "data": "03/12/2025",
+ "dataProximoConcurso": "04/12/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "07",
+  "08",
+  "09",
+  "12",
+  "13",
+  "16",
+  "17",
+  "19",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "17",
+  "12",
+  "19",
+  "01",
+  "13",
+  "23",
+  "08",
+  "02",
+  "24",
+  "22",
+  "21",
+  "09",
+  "16",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GOUVELANDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 473667.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 424,
+   "valorPremio": 1003.88
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11232,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 120395,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 557567,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3554,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 37104891.84,
+ "valorAcumuladoConcurso_0_5": 1006043.94,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21136832.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

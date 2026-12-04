@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2865,
+ "concursoEspecial": false,
+ "data": "17/07/2023",
+ "dataProximoConcurso": "18/07/2023",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "18",
+  "14",
+  "13",
+  "09",
+  "22",
+  "21",
+  "04",
+  "20",
+  "05",
+  "23",
+  "11",
+  "15",
+  "02",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "NITEROI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1617941.37
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 216,
+   "valorPremio": 1570.58
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7706,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 110170,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 594615,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2866,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 104259164.57,
+ "valorAcumuladoConcurso_0_5": 1619452.43,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20412654.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

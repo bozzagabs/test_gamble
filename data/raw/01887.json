@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1887,
+ "concursoEspecial": false,
+ "data": "06/11/2019",
+ "dataProximoConcurso": "09/11/2019",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "16",
+  "17",
+  "18",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "17",
+  "14",
+  "06",
+  "04",
+  "10",
+  "22",
+  "09",
+  "12",
+  "03",
+  "16",
+  "18",
+  "08",
+  "11",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELEM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2508547.83
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 361,
+   "valorPremio": 2138.12
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16343,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 194077,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1136806,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1888,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 14327459.84,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 27543234.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

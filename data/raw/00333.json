@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 333,
+ "concursoEspecial": false,
+ "data": "19/06/2008",
+ "dataProximoConcurso": "23/06/2008",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "02",
+  "13",
+  "25",
+  "09",
+  "14",
+  "01",
+  "06",
+  "21",
+  "15",
+  "05",
+  "23",
+  "18",
+  "12",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JACUPIRANGA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 9,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: São Paulo/SP (05), Brasília/DF, Mutum/MG, Três Pontas/MG, Cordeiro/RJ, São José do Rio Preto/SP, São Caetano do Sul/SP, Guapiara/SP, Ibitinga/SP.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 13,
+   "valorPremio": 69149.3
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 847,
+   "valorPremio": 454.85
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 29908,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 259841,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1376784,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 334,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

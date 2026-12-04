@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 2018,
+ "concursoEspecial": false,
+ "data": "22/08/2020",
+ "dataProximoConcurso": "24/08/2020",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "12",
+  "17",
+  "05",
+  "01",
+  "08",
+  "03",
+  "14",
+  "11",
+  "04",
+  "18",
+  "21",
+  "13",
+  "22",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 124,
+   "valorPremio": 1806.31
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 4979,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 69367,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 409638,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2019,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 80525970.52,
+ "valorAcumuladoConcurso_0_5": 1717817.86,
+ "valorAcumuladoProximoConcurso": 1068223.87,
+ "valorArrecadado": 12289920.0,
+ "valorEstimadoProximoConcurso": 2900000.0
+}

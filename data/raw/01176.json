@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1176,
+ "concursoEspecial": false,
+ "data": "27/02/2015",
+ "dataProximoConcurso": "02/03/2015",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "07",
+  "16",
+  "19",
+  "25",
+  "15",
+  "12",
+  "23",
+  "02",
+  "20",
+  "13",
+  "11",
+  "03",
+  "10",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Estúdio de TV em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ESTEIO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA MARIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 510552.33
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 698,
+   "valorPremio": 964.54
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 25478,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 279317,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1403735,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1177,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 30287574.02,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21889470.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2489,
+ "concursoEspecial": false,
+ "data": "05/04/2022",
+ "dataProximoConcurso": "06/04/2022",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "18",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "16",
+  "04",
+  "01",
+  "23",
+  "07",
+  "22",
+  "13",
+  "14",
+  "24",
+  "18",
+  "21",
+  "11",
+  "10",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARARAQUARA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TAUBATE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 1280639.43
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 517,
+   "valorPremio": 1309.89
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16905,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 186537,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 975324,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2490,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 65138091.37,
+ "valorAcumuladoConcurso_0_5": 2086715.55,
+ "valorAcumuladoProximoConcurso": 2086715.55,
+ "valorArrecadado": 28544357.5,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2822,
+ "concursoEspecial": false,
+ "data": "26/05/2023",
+ "dataProximoConcurso": "27/05/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "17",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "10",
+  "01",
+  "20",
+  "23",
+  "09",
+  "21",
+  "17",
+  "03",
+  "25",
+  "11",
+  "12",
+  "04",
+  "24",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO GONCALO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JUNQUEIROPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 714647.46
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 298,
+   "valorPremio": 1436.67
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9507,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 115033,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 617869,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2823,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 83933129.29,
+ "valorAcumuladoConcurso_0_5": 443688.13,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19991064.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

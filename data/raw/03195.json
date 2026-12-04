@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3195,
+ "concursoEspecial": false,
+ "data": "14/09/2024",
+ "dataProximoConcurso": "16/09/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "09",
+  "11",
+  "13",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "05",
+  "25",
+  "18",
+  "24",
+  "23",
+  "11",
+  "21",
+  "19",
+  "13",
+  "02",
+  "01",
+  "04",
+  "03",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 560995.64
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 344,
+   "valorPremio": 976.97
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10803,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 140771,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 663311,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3196,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 1623817.17,
+ "valorAcumuladoConcurso_0_5": 1082544.72,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19788792.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 885,
+ "concursoEspecial": false,
+ "data": "27/03/2013",
+ "dataProximoConcurso": "30/03/2013",
+ "dezenas": [
+  "02",
+  "05",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "19",
+  "23",
+  "17",
+  "08",
+  "16",
+  "02",
+  "18",
+  "09",
+  "11",
+  "22",
+  "24",
+  "12",
+  "05",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em BARRA MANSA, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PALOTINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 693752.81
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 558,
+   "valorPremio": 1092.99
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20230,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 235542,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1212096,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 886,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 29721369.19,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17061415.0,
+ "valorEstimadoProximoConcurso": 1400000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1645,
+ "concursoEspecial": false,
+ "data": "04/04/2018",
+ "dataProximoConcurso": "06/04/2018",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "09",
+  "10",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "16",
+  "04",
+  "15",
+  "02",
+  "18",
+  "23",
+  "03",
+  "20",
+  "08",
+  "09",
+  "05",
+  "14",
+  "21",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SEARA, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 614454.25
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 526,
+   "valorPremio": 1540.43
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18714,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 220786,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1099005,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1646,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 40835939.35,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24424706.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

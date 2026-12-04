@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1437,
+ "concursoEspecial": false,
+ "data": "18/11/2016",
+ "dataProximoConcurso": "21/11/2016",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "13",
+  "14",
+  "17",
+  "19",
+  "20",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "09",
+  "19",
+  "04",
+  "06",
+  "25",
+  "02",
+  "08",
+  "11",
+  "23",
+  "14",
+  "05",
+  "20",
+  "13",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em VARGINHA, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CARBONITA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VÁRZEA GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SCHROEDER",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 507086.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 840,
+   "valorPremio": 796.05
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22165,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 223860,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1071078,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1438,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 12507349.23,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22749904.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

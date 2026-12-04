@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3093,
+ "concursoEspecial": false,
+ "data": "02/05/2024",
+ "dataProximoConcurso": "03/05/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "10",
+  "12",
+  "14",
+  "16",
+  "17",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "16",
+  "14",
+  "25",
+  "02",
+  "22",
+  "06",
+  "24",
+  "05",
+  "07",
+  "20",
+  "01",
+  "17",
+  "10",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BETIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO GABRIEL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 479789.18
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 551,
+   "valorPremio": 782.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15101,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 139553,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 632901,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3094,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 84041155.71,
+ "valorAcumuladoConcurso_0_5": 658137.72,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21318540.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

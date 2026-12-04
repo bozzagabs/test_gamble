@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3589,
+ "concursoEspecial": false,
+ "data": "16/01/2026",
+ "dataProximoConcurso": "17/01/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "08",
+  "10",
+  "11",
+  "12",
+  "15",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "08",
+  "24",
+  "25",
+  "22",
+  "02",
+  "12",
+  "04",
+  "03",
+  "11",
+  "01",
+  "15",
+  "19",
+  "10",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "APUI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AM"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO BENEDITO DO RIO PRETO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 2203620.69
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 469,
+   "valorPremio": 1739.5
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15697,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 187837,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1002050,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3590,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 55260025.09,
+ "valorAcumuladoConcurso_0_5": 3422353.58,
+ "valorAcumuladoProximoConcurso": 3422353.58,
+ "valorArrecadado": 37609194.0,
+ "valorEstimadoProximoConcurso": 7000000.0
+}

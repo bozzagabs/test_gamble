@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3835,
+ "concursoEspecial": false,
+ "data": "22/11/2026",
+ "dataProximoConcurso": "23/11/2026",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "09",
+  "10",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "04",
+  "16",
+  "22",
+  "10",
+  "02",
+  "12",
+  "09",
+  "18",
+  "21",
+  "03",
+  "13",
+  "05",
+  "19",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO ROQUE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 969054.85
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 188,
+   "valorPremio": 2161.58
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7322,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 95850,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 541422,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3836,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 25896341.1,
+ "valorAcumuladoConcurso_0_5": 1424363.28,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22502431.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

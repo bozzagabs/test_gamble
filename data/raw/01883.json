@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1883,
+ "concursoEspecial": false,
+ "data": "28/10/2019",
+ "dataProximoConcurso": "30/10/2019",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "11",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "11",
+  "01",
+  "04",
+  "15",
+  "18",
+  "17",
+  "21",
+  "22",
+  "13",
+  "08",
+  "05",
+  "02",
+  "23",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "LORENA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1951757.69
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 469,
+   "valorPremio": 1829.24
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16393,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 220680,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1275450,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1884,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 12149903.7,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 26492912.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

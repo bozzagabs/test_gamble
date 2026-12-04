@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 3473,
+ "concursoEspecial": false,
+ "data": "19/08/2025",
+ "dataProximoConcurso": "20/08/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "09",
+  "05",
+  "23",
+  "25",
+  "19",
+  "04",
+  "13",
+  "06",
+  "07",
+  "12",
+  "17",
+  "03",
+  "02",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAUNA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TERESINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "COTIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 607659.64
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 498,
+   "valorPremio": 1238.45
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15869,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 175043,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 848441,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3474,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 134948248.03,
+ "valorAcumuladoConcurso_0_5": 732775.73,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 31261377.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

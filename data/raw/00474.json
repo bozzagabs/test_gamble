@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 474,
+ "concursoEspecial": false,
+ "data": "29/10/2009",
+ "dataProximoConcurso": "03/11/2009",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "09",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "11",
+  "10",
+  "23",
+  "16",
+  "17",
+  "21",
+  "15",
+  "12",
+  "02",
+  "05",
+  "09",
+  "01",
+  "18",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PARNAÍBA, PI",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "NOVA FRIBURGO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 733503.8
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 461,
+   "valorPremio": 1363.81
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17059,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 207057,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1118403,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 475,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15989461.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

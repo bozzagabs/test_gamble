@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 741,
+ "concursoEspecial": false,
+ "data": "18/04/2012",
+ "dataProximoConcurso": "20/04/2012",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "03",
+  "14",
+  "12",
+  "24",
+  "05",
+  "21",
+  "11",
+  "02",
+  "07",
+  "17",
+  "13",
+  "10",
+  "25",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ITAPEMA, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "INDEPENDÊNCIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 9.469.274,35.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 784337.68
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 459,
+   "valorPremio": 1502.23
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15516,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 183234,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1095199,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 742,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16574053.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

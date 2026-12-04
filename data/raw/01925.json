@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1925,
+ "concursoEspecial": false,
+ "data": "05/02/2020",
+ "dataProximoConcurso": "07/02/2020",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "13",
+  "14",
+  "16",
+  "18",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "02",
+  "18",
+  "20",
+  "01",
+  "07",
+  "14",
+  "09",
+  "03",
+  "05",
+  "04",
+  "21",
+  "16",
+  "13",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO JOSE DO RIO PRETO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2427637.13
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 510,
+   "valorPremio": 1464.64
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18295,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 197668,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1054845,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 1926,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 35815179.62,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 30089380.0,
+ "valorEstimadoProximoConcurso": 2500000.0
+}

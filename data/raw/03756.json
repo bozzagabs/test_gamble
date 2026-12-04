@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3756,
+ "concursoEspecial": false,
+ "data": "07/08/2026",
+ "dataProximoConcurso": "08/08/2026",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "19",
+  "20",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "19",
+  "09",
+  "06",
+  "21",
+  "20",
+  "14",
+  "10",
+  "13",
+  "11",
+  "05",
+  "03",
+  "02",
+  "16",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURIONOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO VELHO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 565758.41
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 379,
+   "valorPremio": 1341.42
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10249,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 109675,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 550108,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3757,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 143747277.16,
+ "valorAcumuladoConcurso_0_5": 2014047.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22049996.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

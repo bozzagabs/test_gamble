@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2343,
+ "concursoEspecial": false,
+ "data": "08/10/2021",
+ "dataProximoConcurso": "09/10/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "09",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "05",
+  "01",
+  "19",
+  "24",
+  "25",
+  "15",
+  "09",
+  "02",
+  "20",
+  "17",
+  "23",
+  "12",
+  "18",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 4170344.57
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 327,
+   "valorPremio": 1697.01
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12835,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 181424,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1039505,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2344,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 9555320.04,
+ "valorAcumuladoConcurso_0_5": 909628.92,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 30981925.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

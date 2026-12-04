@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2791,
+ "concursoEspecial": false,
+ "data": "18/04/2023",
+ "dataProximoConcurso": "19/04/2023",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "08",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "11",
+  "17",
+  "20",
+  "06",
+  "24",
+  "14",
+  "15",
+  "25",
+  "04",
+  "22",
+  "16",
+  "10",
+  "23",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MARILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1505625.72
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 242,
+   "valorPremio": 1863.61
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8876,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 114979,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 613587,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2792,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 71203834.55,
+ "valorAcumuladoConcurso_0_5": 242842.86,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18244080.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

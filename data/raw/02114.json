@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 2114,
+ "concursoEspecial": false,
+ "data": "22/12/2020",
+ "dataProximoConcurso": "23/12/2020",
+ "dezenas": [
+  "02",
+  "05",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "18",
+  "07",
+  "15",
+  "11",
+  "20",
+  "09",
+  "08",
+  "17",
+  "10",
+  "02",
+  "21",
+  "05",
+  "24",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "ACUMULADO PRÓXIMO CONCURSO: R$ 1.382.030,55",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 175,
+   "valorPremio": 1655.89
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7262,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 96486,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 567178,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2115,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 29485022.03,
+ "valorAcumuladoConcurso_0_5": 1030704.26,
+ "valorAcumuladoProximoConcurso": 1382030.55,
+ "valorArrecadado": 16532185.0,
+ "valorEstimadoProximoConcurso": 3500000.0
+}

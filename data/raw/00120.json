@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 120,
+ "concursoEspecial": false,
+ "data": "09/01/2006",
+ "dataProximoConcurso": "16/01/2006",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "07",
+  "08",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "08",
+  "19",
+  "07",
+  "20",
+  "16",
+  "15",
+  "13",
+  "12",
+  "11",
+  "01",
+  "24",
+  "18",
+  "21",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Santos, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 ACERTOS) para o próximo concurso, a ser realizado em 16/01/2005: R$1.500.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 746715.01
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 758,
+   "valorPremio": 844.38
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 25198,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 303361,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1549722,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 121,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

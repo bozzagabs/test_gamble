@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3326,
+ "concursoEspecial": false,
+ "data": "21/02/2025",
+ "dataProximoConcurso": "22/02/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "06",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "20",
+  "19",
+  "01",
+  "06",
+  "16",
+  "21",
+  "12",
+  "22",
+  "13",
+  "11",
+  "02",
+  "15",
+  "03",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "DIAS D'AVILA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 4435214.56
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 444,
+   "valorPremio": 2119.37
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13677,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 179904,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 997247,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3327,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 62553128.55,
+ "valorAcumuladoConcurso_0_5": 1784515.76,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 36060990.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

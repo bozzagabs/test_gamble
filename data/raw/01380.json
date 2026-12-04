@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1380,
+ "concursoEspecial": false,
+ "data": "27/06/2016",
+ "dataProximoConcurso": "29/06/2016",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "21",
+  "08",
+  "03",
+  "05",
+  "16",
+  "25",
+  "04",
+  "24",
+  "06",
+  "14",
+  "11",
+  "22",
+  "12",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO CAIXA LOTERIAS em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 313,
+   "valorPremio": 1899.54
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9843,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 130028,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 758455,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1381,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 49910711.98,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1932301.44,
+ "valorArrecadado": 19649046.0,
+ "valorEstimadoProximoConcurso": 3700000.0
+}

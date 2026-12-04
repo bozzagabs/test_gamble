@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3295,
+ "concursoEspecial": false,
+ "data": "16/01/2025",
+ "dataProximoConcurso": "17/01/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "13",
+  "16",
+  "17",
+  "20",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "07",
+  "22",
+  "02",
+  "08",
+  "01",
+  "25",
+  "20",
+  "16",
+  "11",
+  "13",
+  "10",
+  "21",
+  "03",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOVERNADOR VALADARES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "IBIAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MONTES CLAROS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TAUBATE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 343129.46
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 335,
+   "valorPremio": 1227.23
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12172,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 123771,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 640818,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3296,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 46862951.57,
+ "valorAcumuladoConcurso_0_5": 1546112.27,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20227914.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

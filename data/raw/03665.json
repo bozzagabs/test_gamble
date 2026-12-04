@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3665,
+ "concursoEspecial": false,
+ "data": "18/04/2026",
+ "dataProximoConcurso": "20/04/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "13",
+  "16",
+  "18",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "05",
+  "11",
+  "22",
+  "02",
+  "16",
+  "07",
+  "03",
+  "01",
+  "09",
+  "25",
+  "18",
+  "23",
+  "06",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BIGUACU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1376164.75
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 358,
+   "valorPremio": 1151.43
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11476,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 122651,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 602240,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3666,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 96083134.87,
+ "valorAcumuladoConcurso_0_5": 1939970.16,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21706646.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

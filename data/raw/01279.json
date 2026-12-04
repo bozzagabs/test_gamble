@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1279,
+ "concursoEspecial": false,
+ "data": "03/11/2015",
+ "dataProximoConcurso": "04/11/2015",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "16",
+  "21",
+  "12",
+  "14",
+  "18",
+  "03",
+  "09",
+  "11",
+  "04",
+  "19",
+  "01",
+  "23",
+  "07",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em PRESIDENTE FIGUEIREDO, AM",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GUARAPUAVA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 640594.52
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 602,
+   "valorPremio": 935.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16860,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 166190,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 815035,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1280,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 10069779.77,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17589304.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

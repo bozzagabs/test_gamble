@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 590,
+ "concursoEspecial": false,
+ "data": "09/12/2010",
+ "dataProximoConcurso": "13/12/2010",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "20",
+  "15",
+  "06",
+  "16",
+  "19",
+  "11",
+  "03",
+  "01",
+  "13",
+  "10",
+  "21",
+  "04",
+  "18",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Guarulhos, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO BRANCO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "APARECIDA DE GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 900878.09
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 504,
+   "valorPremio": 1532.11
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16570,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 219440,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1203971,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 591,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18154162.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

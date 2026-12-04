@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1272,
+ "concursoEspecial": false,
+ "data": "16/10/2015",
+ "dataProximoConcurso": "19/10/2015",
+ "dezenas": [
+  "01",
+  "04",
+  "07",
+  "09",
+  "10",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "15",
+  "04",
+  "14",
+  "09",
+  "25",
+  "20",
+  "18",
+  "23",
+  "10",
+  "17",
+  "01",
+  "24",
+  "19",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em MAIRINQUE, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FRAIBURGO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOÃO DA BOA VISTA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 893135.2
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 440,
+   "valorPremio": 1784.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16416,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 190731,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1001427,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1273,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 7204371.29,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22230660.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

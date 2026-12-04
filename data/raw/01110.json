@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1110,
+ "concursoEspecial": false,
+ "data": "24/09/2014",
+ "dataProximoConcurso": "26/09/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "01",
+  "15",
+  "10",
+  "09",
+  "02",
+  "03",
+  "04",
+  "06",
+  "20",
+  "24",
+  "22",
+  "19",
+  "17",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PINHEIROS, ES",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 315,
+   "valorPremio": 2079.24
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13016,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 193906,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1136223,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1111,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 3439830.89,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2128615.68,
+ "valorArrecadado": 21457987.5,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

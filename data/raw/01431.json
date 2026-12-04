@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1431,
+ "concursoEspecial": false,
+ "data": "04/11/2016",
+ "dataProximoConcurso": "07/11/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "07",
+  "08",
+  "09",
+  "10",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "14",
+  "09",
+  "08",
+  "19",
+  "20",
+  "10",
+  "23",
+  "12",
+  "02",
+  "01",
+  "15",
+  "25",
+  "07",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em URUÇUÍ, PI",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BLUMENAU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2554180.29
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 469,
+   "valorPremio": 1675.7
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17725,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 224459,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1227154,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1432,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 9965371.25,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 29233174.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

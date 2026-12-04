@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2958,
+ "concursoEspecial": false,
+ "data": "20/11/2023",
+ "dataProximoConcurso": "21/11/2023",
+ "dezenas": [
+  "04",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "18",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "25",
+  "07",
+  "10",
+  "06",
+  "12",
+  "24",
+  "22",
+  "18",
+  "04",
+  "13",
+  "14",
+  "11",
+  "20",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "HEITORAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 932090.49
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 134,
+   "valorPremio": 2083.56
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6055,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 82200,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 408852,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2959,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 25072227.67,
+ "valorAcumuladoConcurso_0_5": 1821567.6,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 13307580.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

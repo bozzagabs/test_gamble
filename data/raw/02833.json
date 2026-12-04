@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2833,
+ "concursoEspecial": false,
+ "data": "09/06/2023",
+ "dataProximoConcurso": "10/06/2023",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "11",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "05",
+  "14",
+  "04",
+  "18",
+  "23",
+  "16",
+  "22",
+  "24",
+  "11",
+  "02",
+  "19",
+  "13",
+  "25",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1968965.73
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 179,
+   "valorPremio": 2306.41
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10482,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 125152,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 704672,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2834,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 89568694.53,
+ "valorAcumuladoConcurso_0_5": 919528.04,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24408543.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

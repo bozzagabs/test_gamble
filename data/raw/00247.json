@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 247,
+ "concursoEspecial": false,
+ "data": "20/08/2007",
+ "dataProximoConcurso": "23/08/2007",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "07",
+  "08",
+  "09",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "22",
+  "07",
+  "08",
+  "14",
+  "04",
+  "02",
+  "25",
+  "03",
+  "17",
+  "15",
+  "16",
+  "23",
+  "19",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CRUZEIRO DO OESTE, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhador de 15 acertos: Videira/SC.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1100400.4
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 746,
+   "valorPremio": 629.77
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22515,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 262704,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1367044,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 248,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1000000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 321,
+ "concursoEspecial": false,
+ "data": "08/05/2008",
+ "dataProximoConcurso": "12/05/2008",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "20",
+  "12",
+  "25",
+  "09",
+  "24",
+  "14",
+  "03",
+  "10",
+  "02",
+  "04",
+  "13",
+  "11",
+  "16",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em COLATINA, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADOR DE 15 ACERTOS: SÃO JOSÉ DOS CAMPOS/SP.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1308152.15
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 363,
+   "valorPremio": 1544.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15732,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 193924,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1100213,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 322,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

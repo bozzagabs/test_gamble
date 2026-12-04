@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3799,
+ "concursoEspecial": false,
+ "data": "07/10/2026",
+ "dataProximoConcurso": "08/10/2026",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "12",
+  "13",
+  "18",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "18",
+  "19",
+  "12",
+  "01",
+  "23",
+  "05",
+  "08",
+  "03",
+  "24",
+  "10",
+  "25",
+  "07",
+  "13",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAIPULANDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 510861.35
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 466,
+   "valorPremio": 656.75
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12470,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 130788,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 596568,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3800,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 8810158.7,
+ "valorAcumuladoConcurso_0_5": 2356809.44,
+ "valorAcumuladoProximoConcurso": 2356809.44,
+ "valorArrecadado": 20090563.5,
+ "valorEstimadoProximoConcurso": 6000000.0
+}

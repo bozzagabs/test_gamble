@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1649,
+ "concursoEspecial": false,
+ "data": "13/04/2018",
+ "dataProximoConcurso": "16/04/2018",
+ "dezenas": [
+  "04",
+  "05",
+  "08",
+  "09",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "22",
+  "18",
+  "08",
+  "13",
+  "24",
+  "16",
+  "05",
+  "20",
+  "09",
+  "04",
+  "14",
+  "12",
+  "17",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em AIMORÉS, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO CAETANO DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1040196.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 539,
+   "valorPremio": 1696.58
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22331,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 224215,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1222163,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1650,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 42583980.84,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 26993030.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

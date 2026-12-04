@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1799,
+ "concursoEspecial": false,
+ "data": "10/04/2019",
+ "dataProximoConcurso": "12/04/2019",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "10",
+  "11",
+  "12",
+  "15",
+  "18",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "05",
+  "04",
+  "11",
+  "02",
+  "18",
+  "25",
+  "22",
+  "15",
+  "20",
+  "10",
+  "12",
+  "03",
+  "24",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em BOTUCATU, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SARANDI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 503787.69
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 619,
+   "valorPremio": 1073.23
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23610,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 252927,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1293977,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1800,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 41801800.7,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 25359592.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 615,
+ "concursoEspecial": false,
+ "data": "05/03/2011",
+ "dataProximoConcurso": "10/03/2011",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "07",
+  "08",
+  "11",
+  "12",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "07",
+  "11",
+  "17",
+  "01",
+  "08",
+  "02",
+  "23",
+  "04",
+  "20",
+  "24",
+  "22",
+  "25",
+  "21",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PARATY, RJ",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 242,
+   "valorPremio": 1550.86
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9713,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 116484,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 624296,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 616,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 875720.65,
+ "valorArrecadado": 9204536.25,
+ "valorEstimadoProximoConcurso": 2600000.0
+}

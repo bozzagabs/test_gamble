@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 199,
+ "concursoEspecial": false,
+ "data": "05/03/2007",
+ "dataProximoConcurso": "08/03/2007",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "11",
+  "12",
+  "15",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "02",
+  "06",
+  "11",
+  "22",
+  "20",
+  "04",
+  "03",
+  "15",
+  "05",
+  "01",
+  "09",
+  "21",
+  "12",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Salvador, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 08/03/2007: R$800.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1321388.89
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 381,
+   "valorPremio": 1486.38
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13664,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 178579,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1124850,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 200,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

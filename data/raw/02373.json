@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2373,
+ "concursoEspecial": false,
+ "data": "16/11/2021",
+ "dataProximoConcurso": "17/11/2021",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "13",
+  "14",
+  "15",
+  "17",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "15",
+  "17",
+  "08",
+  "04",
+  "14",
+  "07",
+  "03",
+  "05",
+  "24",
+  "13",
+  "10",
+  "06",
+  "21",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 6466287.24
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 443,
+   "valorPremio": 1471.45
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17016,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 236986,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1339239,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2374,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 21945177.94,
+ "valorAcumuladoConcurso_0_5": 1042949.55,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 38419025.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

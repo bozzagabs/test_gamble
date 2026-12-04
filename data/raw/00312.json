@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 312,
+ "concursoEspecial": false,
+ "data": "07/04/2008",
+ "dataProximoConcurso": "10/04/2008",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "08",
+  "09",
+  "18",
+  "02",
+  "17",
+  "10",
+  "19",
+  "01",
+  "16",
+  "25",
+  "11",
+  "13",
+  "12",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTO ANDRÉ, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADOR DE 15 ACERTOS: COLATINA/ES.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1458512.89
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 386,
+   "valorPremio": 1619.37
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16143,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 211127,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1238109,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 313,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

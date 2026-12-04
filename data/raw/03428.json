@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3428,
+ "concursoEspecial": false,
+ "data": "27/06/2025",
+ "dataProximoConcurso": "28/06/2025",
+ "dezenas": [
+  "03",
+  "05",
+  "07",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "19",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "24",
+  "13",
+  "12",
+  "03",
+  "07",
+  "11",
+  "16",
+  "23",
+  "20",
+  "25",
+  "15",
+  "05",
+  "22",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ANDRADAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 670924.21
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 154,
+   "valorPremio": 1826.98
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6881,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 109884,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 575859,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3429,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 112293356.21,
+ "valorAcumuladoConcurso_0_5": 2403392.25,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18433452.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

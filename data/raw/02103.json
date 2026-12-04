@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2103,
+ "concursoEspecial": false,
+ "data": "09/12/2020",
+ "dataProximoConcurso": "10/12/2020",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "11",
+  "05",
+  "19",
+  "10",
+  "20",
+  "12",
+  "15",
+  "13",
+  "02",
+  "16",
+  "21",
+  "25",
+  "01",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RONDONOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1268032.83
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 290,
+   "valorPremio": 1309.74
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11717,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 141269,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 712582,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2104,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 25416158.81,
+ "valorAcumuladoConcurso_0_5": 630041.61,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18893332.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 542,
+ "concursoEspecial": false,
+ "data": "24/06/2010",
+ "dataProximoConcurso": "28/06/2010",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "09",
+  "10",
+  "13",
+  "16",
+  "17",
+  "18",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "13",
+  "08",
+  "02",
+  "04",
+  "17",
+  "22",
+  "10",
+  "24",
+  "05",
+  "09",
+  "16",
+  "01",
+  "03",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO JOÃO DA BARRA, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "NERÓPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CUIABÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 780319.96
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 251,
+   "valorPremio": 2664.72
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11695,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 171471,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 964323,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 543,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 14991955.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

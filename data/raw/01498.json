@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1498,
+ "concursoEspecial": false,
+ "data": "12/04/2017",
+ "dataProximoConcurso": "15/04/2017",
+ "dezenas": [
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "25",
+  "14",
+  "17",
+  "07",
+  "23",
+  "10",
+  "05",
+  "15",
+  "18",
+  "11",
+  "04",
+  "21",
+  "08",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CANELA, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BARRA MANSA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1801980.5
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 410,
+   "valorPremio": 1352.33
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13857,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 171697,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 911301,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1499,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 36866677.13,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21352872.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

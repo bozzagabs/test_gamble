@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3581,
+ "concursoEspecial": false,
+ "data": "07/01/2026",
+ "dataProximoConcurso": "08/01/2026",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "15",
+  "16",
+  "17",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "03",
+  "06",
+  "07",
+  "08",
+  "05",
+  "17",
+  "22",
+  "20",
+  "12",
+  "04",
+  "15",
+  "10",
+  "02",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 970083.13
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 241,
+   "valorPremio": 2411.43
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9602,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 122170,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 628338,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3582,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 50595889.7,
+ "valorAcumuladoConcurso_0_5": 312930.04,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24926342.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

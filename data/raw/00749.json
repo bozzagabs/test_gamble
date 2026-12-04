@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 749,
+ "concursoEspecial": false,
+ "data": "07/05/2012",
+ "dataProximoConcurso": "09/05/2012",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "11",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "02",
+  "07",
+  "08",
+  "18",
+  "11",
+  "06",
+  "22",
+  "14",
+  "13",
+  "01",
+  "04",
+  "19",
+  "15",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV. VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 12.140.985,50.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1273569.07
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 518,
+   "valorPremio": 1080.71
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19696,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 251235,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1304255,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 750,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17179040.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

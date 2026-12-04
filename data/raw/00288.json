@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 288,
+ "concursoEspecial": false,
+ "data": "10/01/2008",
+ "dataProximoConcurso": "14/01/2008",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "15",
+  "06",
+  "19",
+  "02",
+  "10",
+  "03",
+  "14",
+  "25",
+  "09",
+  "24",
+  "01",
+  "04",
+  "13",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PENEDO, AL",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADOR DE 15 ACERTOS: RIO DE JANEIRO/RJ.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1112109.33
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 504,
+   "valorPremio": 945.67
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18396,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 224846,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1284701,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 289,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

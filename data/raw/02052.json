@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2052,
+ "concursoEspecial": false,
+ "data": "08/10/2020",
+ "dataProximoConcurso": "09/10/2020",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "08",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "25",
+  "03",
+  "17",
+  "06",
+  "18",
+  "14",
+  "04",
+  "20",
+  "24",
+  "12",
+  "01",
+  "13",
+  "08",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PONTES E LACERDA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 567127.53
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 401,
+   "valorPremio": 847.26
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10681,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 110468,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 538534,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2053,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 7155400.97,
+ "valorAcumuladoConcurso_0_5": 403235.87,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15404535.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

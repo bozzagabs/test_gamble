@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1503,
+ "concursoEspecial": false,
+ "data": "24/04/2017",
+ "dataProximoConcurso": "26/04/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "07",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "12",
+  "07",
+  "03",
+  "16",
+  "17",
+  "02",
+  "21",
+  "20",
+  "25",
+  "18",
+  "23",
+  "15",
+  "01",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO CAIXA LOTERIAS em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 290,
+   "valorPremio": 2082.89
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10408,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 136832,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 840625,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1504,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 38506049.09,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 3069597.98,
+ "valorArrecadado": 20715154.0,
+ "valorEstimadoProximoConcurso": 5800000.0
+}

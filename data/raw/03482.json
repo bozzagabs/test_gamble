@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3482,
+ "concursoEspecial": false,
+ "data": "09/09/2025",
+ "dataProximoConcurso": "10/09/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "17",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "17",
+  "15",
+  "24",
+  "09",
+  "13",
+  "01",
+  "04",
+  "10",
+  "22",
+  "20",
+  "19",
+  "05",
+  "02",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JUNDIAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 724370.11
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 419,
+   "valorPremio": 1035.69
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14676,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 136061,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 631675,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3483,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 784121.98,
+ "valorAcumuladoConcurso_0_5": 522747.97,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23243549.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

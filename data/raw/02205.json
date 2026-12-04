@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2205,
+ "concursoEspecial": false,
+ "data": "13/04/2021",
+ "dataProximoConcurso": "14/04/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "12",
+  "14",
+  "17",
+  "18",
+  "19",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "19",
+  "24",
+  "06",
+  "09",
+  "17",
+  "25",
+  "18",
+  "12",
+  "07",
+  "05",
+  "01",
+  "14",
+  "10",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BURITI ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "IPIRANGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UMUARAMA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 406575.78
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 345,
+   "valorPremio": 1059.0
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10205,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 112995,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 549340,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2206,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 61554121.65,
+ "valorAcumuladoConcurso_0_5": 1135880.25,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16014317.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

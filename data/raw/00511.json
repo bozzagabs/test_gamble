@@ -1,0 +1,128 @@
+{
+ "acumulou": false,
+ "concurso": 511,
+ "concursoEspecial": false,
+ "data": "08/03/2010",
+ "dataProximoConcurso": "11/03/2010",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "13",
+  "11",
+  "17",
+  "25",
+  "05",
+  "12",
+  "19",
+  "01",
+  "21",
+  "18",
+  "14",
+  "10",
+  "07",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em DIONÍSIO CERQUEIRA, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "COLATINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOSÉ DOS PINHAIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "ATENÇÃO! DEVIDO A MOTIVOS OPERACIONAIS O SORTEIO DO CONCURSO 512 SERÁ REALIZADO EM 12/03/2010, ÀS 10 HORAS.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 294214.41
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 751,
+   "valorPremio": 1199.27
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 26939,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 251711,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1386659,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 512,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18319595.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

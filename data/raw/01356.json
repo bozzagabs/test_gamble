@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1356,
+ "concursoEspecial": false,
+ "data": "02/05/2016",
+ "dataProximoConcurso": "04/05/2016",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "06",
+  "15",
+  "12",
+  "20",
+  "08",
+  "03",
+  "16",
+  "14",
+  "19",
+  "04",
+  "13",
+  "17",
+  "10",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Caixa Loterias em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELÉM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 2307596.13
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 703,
+   "valorPremio": 1638.07
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 30330,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 219973,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1206589,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1357,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 40309294.34,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 29874916.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

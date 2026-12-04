@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1533,
+ "concursoEspecial": false,
+ "data": "05/07/2017",
+ "dataProximoConcurso": "07/07/2017",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "07",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "19",
+  "20",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "19",
+  "04",
+  "15",
+  "14",
+  "16",
+  "11",
+  "06",
+  "20",
+  "07",
+  "21",
+  "13",
+  "03",
+  "12",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em UBÁ, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "IMPERATRIZ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1100549.01
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 323,
+   "valorPremio": 2096.78
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12502,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 166823,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 925155,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1534,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 50561339.5,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23351764.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

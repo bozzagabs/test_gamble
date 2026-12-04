@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2473,
+ "concursoEspecial": false,
+ "data": "17/03/2022",
+ "dataProximoConcurso": "18/03/2022",
+ "dezenas": [
+  "01",
+  "04",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "14",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "09",
+  "07",
+  "20",
+  "25",
+  "21",
+  "19",
+  "14",
+  "04",
+  "10",
+  "08",
+  "16",
+  "23",
+  "18",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PONTA GROSSA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1411865.61
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 137,
+   "valorPremio": 2160.85
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6291,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 83572,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 476926,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2474,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 59394382.24,
+ "valorAcumuladoConcurso_0_5": 765782.04,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15295897.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

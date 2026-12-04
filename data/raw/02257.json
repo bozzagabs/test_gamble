@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2257,
+ "concursoEspecial": false,
+ "data": "16/06/2021",
+ "dataProximoConcurso": "17/06/2021",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "13",
+  "15",
+  "18",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "15",
+  "05",
+  "18",
+  "08",
+  "11",
+  "13",
+  "12",
+  "07",
+  "24",
+  "04",
+  "22",
+  "06",
+  "01",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TERESINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CARAGUATATUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "OSVALDO CRUZ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 491352.52
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 236,
+   "valorPremio": 1870.92
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8991,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 117158,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 643340,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2258,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 80776984.99,
+ "valorAcumuladoConcurso_0_5": 1657614.79,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18476357.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

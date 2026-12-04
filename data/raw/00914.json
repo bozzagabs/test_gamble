@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 914,
+ "concursoEspecial": false,
+ "data": "05/06/2013",
+ "dataProximoConcurso": "07/06/2013",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "10",
+  "11",
+  "12",
+  "15",
+  "17",
+  "18",
+  "20",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "04",
+  "22",
+  "12",
+  "24",
+  "03",
+  "01",
+  "11",
+  "23",
+  "18",
+  "17",
+  "15",
+  "06",
+  "10",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MONTE SIÃO, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 775870.83
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 552,
+   "valorPremio": 1235.65
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19480,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 238528,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1209768,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 915,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 40517638.95,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17880816.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1136,
+ "concursoEspecial": false,
+ "data": "24/11/2014",
+ "dataProximoConcurso": "26/11/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "15",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "22",
+  "10",
+  "01",
+  "19",
+  "11",
+  "24",
+  "07",
+  "09",
+  "17",
+  "05",
+  "15",
+  "02",
+  "18",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESTÚDIO DE TV em OSASCO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "IGARAPÉ GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "GUAÍBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "COTIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 466867.51
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 504,
+   "valorPremio": 1628.7
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17203,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 213223,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1189269,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1137,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 14015868.96,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20921626.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

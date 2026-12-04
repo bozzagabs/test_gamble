@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2546,
+ "concursoEspecial": false,
+ "data": "13/06/2022",
+ "dataProximoConcurso": "14/06/2022",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "14",
+  "17",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "04",
+  "22",
+  "08",
+  "21",
+  "02",
+  "05",
+  "14",
+  "25",
+  "10",
+  "11",
+  "20",
+  "09",
+  "07",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CUIABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VOTUPORANGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 636470.99
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 263,
+   "valorPremio": 1449.79
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11692,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 128190,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 658698,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2547,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 87174774.12,
+ "valorAcumuladoConcurso_0_5": 1205810.92,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17994777.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 2092,
+ "concursoEspecial": false,
+ "data": "26/11/2020",
+ "dataProximoConcurso": "27/11/2020",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "07",
+  "09",
+  "11",
+  "13",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "25",
+  "17",
+  "11",
+  "05",
+  "01",
+  "20",
+  "07",
+  "15",
+  "03",
+  "09",
+  "13",
+  "02",
+  "18",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PAPAGAIOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MACAE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTO ANTONIO DA PATRULHA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 683726.57
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 749,
+   "valorPremio": 446.14
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21396,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 196339,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 821513,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2093,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 21559991.27,
+ "valorAcumuladoConcurso_0_5": 441113.92,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21167992.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

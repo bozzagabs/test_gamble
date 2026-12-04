@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1616,
+ "concursoEspecial": false,
+ "data": "24/01/2018",
+ "dataProximoConcurso": "26/01/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "10",
+  "08",
+  "23",
+  "11",
+  "13",
+  "04",
+  "16",
+  "18",
+  "14",
+  "22",
+  "24",
+  "01",
+  "02",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CONCÓRDIA, SC",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 515,
+   "valorPremio": 1685.95
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16738,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 203800,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1061969,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1617,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 26829124.31,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1975310.61,
+ "valorArrecadado": 24347296.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

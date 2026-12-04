@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3465,
+ "concursoEspecial": false,
+ "data": "09/08/2025",
+ "dataProximoConcurso": "11/08/2025",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "09",
+  "06",
+  "01",
+  "11",
+  "04",
+  "12",
+  "14",
+  "21",
+  "05",
+  "18",
+  "17",
+  "15",
+  "24",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO FIDELIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 2601452.45
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 467,
+   "valorPremio": 2074.45
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13442,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 158536,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 857371,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3466,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 131304976.18,
+ "valorAcumuladoConcurso_0_5": 1906317.95,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 36866067.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

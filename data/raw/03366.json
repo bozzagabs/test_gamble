@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3366,
+ "concursoEspecial": false,
+ "data": "11/04/2025",
+ "dataProximoConcurso": "12/04/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "08",
+  "11",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "24",
+  "25",
+  "14",
+  "22",
+  "08",
+  "06",
+  "19",
+  "03",
+  "16",
+  "15",
+  "02",
+  "11",
+  "05",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CONTAGEM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO BENTO DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 466360.54
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 463,
+   "valorPremio": 1206.85
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11223,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 117264,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 615287,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3367,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 83115401.56,
+ "valorAcumuladoConcurso_0_5": 1669453.94,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22228440.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

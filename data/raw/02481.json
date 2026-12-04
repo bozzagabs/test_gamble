@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2481,
+ "concursoEspecial": false,
+ "data": "26/03/2022",
+ "dataProximoConcurso": "28/03/2022",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "10",
+  "15",
+  "14",
+  "25",
+  "17",
+  "03",
+  "02",
+  "13",
+  "18",
+  "07",
+  "06",
+  "09",
+  "05",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PARAUNA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 976123.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 369,
+   "valorPremio": 792.37
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11198,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 124705,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 615039,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2482,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 62244176.83,
+ "valorAcumuladoConcurso_0_5": 157439.29,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15804677.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

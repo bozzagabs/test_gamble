@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3059,
+ "concursoEspecial": false,
+ "data": "21/03/2024",
+ "dataProximoConcurso": "22/03/2024",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "11",
+  "12",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "03",
+  "01",
+  "21",
+  "15",
+  "07",
+  "20",
+  "16",
+  "19",
+  "11",
+  "08",
+  "25",
+  "04",
+  "05",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CATAGUASES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1315976.44
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 191,
+   "valorPremio": 2063.8
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7723,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 99321,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 535190,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3060,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 69194221.16,
+ "valorAcumuladoConcurso_0_5": 2714854.74,
+ "valorAcumuladoProximoConcurso": 2714854.74,
+ "valorArrecadado": 17686011.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

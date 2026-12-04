@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 377,
+ "concursoEspecial": false,
+ "data": "20/11/2008",
+ "dataProximoConcurso": "24/11/2008",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "13",
+  "15",
+  "17",
+  "19",
+  "20",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "11",
+  "12",
+  "15",
+  "04",
+  "03",
+  "01",
+  "08",
+  "02",
+  "07",
+  "17",
+  "09",
+  "13",
+  "19",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PALMEIRA DAS MISSÕES, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhadores de 15 acertos: São Caetano do Sul/SP e Campos Novos Paulista/SP.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 320234.6
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 692,
+   "valorPremio": 396.66
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 25917,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 320438,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1420841,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 378,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

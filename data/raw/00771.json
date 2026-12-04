@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 771,
+ "concursoEspecial": false,
+ "data": "27/06/2012",
+ "dataProximoConcurso": "29/06/2012",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "14",
+  "16",
+  "17",
+  "20",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "07",
+  "22",
+  "25",
+  "02",
+  "04",
+  "06",
+  "09",
+  "05",
+  "23",
+  "08",
+  "14",
+  "17",
+  "10",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PARAUAPEBAS, PA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SINIMBU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 19.124.490,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1580159.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 277,
+   "valorPremio": 1755.25
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10814,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 165579,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 945913,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 772,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15449486.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

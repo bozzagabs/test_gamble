@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3313,
+ "concursoEspecial": false,
+ "data": "06/02/2025",
+ "dataProximoConcurso": "07/02/2025",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "11",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "09",
+  "13",
+  "24",
+  "20",
+  "14",
+  "11",
+  "16",
+  "17",
+  "07",
+  "01",
+  "18",
+  "19",
+  "06",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PRESIDENTE BERNARDES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 5400693.71
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 359,
+   "valorPremio": 2086.12
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13635,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 185216,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1064460,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3314,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 55846096.79,
+ "valorAcumuladoConcurso_0_5": 1110349.46,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 39388611.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

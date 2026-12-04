@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 762,
+ "concursoEspecial": false,
+ "data": "06/06/2012",
+ "dataProximoConcurso": "08/06/2012",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "11",
+  "21",
+  "13",
+  "22",
+  "02",
+  "01",
+  "10",
+  "17",
+  "03",
+  "09",
+  "12",
+  "05",
+  "06",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JACUTINGA, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "Irecê",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITATIAIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 16.437.018,47.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 641206.71
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 458,
+   "valorPremio": 1230.78
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15842,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 257970,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1143254,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 763,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16275877.5,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

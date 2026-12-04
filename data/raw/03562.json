@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3562,
+ "concursoEspecial": false,
+ "data": "13/12/2025",
+ "dataProximoConcurso": "15/12/2025",
+ "dezenas": [
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "19",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "14",
+  "15",
+  "13",
+  "07",
+  "05",
+  "22",
+  "19",
+  "06",
+  "10",
+  "03",
+  "12",
+  "23",
+  "25",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "IVAIPORA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PRUDENTOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 680760.78
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 273,
+   "valorPremio": 1493.87
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9470,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 122057,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 623163,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3563,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 41154803.26,
+ "valorAcumuladoConcurso_0_5": 519239.38,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21784735.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

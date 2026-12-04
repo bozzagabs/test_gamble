@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 725,
+ "concursoEspecial": false,
+ "data": "12/03/2012",
+ "dataProximoConcurso": "14/03/2012",
+ "dezenas": [
+  "01",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "17",
+  "13",
+  "01",
+  "21",
+  "16",
+  "15",
+  "24",
+  "07",
+  "06",
+  "18",
+  "10",
+  "09",
+  "25",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Auditório em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "SORTEIO REALIZADO EM ESTÚDIO DE TV. VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 4.025.603,74.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1721548.46
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 437,
+   "valorPremio": 1212.15
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17124,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 215269,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1171154,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 726,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18178236.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

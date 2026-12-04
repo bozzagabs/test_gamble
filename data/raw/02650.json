@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2650,
+ "concursoEspecial": false,
+ "data": "28/10/2022",
+ "dataProximoConcurso": "29/10/2022",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "20",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "15",
+  "19",
+  "13",
+  "06",
+  "18",
+  "22",
+  "02",
+  "11",
+  "09",
+  "14",
+  "12",
+  "04",
+  "05",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GURUPI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 4642747.44
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 459,
+   "valorPremio": 1415.56
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17217,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 203188,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1125438,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2651,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 15260787.73,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 30190342.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

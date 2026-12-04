@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1143,
+ "concursoEspecial": false,
+ "data": "10/12/2014",
+ "dataProximoConcurso": "12/12/2014",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "03",
+  "04",
+  "10",
+  "11",
+  "18",
+  "12",
+  "23",
+  "13",
+  "14",
+  "17",
+  "06",
+  "16",
+  "24",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Crateús, CE",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO BRANCO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MACAPÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO BERNARDO DO CAMPO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 460903.92
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 571,
+   "valorPremio": 1419.23
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18883,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 239090,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1289297,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1144,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 17130909.14,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21894064.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

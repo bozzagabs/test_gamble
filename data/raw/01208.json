@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1208,
+ "concursoEspecial": false,
+ "data": "13/05/2015",
+ "dataProximoConcurso": "15/05/2015",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "10",
+  "11",
+  "14",
+  "15",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "14",
+  "19",
+  "15",
+  "25",
+  "05",
+  "24",
+  "22",
+  "10",
+  "03",
+  "01",
+  "11",
+  "04",
+  "18",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em GOVERNADOR LINDENBERG, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BEBEDOURO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1800550.78
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 501,
+   "valorPremio": 1579.74
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17461,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 224909,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1247198,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1209,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 43799743.8,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21150385.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

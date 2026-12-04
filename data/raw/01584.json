@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1584,
+ "concursoEspecial": false,
+ "data": "10/11/2017",
+ "dataProximoConcurso": "13/11/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "02",
+  "17",
+  "25",
+  "14",
+  "16",
+  "24",
+  "15",
+  "05",
+  "06",
+  "20",
+  "11",
+  "03",
+  "12",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em BRASÍLIA, DF",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 251,
+   "valorPremio": 3016.11
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11863,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 154520,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 943372,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1585,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 12738712.95,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2460386.95,
+ "valorArrecadado": 24577920.0,
+ "valorEstimadoProximoConcurso": 5700000.0
+}

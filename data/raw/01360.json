@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1360,
+ "concursoEspecial": false,
+ "data": "11/05/2016",
+ "dataProximoConcurso": "13/05/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "12",
+  "14",
+  "18",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "05",
+  "24",
+  "06",
+  "12",
+  "20",
+  "04",
+  "11",
+  "10",
+  "08",
+  "02",
+  "03",
+  "18",
+  "23",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SORRISO, MT",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MARACAJU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 770643.35
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 481,
+   "valorPremio": 1408.5
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20039,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 221298,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1083809,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1361,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 41776862.63,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22823546.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

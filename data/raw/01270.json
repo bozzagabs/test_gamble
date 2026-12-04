@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1270,
+ "concursoEspecial": false,
+ "data": "13/10/2015",
+ "dataProximoConcurso": "14/10/2015",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "13",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "03",
+  "23",
+  "08",
+  "25",
+  "02",
+  "10",
+  "01",
+  "13",
+  "11",
+  "06",
+  "04",
+  "21",
+  "09",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MAIRINQUE, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "APARECIDA DE GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 936238.41
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 459,
+   "valorPremio": 896.58
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18700,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 205601,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 869796,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1271,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 6512413.81,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17164486.0,
+ "valorEstimadoProximoConcurso": 1000000.0
+}

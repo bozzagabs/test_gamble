@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 315,
+ "concursoEspecial": false,
+ "data": "17/04/2008",
+ "dataProximoConcurso": "22/04/2008",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "08",
+  "11",
+  "13",
+  "14",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "13",
+  "11",
+  "23",
+  "05",
+  "06",
+  "21",
+  "17",
+  "08",
+  "02",
+  "24",
+  "03",
+  "20",
+  "14",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO FRANCISCO DO SUL, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 6,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: CAMPINAS/SP, OLINDA/PE, CAMPO GRANDE/MS, PALMARES PAULISTA/SP, SOROCABA/SP, RIO DE JANEIRO/RJ (2) e SÃO PAULO/SP (3).",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 10,
+   "valorPremio": 125445.39
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1080,
+   "valorPremio": 497.8
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21712,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 211835,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1071147,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 316,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

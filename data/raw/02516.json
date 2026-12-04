@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2516,
+ "concursoEspecial": false,
+ "data": "09/05/2022",
+ "dataProximoConcurso": "10/05/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "15",
+  "24",
+  "11",
+  "17",
+  "08",
+  "22",
+  "14",
+  "21",
+  "02",
+  "16",
+  "07",
+  "05",
+  "10",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MARECHAL CANDIDO RONDON",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FLORIANOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 860319.95
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 304,
+   "valorPremio": 1695.39
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10217,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 119862,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 644700,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2517,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 75311896.47,
+ "valorAcumuladoConcurso_0_5": 1525268.15,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19935762.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

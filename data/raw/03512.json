@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3512,
+ "concursoEspecial": false,
+ "data": "14/10/2025",
+ "dataProximoConcurso": "15/10/2025",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "19",
+  "20",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "12",
+  "01",
+  "17",
+  "09",
+  "02",
+  "19",
+  "13",
+  "22",
+  "05",
+  "14",
+  "15",
+  "20",
+  "04",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MATUTINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 792639.19
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 186,
+   "valorPremio": 1787.08
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7048,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 94237,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 524639,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3513,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 15126370.51,
+ "valorAcumuladoConcurso_0_5": 524617.99,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20304147.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

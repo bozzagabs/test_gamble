@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 3713,
+ "concursoEspecial": false,
+ "data": "17/06/2026",
+ "dataProximoConcurso": "18/06/2026",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "19",
+  "20",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "19",
+  "07",
+  "08",
+  "20",
+  "15",
+  "06",
+  "02",
+  "11",
+  "22",
+  "05",
+  "04",
+  "14",
+  "12",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 288,
+   "valorPremio": 2263.28
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11050,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 163817,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 849606,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3714,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 119683871.95,
+ "valorAcumuladoConcurso_0_5": 1073043.9,
+ "valorAcumuladoProximoConcurso": 4958390.18,
+ "valorArrecadado": 36059222.5,
+ "valorEstimadoProximoConcurso": 11000000.0
+}

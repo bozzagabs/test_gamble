@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1257,
+ "concursoEspecial": false,
+ "data": "11/09/2015",
+ "dataProximoConcurso": "14/09/2015",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "10",
+  "13",
+  "19",
+  "08",
+  "02",
+  "22",
+  "06",
+  "20",
+  "14",
+  "12",
+  "05",
+  "11",
+  "25",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JUIZ DE FORA, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "LAURO DE FREITAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UBERLÂNDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "LONDRINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 1000838.63
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 634,
+   "valorPremio": 1825.5
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21929,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 273385,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1328846,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1258,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 923851.07,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 31186172.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

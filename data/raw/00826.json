@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 826,
+ "concursoEspecial": false,
+ "data": "07/11/2012",
+ "dataProximoConcurso": "09/11/2012",
+ "dezenas": [
+  "03",
+  "05",
+  "06",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "05",
+  "20",
+  "19",
+  "03",
+  "23",
+  "24",
+  "06",
+  "14",
+  "18",
+  "13",
+  "12",
+  "21",
+  "15",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em REALEZA, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "AÇAILÂNDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA É DE R$ 9.295.762,21.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1681109.32
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 464,
+   "valorPremio": 1382.32
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19131,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 323724,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1549302,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 827,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23427083.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

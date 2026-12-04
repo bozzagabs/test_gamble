@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1302,
+ "concursoEspecial": false,
+ "data": "26/12/2015",
+ "dataProximoConcurso": "28/12/2015",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "12",
+  "03",
+  "20",
+  "14",
+  "17",
+  "09",
+  "16",
+  "13",
+  "25",
+  "18",
+  "04",
+  "06",
+  "11",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTA FÉ DO SUL, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOÃO DEL REI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TUPÃ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 604196.01
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 127,
+   "valorPremio": 2927.66
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 5639,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 80419,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 501657,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1303,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 19307978.36,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 12309570.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

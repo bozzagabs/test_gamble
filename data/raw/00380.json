@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 380,
+ "concursoEspecial": false,
+ "data": "01/12/2008",
+ "dataProximoConcurso": "04/12/2008",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "14",
+  "17",
+  "18",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "07",
+  "14",
+  "09",
+  "25",
+  "06",
+  "23",
+  "10",
+  "04",
+  "17",
+  "18",
+  "22",
+  "03",
+  "11",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em RIBEIRÃO PRETO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADOR DE 15 ACERTOS: BELO HORIZONTE/MG",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1596209.7
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 455,
+   "valorPremio": 1503.49
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18919,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 242645,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1332353,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 381,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

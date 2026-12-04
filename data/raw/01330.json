@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1330,
+ "concursoEspecial": false,
+ "data": "02/03/2016",
+ "dataProximoConcurso": "04/03/2016",
+ "dezenas": [
+  "04",
+  "05",
+  "07",
+  "10",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "20",
+  "10",
+  "05",
+  "12",
+  "23",
+  "22",
+  "24",
+  "04",
+  "25",
+  "16",
+  "18",
+  "19",
+  "13",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAXIAS DO SUL, RS",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 311,
+   "valorPremio": 1760.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11888,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 176864,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 974352,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1331,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 30063864.91,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1779389.64,
+ "valorArrecadado": 21824644.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

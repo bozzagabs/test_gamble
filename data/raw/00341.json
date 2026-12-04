@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 341,
+ "concursoEspecial": false,
+ "data": "17/07/2008",
+ "dataProximoConcurso": "21/07/2008",
+ "dezenas": [
+  "01",
+  "05",
+  "07",
+  "09",
+  "11",
+  "12",
+  "13",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "05",
+  "21",
+  "12",
+  "11",
+  "07",
+  "16",
+  "19",
+  "18",
+  "13",
+  "22",
+  "01",
+  "25",
+  "24",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em RIO CLARO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADOR DE 15 ACERTOS: CURITIBA/PR.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1260439.81
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 470,
+   "valorPremio": 1149.34
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18651,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 218671,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1192125,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 342,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

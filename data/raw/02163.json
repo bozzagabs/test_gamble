@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2163,
+ "concursoEspecial": false,
+ "data": "22/02/2021",
+ "dataProximoConcurso": "23/02/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "06",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "13",
+  "18",
+  "19",
+  "12",
+  "02",
+  "21",
+  "23",
+  "04",
+  "11",
+  "25",
+  "06",
+  "10",
+  "16",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "IBIRITE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SERRANOPOLIS DO IGUACU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 327090.35
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 357,
+   "valorPremio": 1097.77
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11151,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 128438,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 639925,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2164,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 47730672.62,
+ "valorAcumuladoConcurso_0_5": 635342.1,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17941032.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

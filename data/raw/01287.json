@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1287,
+ "concursoEspecial": false,
+ "data": "20/11/2015",
+ "dataProximoConcurso": "23/11/2015",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "11",
+  "13",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "21",
+  "24",
+  "04",
+  "13",
+  "19",
+  "11",
+  "03",
+  "09",
+  "25",
+  "06",
+  "05",
+  "17",
+  "18",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em SANTO ANASTÁCIO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BARÃO DO TRIUNFO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1435915.05
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 334,
+   "valorPremio": 1889.73
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11588,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 157399,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 860308,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1288,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 13086136.7,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18373920.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

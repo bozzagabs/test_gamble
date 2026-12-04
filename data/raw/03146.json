@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3146,
+ "concursoEspecial": false,
+ "data": "04/07/2024",
+ "dataProximoConcurso": "05/07/2024",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "08",
+  "09",
+  "11",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "15",
+  "08",
+  "09",
+  "02",
+  "18",
+  "22",
+  "19",
+  "13",
+  "17",
+  "23",
+  "20",
+  "11",
+  "05",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "APARECIDA DE GOIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1725373.69
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 596,
+   "valorPremio": 995.11
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18286,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 195164,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 993596,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3147,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 106186842.28,
+ "valorAcumuladoConcurso_0_5": 1571847.59,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 30944313.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

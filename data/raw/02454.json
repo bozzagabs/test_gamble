@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2454,
+ "concursoEspecial": false,
+ "data": "21/02/2022",
+ "dataProximoConcurso": "22/02/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "06",
+  "08",
+  "09",
+  "10",
+  "12",
+  "15",
+  "16",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "21",
+  "04",
+  "01",
+  "09",
+  "02",
+  "12",
+  "06",
+  "10",
+  "24",
+  "25",
+  "08",
+  "23",
+  "15",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "OLINDA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1553066.32
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 214,
+   "valorPremio": 1521.7
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9041,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 114865,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 585564,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2455,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 52806718.96,
+ "valorAcumuladoConcurso_0_5": 987089.12,
+ "valorAcumuladoProximoConcurso": 987089.12,
+ "valorArrecadado": 18179905.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

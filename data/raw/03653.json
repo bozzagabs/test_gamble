@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3653,
+ "concursoEspecial": false,
+ "data": "04/04/2026",
+ "dataProximoConcurso": "06/04/2026",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "14",
+  "21",
+  "04",
+  "07",
+  "13",
+  "08",
+  "20",
+  "10",
+  "11",
+  "16",
+  "18",
+  "03",
+  "02",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SOMBRIO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 1615753.16
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 441,
+   "valorPremio": 2074.39
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14358,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 160632,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 869699,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3654,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 89422220.7,
+ "valorAcumuladoConcurso_0_5": 1031901.14,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 36255446.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

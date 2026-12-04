@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2616,
+ "concursoEspecial": false,
+ "data": "17/09/2022",
+ "dataProximoConcurso": "19/09/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "12",
+  "14",
+  "16",
+  "18",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "03",
+  "06",
+  "16",
+  "22",
+  "21",
+  "25",
+  "04",
+  "10",
+  "07",
+  "14",
+  "12",
+  "02",
+  "18",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BARRA DO BUGRES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RESENDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 527312.02
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 237,
+   "valorPremio": 1399.56
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8935,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 111457,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 584917,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2617,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 2436529.25,
+ "valorAcumuladoConcurso_0_5": 1624352.78,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18241162.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

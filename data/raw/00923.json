@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 923,
+ "concursoEspecial": false,
+ "data": "26/06/2013",
+ "dataProximoConcurso": "28/06/2013",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "10",
+  "12",
+  "14",
+  "15",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "15",
+  "01",
+  "07",
+  "04",
+  "19",
+  "22",
+  "12",
+  "05",
+  "06",
+  "10",
+  "20",
+  "24",
+  "25",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTA TERESA, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ITINGA DO MARANHÃO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TIMÓTEO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARAPONGAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JOANÓPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 329495.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 517,
+   "valorPremio": 1120.56
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19016,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 219239,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1086654,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 924,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 43430505.34,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15782213.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

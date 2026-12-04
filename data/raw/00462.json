@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 462,
+ "concursoEspecial": false,
+ "data": "17/09/2009",
+ "dataProximoConcurso": "21/09/2009",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "07",
+  "08",
+  "12",
+  "14",
+  "16",
+  "17",
+  "18",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "03",
+  "07",
+  "23",
+  "17",
+  "24",
+  "21",
+  "01",
+  "08",
+  "14",
+  "05",
+  "22",
+  "16",
+  "02",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em IGREJINHA, RS",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 558,
+   "valorPremio": 1285.88
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19875,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 265357,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1274994,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 463,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1674205.87,
+ "valorArrecadado": 18581586.25,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

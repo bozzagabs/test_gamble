@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3384,
+ "concursoEspecial": false,
+ "data": "06/05/2025",
+ "dataProximoConcurso": "07/05/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "12",
+  "23",
+  "21",
+  "17",
+  "03",
+  "02",
+  "09",
+  "11",
+  "10",
+  "25",
+  "15",
+  "08",
+  "04",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1788068.04
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 198,
+   "valorPremio": 1893.53
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8287,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 109571,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 627776,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3385,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 91635877.79,
+ "valorAcumuladoConcurso_0_5": 1134636.4,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21580476.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

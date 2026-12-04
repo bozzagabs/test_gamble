@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 645,
+ "concursoEspecial": false,
+ "data": "20/06/2011",
+ "dataProximoConcurso": "24/06/2011",
+ "dezenas": [
+  "04",
+  "05",
+  "08",
+  "09",
+  "10",
+  "11",
+  "13",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "19",
+  "23",
+  "21",
+  "04",
+  "11",
+  "16",
+  "20",
+  "09",
+  "22",
+  "10",
+  "08",
+  "13",
+  "18",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CARUARU, PE",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO VERDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "VARGEM GRANDE PAULISTA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 371838.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 818,
+   "valorPremio": 1113.23
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23865,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 294008,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1438491,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 646,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19082591.25,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

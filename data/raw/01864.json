@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1864,
+ "concursoEspecial": false,
+ "data": "13/09/2019",
+ "dataProximoConcurso": "16/09/2019",
+ "dezenas": [
+  "02",
+  "03",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "12",
+  "14",
+  "16",
+  "18",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "10",
+  "06",
+  "25",
+  "14",
+  "21",
+  "12",
+  "03",
+  "20",
+  "02",
+  "09",
+  "07",
+  "18",
+  "08",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BROTAS DE MACAUBAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2392309.99
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 693,
+   "valorPremio": 1517.4
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 24556,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 292019,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1356028,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1865,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 1564396.87,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 31163626.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

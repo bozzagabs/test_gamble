@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 2899,
+ "concursoEspecial": false,
+ "data": "25/08/2023",
+ "dataProximoConcurso": "09/09/2023",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "07",
+  "08",
+  "10",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "22",
+  "03",
+  "07",
+  "13",
+  "16",
+  "08",
+  "14",
+  "19",
+  "18",
+  "05",
+  "25",
+  "10",
+  "02",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "AGROLANDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 831802.85
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 438,
+   "valorPremio": 1286.74
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14370,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 164860,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 836354,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2900,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 120596735.31,
+ "valorAcumuladoConcurso_0_5": 120596735.31,
+ "valorAcumuladoProximoConcurso": 120596735.31,
+ "valorArrecadado": 27134712.0,
+ "valorEstimadoProximoConcurso": 200000000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2637,
+ "concursoEspecial": false,
+ "data": "13/10/2022",
+ "dataProximoConcurso": "14/10/2022",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "19",
+  "05",
+  "22",
+  "24",
+  "12",
+  "08",
+  "10",
+  "09",
+  "25",
+  "04",
+  "23",
+  "20",
+  "13",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO LUIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SUZANO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 687257.09
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 407,
+   "valorPremio": 1011.59
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12350,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 140631,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 761343,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2638,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 10297831.7,
+ "valorAcumuladoConcurso_0_5": 1677234.3,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20043502.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1922,
+ "concursoEspecial": false,
+ "data": "29/01/2020",
+ "dataProximoConcurso": "31/01/2020",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "16",
+  "17",
+  "18",
+  "19",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "03",
+  "18",
+  "17",
+  "10",
+  "16",
+  "19",
+  "04",
+  "05",
+  "25",
+  "12",
+  "07",
+  "06",
+  "02",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2511528.39
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 288,
+   "valorPremio": 2683.26
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10990,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 161818,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 933877,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 1923,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 34342760.21,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 27871182.5,
+ "valorEstimadoProximoConcurso": 2500000.0
+}

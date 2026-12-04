@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2127,
+ "concursoEspecial": false,
+ "data": "08/01/2021",
+ "dataProximoConcurso": "09/01/2021",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "11",
+  "13",
+  "14",
+  "03",
+  "20",
+  "02",
+  "15",
+  "10",
+  "24",
+  "16",
+  "05",
+  "06",
+  "04",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PASSO FUNDO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 658057.62
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 375,
+   "valorPremio": 1051.27
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14586,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 150609,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 757645,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2128,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 33775343.8,
+ "valorAcumuladoConcurso_0_5": 1498181.89,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20049570.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

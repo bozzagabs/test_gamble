@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2099,
+ "concursoEspecial": false,
+ "data": "04/12/2020",
+ "dataProximoConcurso": "05/12/2020",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "07",
+  "08",
+  "09",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "17",
+  "14",
+  "02",
+  "18",
+  "24",
+  "20",
+  "08",
+  "01",
+  "15",
+  "09",
+  "11",
+  "07",
+  "05",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "VITORIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MARIAPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1639052.03
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 577,
+   "valorPremio": 1059.8
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16825,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 186363,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 954961,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2100,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 24143872.4,
+ "valorAcumuladoConcurso_0_5": 2163701.27,
+ "valorAcumuladoProximoConcurso": 2163701.27,
+ "valorArrecadado": 27134867.5,
+ "valorEstimadoProximoConcurso": 3700000.0
+}

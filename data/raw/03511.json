@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3511,
+ "concursoEspecial": false,
+ "data": "13/10/2025",
+ "dataProximoConcurso": "14/10/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "12",
+  "13",
+  "14",
+  "15",
+  "19",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "14",
+  "05",
+  "20",
+  "06",
+  "15",
+  "13",
+  "23",
+  "08",
+  "03",
+  "09",
+  "07",
+  "24",
+  "02",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELEM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1667353.17
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 212,
+   "valorPremio": 2355.83
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7894,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 99147,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 556161,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3512,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 14742835.4,
+ "valorAcumuladoConcurso_0_5": 268927.93,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21464495.5,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

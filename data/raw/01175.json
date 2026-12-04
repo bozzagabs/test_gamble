@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1175,
+ "concursoEspecial": false,
+ "data": "25/02/2015",
+ "dataProximoConcurso": "27/02/2015",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "08",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "19",
+  "24",
+  "15",
+  "12",
+  "23",
+  "21",
+  "01",
+  "03",
+  "25",
+  "10",
+  "04",
+  "14",
+  "20",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em IBIRUBÁ, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "LAGOA FORMOSA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1595985.68
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 512,
+   "valorPremio": 1370.18
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19620,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 247783,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1296485,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1176,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 29934114.71,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20850280.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

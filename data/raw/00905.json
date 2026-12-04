@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 905,
+ "concursoEspecial": false,
+ "data": "15/05/2013",
+ "dataProximoConcurso": "17/05/2013",
+ "dezenas": [
+  "01",
+  "04",
+  "06",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "14",
+  "20",
+  "16",
+  "04",
+  "11",
+  "12",
+  "21",
+  "01",
+  "22",
+  "08",
+  "23",
+  "17",
+  "10",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em RIO CLARO, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAUCAIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "NATAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RN"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 553880.28
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 485,
+   "valorPremio": 1505.96
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16607,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 217383,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1173879,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 906,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 37539597.11,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17903935.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

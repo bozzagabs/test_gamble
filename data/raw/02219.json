@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2219,
+ "concursoEspecial": false,
+ "data": "30/04/2021",
+ "dataProximoConcurso": "03/05/2021",
+ "dezenas": [
+  "02",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "13",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "05",
+  "10",
+  "16",
+  "02",
+  "17",
+  "13",
+  "08",
+  "20",
+  "15",
+  "24",
+  "06",
+  "19",
+  "07",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAA DOS CARAJAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPOS DOS GOYTACAZES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PALMAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 1044027.9
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 486,
+   "valorPremio": 1171.38
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17888,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 183565,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 907917,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2220,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 66958138.67,
+ "valorAcumuladoConcurso_0_5": 2319895.41,
+ "valorAcumuladoProximoConcurso": 2319895.41,
+ "valorArrecadado": 25839937.5,
+ "valorEstimadoProximoConcurso": 4000000.0
+}

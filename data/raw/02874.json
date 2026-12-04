@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2874,
+ "concursoEspecial": false,
+ "data": "27/07/2023",
+ "dataProximoConcurso": "28/07/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "17",
+  "18",
+  "19",
+  "20",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "03",
+  "06",
+  "20",
+  "11",
+  "10",
+  "17",
+  "12",
+  "19",
+  "09",
+  "13",
+  "18",
+  "07",
+  "01",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SERTAOZINHO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 641059.65
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 225,
+   "valorPremio": 1706.86
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8469,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 100031,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 540462,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2875,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 107973377.89,
+ "valorAcumuladoConcurso_0_5": 1086117.41,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17650302.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

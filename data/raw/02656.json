@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2656,
+ "concursoEspecial": false,
+ "data": "05/11/2022",
+ "dataProximoConcurso": "07/11/2022",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "12",
+  "20",
+  "10",
+  "02",
+  "19",
+  "25",
+  "03",
+  "09",
+  "07",
+  "13",
+  "18",
+  "21",
+  "17",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "XAXIM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1035763.33
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 536,
+   "valorPremio": 578.82
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14752,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 153447,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 730531,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2657,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 17150849.76,
+ "valorAcumuladoConcurso_0_5": 1260041.28,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18321745.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

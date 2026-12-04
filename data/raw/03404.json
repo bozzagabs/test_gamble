@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3404,
+ "concursoEspecial": false,
+ "data": "29/05/2025",
+ "dataProximoConcurso": "30/05/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "11",
+  "12",
+  "13",
+  "16",
+  "17",
+  "19",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "22",
+  "03",
+  "05",
+  "08",
+  "13",
+  "21",
+  "16",
+  "17",
+  "12",
+  "04",
+  "02",
+  "19",
+  "11",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TIMOTEO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 781115.26
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 251,
+   "valorPremio": 1864.33
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8043,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 97549,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 541303,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3405,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 101505161.62,
+ "valorAcumuladoConcurso_0_5": 930228.14,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18861168.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2561,
+ "concursoEspecial": false,
+ "data": "01/07/2022",
+ "dataProximoConcurso": "02/07/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "15",
+  "06",
+  "01",
+  "12",
+  "05",
+  "16",
+  "23",
+  "02",
+  "17",
+  "21",
+  "13",
+  "18",
+  "20",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FLORIANOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 749449.98
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 346,
+   "valorPremio": 1297.62
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10052,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 127529,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 692360,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2562,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 92678199.64,
+ "valorAcumuladoConcurso_0_5": 241758.06,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19474225.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

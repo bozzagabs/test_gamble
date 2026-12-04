@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 469,
+ "concursoEspecial": false,
+ "data": "13/10/2009",
+ "dataProximoConcurso": "15/10/2009",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "18",
+  "19",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "25",
+  "05",
+  "23",
+  "13",
+  "14",
+  "19",
+  "02",
+  "22",
+  "18",
+  "11",
+  "10",
+  "07",
+  "01",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CHAPECÓ, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "Ribeirão Preto",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 465357.53
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 617,
+   "valorPremio": 1385.31
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17705,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 208381,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1155000,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 470,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15901822.5,
+ "valorEstimadoProximoConcurso": 1600000.0
+}

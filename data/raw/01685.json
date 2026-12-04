@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1685,
+ "concursoEspecial": false,
+ "data": "06/07/2018",
+ "dataProximoConcurso": "09/07/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "11",
+  "12",
+  "14",
+  "16",
+  "17",
+  "19",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "11",
+  "17",
+  "03",
+  "02",
+  "07",
+  "21",
+  "12",
+  "05",
+  "01",
+  "24",
+  "22",
+  "14",
+  "19",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em RIO GRANDE, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 621616.97
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 625,
+   "valorPremio": 1311.54
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16575,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 159426,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 827827,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1686,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 58897967.78,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20800320.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

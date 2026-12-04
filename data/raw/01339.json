@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1339,
+ "concursoEspecial": false,
+ "data": "23/03/2016",
+ "dataProximoConcurso": "26/03/2016",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "11",
+  "13",
+  "14",
+  "16",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "08",
+  "24",
+  "13",
+  "14",
+  "03",
+  "16",
+  "05",
+  "02",
+  "21",
+  "23",
+  "04",
+  "06",
+  "07",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CANELA, RS",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 260,
+   "valorPremio": 2237.51
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11804,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 148640,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 872706,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1340,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 33771371.12,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1890696.83,
+ "valorArrecadado": 20926302.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3032,
+ "concursoEspecial": false,
+ "data": "19/02/2024",
+ "dataProximoConcurso": "20/02/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "19",
+  "14",
+  "10",
+  "08",
+  "18",
+  "02",
+  "24",
+  "04",
+  "23",
+  "15",
+  "01",
+  "07",
+  "11",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MANAUS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AM"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "UBERLANDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 838144.54
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 262,
+   "valorPremio": 1916.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8097,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 97428,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 535062,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3033,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 57863730.92,
+ "valorAcumuladoConcurso_0_5": 513375.94,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19572861.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

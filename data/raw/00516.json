@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 516,
+ "concursoEspecial": false,
+ "data": "25/03/2010",
+ "dataProximoConcurso": "29/03/2010",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "07",
+  "23",
+  "11",
+  "21",
+  "04",
+  "20",
+  "06",
+  "18",
+  "05",
+  "14",
+  "24",
+  "12",
+  "02",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em UNIÃO DA VITÓRIA, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ARMAZÉM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1564230.58
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 472,
+   "valorPremio": 1420.3
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18207,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 210820,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1094470,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 517,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16379625.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1757,
+ "concursoEspecial": false,
+ "data": "31/12/2018",
+ "dataProximoConcurso": "02/01/2019",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "07",
+  "10",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "18",
+  "03",
+  "10",
+  "25",
+  "13",
+  "14",
+  "04",
+  "07",
+  "17",
+  "20",
+  "23",
+  "21",
+  "22",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAIBI, SC",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 546,
+   "valorPremio": 961.27
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17198,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 184938,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 916423,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1758,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 22484477.29,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1194051.08,
+ "valorArrecadado": 18716444.0,
+ "valorEstimadoProximoConcurso": 3800000.0
+}

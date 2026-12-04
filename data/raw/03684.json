@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3684,
+ "concursoEspecial": false,
+ "data": "13/05/2026",
+ "dataProximoConcurso": "14/05/2026",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "06",
+  "21",
+  "13",
+  "20",
+  "17",
+  "11",
+  "12",
+  "03",
+  "18",
+  "01",
+  "10",
+  "19",
+  "09",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAPETINGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 646806.37
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 285,
+   "valorPremio": 1359.6
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10314,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 121918,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 589355,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3685,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 105047453.52,
+ "valorAcumuladoConcurso_0_5": 998547.56,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20949992.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

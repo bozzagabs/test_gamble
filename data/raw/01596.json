@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1596,
+ "concursoEspecial": false,
+ "data": "08/12/2017",
+ "dataProximoConcurso": "11/12/2017",
+ "dezenas": [
+  "05",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "11",
+  "22",
+  "09",
+  "05",
+  "20",
+  "13",
+  "15",
+  "18",
+  "08",
+  "10",
+  "12",
+  "23",
+  "19",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em TEIXEIRA DE FREITAS, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CASIMIRO DE ABREU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOSÉ DOS CAMPOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 456404.62
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 541,
+   "valorPremio": 1483.3
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18427,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 200824,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1069938,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1597,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 17896193.35,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 23684896.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

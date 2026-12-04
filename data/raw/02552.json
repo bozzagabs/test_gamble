@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2552,
+ "concursoEspecial": false,
+ "data": "21/06/2022",
+ "dataProximoConcurso": "22/06/2022",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "18",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "04",
+  "03",
+  "21",
+  "25",
+  "14",
+  "05",
+  "15",
+  "10",
+  "17",
+  "24",
+  "09",
+  "13",
+  "01",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ARAPUTANGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1177958.1
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 247,
+   "valorPremio": 1428.52
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10116,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 115271,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 628659,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2553,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 89547280.79,
+ "valorAcumuladoConcurso_0_5": 445368.26,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16754542.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 479,
+ "concursoEspecial": false,
+ "data": "16/11/2009",
+ "dataProximoConcurso": "19/11/2009",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "08",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "15",
+  "13",
+  "23",
+  "24",
+  "03",
+  "05",
+  "22",
+  "19",
+  "02",
+  "11",
+  "08",
+  "16",
+  "14",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em RIO NEGRO, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BONFINÓPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1250813.46
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 607,
+   "valorPremio": 1261.62
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21383,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 258022,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1403421,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 480,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17307541.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1345,
+ "concursoEspecial": false,
+ "data": "06/04/2016",
+ "dataProximoConcurso": "08/04/2016",
+ "dezenas": [
+  "01",
+  "03",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "17",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "14",
+  "03",
+  "15",
+  "22",
+  "11",
+  "07",
+  "01",
+  "19",
+  "24",
+  "21",
+  "25",
+  "09",
+  "08",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO DOMINGOS, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIBEIRÃO DAS NEVES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BELÉM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 801675.99
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 439,
+   "valorPremio": 1605.39
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18907,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 204196,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1020974,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1346,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 35905037.34,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22190574.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1435,
+ "concursoEspecial": false,
+ "data": "14/11/2016",
+ "dataProximoConcurso": "16/11/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "12",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "17",
+  "05",
+  "20",
+  "01",
+  "10",
+  "06",
+  "16",
+  "02",
+  "19",
+  "23",
+  "03",
+  "09",
+  "21",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO CAIXA LOTERIAS em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 239,
+   "valorPremio": 2708.34
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10060,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 150104,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 855059,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1436,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 11674093.23,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2103702.67,
+ "valorArrecadado": 21789958.0,
+ "valorEstimadoProximoConcurso": 3500000.0
+}

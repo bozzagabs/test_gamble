@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1917,
+ "concursoEspecial": false,
+ "data": "17/01/2020",
+ "dataProximoConcurso": "20/01/2020",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "10",
+  "13",
+  "14",
+  "15",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "24",
+  "23",
+  "03",
+  "20",
+  "14",
+  "19",
+  "04",
+  "01",
+  "25",
+  "10",
+  "15",
+  "21",
+  "13",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "IMPERATRIZ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2120328.12
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 586,
+   "valorPremio": 1590.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21546,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 242306,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1207500,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 1918,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 31443713.25,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 31509277.5,
+ "valorEstimadoProximoConcurso": 2500000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2167,
+ "concursoEspecial": false,
+ "data": "26/02/2021",
+ "dataProximoConcurso": "27/02/2021",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "11",
+  "12",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "14",
+  "09",
+  "04",
+  "11",
+  "03",
+  "12",
+  "07",
+  "19",
+  "23",
+  "18",
+  "17",
+  "16",
+  "06",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TURVO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1414258.84
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 273,
+   "valorPremio": 1551.74
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10249,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 108640,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 592743,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2168,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 48954545.88,
+ "valorAcumuladoConcurso_0_5": 1451257.57,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17450982.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

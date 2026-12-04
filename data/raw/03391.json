@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3391,
+ "concursoEspecial": false,
+ "data": "14/05/2025",
+ "dataProximoConcurso": "15/05/2025",
+ "dezenas": [
+  "01",
+  "04",
+  "06",
+  "07",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "21",
+  "20",
+  "06",
+  "07",
+  "15",
+  "12",
+  "23",
+  "01",
+  "10",
+  "16",
+  "11",
+  "04",
+  "25",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FRANCISCO BELTRAO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1645776.67
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 332,
+   "valorPremio": 1484.86
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9611,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 106713,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 534945,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3392,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 95617317.65,
+ "valorAcumuladoConcurso_0_5": 265447.85,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19572204.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

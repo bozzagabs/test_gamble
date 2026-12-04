@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2851,
+ "concursoEspecial": false,
+ "data": "30/06/2023",
+ "dataProximoConcurso": "01/07/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "08",
+  "09",
+  "10",
+  "12",
+  "15",
+  "16",
+  "19",
+  "20",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "22",
+  "16",
+  "20",
+  "19",
+  "25",
+  "21",
+  "15",
+  "09",
+  "06",
+  "03",
+  "10",
+  "12",
+  "08",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MOGI DAS CRUZES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 709627.5
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 439,
+   "valorPremio": 968.38
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13038,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 132749,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 636722,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2852,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 97381083.41,
+ "valorAcumuladoConcurso_0_5": 228912.1,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20933409.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

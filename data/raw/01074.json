@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1074,
+ "concursoEspecial": false,
+ "data": "27/06/2014",
+ "dataProximoConcurso": "30/06/2014",
+ "dezenas": [
+  "01",
+  "04",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "13",
+  "17",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "10",
+  "08",
+  "25",
+  "13",
+  "11",
+  "17",
+  "22",
+  "23",
+  "24",
+  "21",
+  "01",
+  "04",
+  "07",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em NOVA VENEZA, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "LINHARES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BARRA DO GARÇAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1843775.56
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 1067,
+   "valorPremio": 833.03
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22038,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 295885,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1604599,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1075,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 46287580.92,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 25815805.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

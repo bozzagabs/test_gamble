@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 306,
+ "concursoEspecial": false,
+ "data": "17/03/2008",
+ "dataProximoConcurso": "20/03/2008",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "05",
+  "13",
+  "04",
+  "02",
+  "08",
+  "20",
+  "01",
+  "11",
+  "16",
+  "18",
+  "12",
+  "14",
+  "15",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ITAPERUNA, RJ",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 320,
+   "valorPremio": 1852.02
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17342,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 202597,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1229254,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 307,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1382844.08,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 2700000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2264,
+ "concursoEspecial": false,
+ "data": "24/06/2021",
+ "dataProximoConcurso": "25/06/2021",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "10",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "18",
+  "05",
+  "06",
+  "09",
+  "14",
+  "04",
+  "12",
+  "19",
+  "02",
+  "03",
+  "08",
+  "17",
+  "10",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIA CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TERESINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 567662.48
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 313,
+   "valorPremio": 1086.49
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8078,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 86990,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 475737,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2265,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 83292216.42,
+ "valorAcumuladoConcurso_0_5": 852637.71,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 13994212.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

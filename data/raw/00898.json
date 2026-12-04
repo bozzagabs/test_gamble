@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 898,
+ "concursoEspecial": false,
+ "data": "26/04/2013",
+ "dataProximoConcurso": "29/04/2013",
+ "dezenas": [
+  "01",
+  "04",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "18",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "01",
+  "24",
+  "20",
+  "10",
+  "11",
+  "04",
+  "18",
+  "12",
+  "08",
+  "09",
+  "21",
+  "06",
+  "13",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em COLINA, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 413,
+   "valorPremio": 1252.86
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16363,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 225211,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1244150,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 899,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 34859020.52,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1681646.19,
+ "valorArrecadado": 18484898.75,
+ "valorEstimadoProximoConcurso": 3500000.0
+}

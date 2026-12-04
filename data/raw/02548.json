@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2548,
+ "concursoEspecial": false,
+ "data": "15/06/2022",
+ "dataProximoConcurso": "17/06/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "09",
+  "11",
+  "13",
+  "15",
+  "16",
+  "18",
+  "19",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "13",
+  "04",
+  "25",
+  "02",
+  "15",
+  "08",
+  "09",
+  "16",
+  "03",
+  "01",
+  "18",
+  "11",
+  "19",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANOINHAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 3234731.1
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 562,
+   "valorPremio": 1017.27
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17264,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 210419,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1075136,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2549,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 87957370.38,
+ "valorAcumuladoConcurso_0_5": 1727541.73,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 28394940.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

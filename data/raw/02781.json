@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2781,
+ "concursoEspecial": false,
+ "data": "05/04/2023",
+ "dataProximoConcurso": "06/04/2023",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "23",
+  "08",
+  "05",
+  "18",
+  "15",
+  "16",
+  "20",
+  "17",
+  "04",
+  "10",
+  "25",
+  "24",
+  "07",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JUIZ DE FORA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "REGISTRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 772911.88
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 378,
+   "valorPremio": 1224.95
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14696,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 139274,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 729682,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2782,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 66788164.1,
+ "valorAcumuladoConcurso_0_5": 249326.41,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20692862.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

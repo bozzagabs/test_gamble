@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2169,
+ "concursoEspecial": false,
+ "data": "01/03/2021",
+ "dataProximoConcurso": "02/03/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "04",
+  "01",
+  "24",
+  "23",
+  "11",
+  "12",
+  "13",
+  "08",
+  "16",
+  "02",
+  "20",
+  "05",
+  "10",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ILHEUS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 608874.78
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 223,
+   "valorPremio": 1635.71
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9788,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 123153,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 625369,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2170,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 49493190.77,
+ "valorAcumuladoConcurso_0_5": 1810354.13,
+ "valorAcumuladoProximoConcurso": 1810354.13,
+ "valorArrecadado": 17091002.5,
+ "valorEstimadoProximoConcurso": 3500000.0
+}

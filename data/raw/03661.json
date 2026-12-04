@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3661,
+ "concursoEspecial": false,
+ "data": "14/04/2026",
+ "dataProximoConcurso": "15/04/2026",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "14",
+  "15",
+  "19",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "19",
+  "15",
+  "23",
+  "14",
+  "03",
+  "05",
+  "08",
+  "02",
+  "06",
+  "10",
+  "24",
+  "04",
+  "12",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "IPUACU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 6081209.01
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 561,
+   "valorPremio": 1850.42
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21660,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 254240,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1406655,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3662,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 94370970.62,
+ "valorAcumuladoConcurso_0_5": 798527.36,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 58395932.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

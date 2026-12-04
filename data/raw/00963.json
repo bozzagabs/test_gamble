@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 963,
+ "concursoEspecial": false,
+ "data": "02/10/2013",
+ "dataProximoConcurso": "04/10/2013",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "23",
+  "15",
+  "14",
+  "07",
+  "03",
+  "19",
+  "18",
+  "09",
+  "16",
+  "17",
+  "06",
+  "04",
+  "10",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em BARRA DE SÃO FRANCISCO, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "DUQUE DE CAXIAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 946534.38
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 516,
+   "valorPremio": 1612.63
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20536,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 221115,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1281293,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 964,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 4360566.48,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19823418.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2613,
+ "concursoEspecial": false,
+ "data": "14/09/2022",
+ "dataProximoConcurso": "15/09/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "08",
+  "11",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "19",
+  "21",
+  "15",
+  "02",
+  "18",
+  "25",
+  "11",
+  "14",
+  "16",
+  "06",
+  "01",
+  "08",
+  "20",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JOAO PESSOA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PB"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUARULHOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 771473.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 233,
+   "valorPremio": 1388.5
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9521,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 136449,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 628634,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2614,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 1093459.83,
+ "valorAcumuladoConcurso_0_5": 728973.19,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19148472.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

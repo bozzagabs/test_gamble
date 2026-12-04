@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1725,
+ "concursoEspecial": false,
+ "data": "17/10/2018",
+ "dataProximoConcurso": "19/10/2018",
+ "dezenas": [
+  "01",
+  "05",
+  "06",
+  "08",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "12",
+  "25",
+  "13",
+  "19",
+  "14",
+  "24",
+  "05",
+  "08",
+  "21",
+  "18",
+  "06",
+  "23",
+  "15",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTA HELENA DE GOIÁS, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO DOMINGOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PB"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Florianópolis",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1068840.62
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 335,
+   "valorPremio": 1963.43
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14581,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 184487,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1066420,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1726,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 7790756.68,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24755650.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

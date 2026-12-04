@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3109,
+ "concursoEspecial": false,
+ "data": "21/05/2024",
+ "dataProximoConcurso": "22/05/2024",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "08",
+  "09",
+  "10",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "23",
+  "03",
+  "08",
+  "12",
+  "21",
+  "19",
+  "16",
+  "09",
+  "01",
+  "18",
+  "10",
+  "05",
+  "20",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "OSASCO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1232119.22
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 254,
+   "valorPremio": 1453.02
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8980,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 111873,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 584781,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3110,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 90628025.59,
+ "valorAcumuladoConcurso_0_5": 2149310.92,
+ "valorAcumuladoProximoConcurso": 2149310.92,
+ "valorArrecadado": 18361122.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

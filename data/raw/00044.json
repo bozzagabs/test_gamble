@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 44,
+ "concursoEspecial": false,
+ "data": "26/07/2004",
+ "dataProximoConcurso": "02/08/2004",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "06",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "18",
+  "19",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "21",
+  "12",
+  "19",
+  "05",
+  "04",
+  "06",
+  "13",
+  "14",
+  "10",
+  "03",
+  "18",
+  "24",
+  "11",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em FORMOSA, GO",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "ACUMULOU!!! Estimativa de prêmio (15 ACERTOS) próximo concurso: R$3.200.000,00 (TRÊS MILHÕES E DUZENTOS MIL REAIS).",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 334,
+   "valorPremio": 2056.93
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12675,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 172526,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1140441,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 45,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1603036.94,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2206,
+ "concursoEspecial": false,
+ "data": "14/04/2021",
+ "dataProximoConcurso": "15/04/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "08",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "15",
+  "12",
+  "16",
+  "21",
+  "03",
+  "01",
+  "02",
+  "25",
+  "23",
+  "17",
+  "20",
+  "13",
+  "08",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELEM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BARAUNA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RN"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 656576.52
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 309,
+   "valorPremio": 1272.94
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11272,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 121246,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 609967,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2207,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 61871819.97,
+ "valorAcumuladoConcurso_0_5": 1347679.12,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17462037.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

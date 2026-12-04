@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3039,
+ "concursoEspecial": false,
+ "data": "27/02/2024",
+ "dataProximoConcurso": "28/02/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "13",
+  "18",
+  "19",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "10",
+  "24",
+  "18",
+  "13",
+  "07",
+  "08",
+  "22",
+  "04",
+  "06",
+  "19",
+  "25",
+  "02",
+  "01",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GUARULHOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MORUNGABA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 608663.29
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 283,
+   "valorPremio": 1288.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9423,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 110912,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 576150,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3040,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 60358190.18,
+ "valorAcumuladoConcurso_0_5": 2176348.72,
+ "valorAcumuladoProximoConcurso": 2176348.72,
+ "valorArrecadado": 18167091.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

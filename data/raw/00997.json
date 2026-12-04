@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 997,
+ "concursoEspecial": false,
+ "data": "20/12/2013",
+ "dataProximoConcurso": "23/12/2013",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "07",
+  "09",
+  "10",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "24",
+  "22",
+  "04",
+  "18",
+  "07",
+  "15",
+  "10",
+  "19",
+  "05",
+  "12",
+  "23",
+  "16",
+  "17",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SIQUEIRA CAMPOS, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1458533.01
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 888,
+   "valorPremio": 721.97
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 26803,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 270089,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1356413,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 998,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 16521669.2,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18814730.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

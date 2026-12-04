@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2358,
+ "concursoEspecial": false,
+ "data": "27/10/2021",
+ "dataProximoConcurso": "28/10/2021",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "07",
+  "05",
+  "04",
+  "24",
+  "14",
+  "25",
+  "16",
+  "11",
+  "08",
+  "17",
+  "20",
+  "15",
+  "23",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1583182.24
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 269,
+   "valorPremio": 1762.91
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7873,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 103289,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 551713,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2359,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 15266449.69,
+ "valorAcumuladoConcurso_0_5": 1918973.11,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17615145.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

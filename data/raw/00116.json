@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 116,
+ "concursoEspecial": false,
+ "data": "12/12/2005",
+ "dataProximoConcurso": "19/12/2005",
+ "dezenas": [
+  "01",
+  "02",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "13",
+  "18",
+  "10",
+  "25",
+  "23",
+  "16",
+  "01",
+  "14",
+  "02",
+  "19",
+  "21",
+  "12",
+  "09",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MOCOCA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 19/12/2005: R$1.600.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 848830.45
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 484,
+   "valorPremio": 1503.24
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20047,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 292261,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1619598,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 117,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

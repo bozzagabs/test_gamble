@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1205,
+ "concursoEspecial": false,
+ "data": "06/05/2015",
+ "dataProximoConcurso": "08/05/2015",
+ "dezenas": [
+  "01",
+  "03",
+  "06",
+  "08",
+  "09",
+  "11",
+  "12",
+  "14",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "11",
+  "20",
+  "25",
+  "03",
+  "08",
+  "01",
+  "17",
+  "21",
+  "24",
+  "22",
+  "12",
+  "09",
+  "14",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em APARECIDA DE GOIÂNIA, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "LONDRINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 893289.14
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 841,
+   "valorPremio": 933.78
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22569,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 231468,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1163523,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1206,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 42677145.84,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20773822.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

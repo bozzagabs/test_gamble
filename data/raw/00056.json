@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 56,
+ "concursoEspecial": false,
+ "data": "18/10/2004",
+ "dataProximoConcurso": "25/10/2004",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "09",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "01",
+  "05",
+  "14",
+  "16",
+  "15",
+  "17",
+  "02",
+  "13",
+  "22",
+  "20",
+  "12",
+  "23",
+  "09",
+  "24"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em IGREJINHA, RS",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Acumulou!!! Estimativa de prêmio (15 ACERTOS) próximo concurso: R$3.000.000,00 (TRÊS MILHÕES DE REAIS).",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 401,
+   "valorPremio": 1427.28
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17323,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 225472,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1396834,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 57,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1335461.47,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

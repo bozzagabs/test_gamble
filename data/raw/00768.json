@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 768,
+ "concursoEspecial": false,
+ "data": "20/06/2012",
+ "dataProximoConcurso": "22/06/2012",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "03",
+  "23",
+  "19",
+  "25",
+  "15",
+  "06",
+  "12",
+  "17",
+  "20",
+  "14",
+  "24",
+  "05",
+  "01",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em OURILÂNDIA DO NORTE, PA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FEIRA DE SANTANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CUIABÁ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "VALOR LÍQUIDO ACUMULADO PARA O CONCURSO ESPECIAL DA INDEPENDÊNCIA - R$ 18.146.367,73.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 271797.29
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 416,
+   "valorPremio": 1148.76
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16825,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 229876,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1241351,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 769,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15567085.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

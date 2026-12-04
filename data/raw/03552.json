@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3552,
+ "concursoEspecial": false,
+ "data": "02/12/2025",
+ "dataProximoConcurso": "03/12/2025",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "07",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "16",
+  "15",
+  "18",
+  "06",
+  "14",
+  "04",
+  "11",
+  "23",
+  "12",
+  "05",
+  "20",
+  "07",
+  "25",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PINHEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "INDAIATUBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 1605489.89
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 648,
+   "valorPremio": 1456.08
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13364,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 165900,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 922317,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3553,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 36761100.83,
+ "valorAcumuladoConcurso_0_5": 776849.95,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 37690352.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

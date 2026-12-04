@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 574,
+ "concursoEspecial": false,
+ "data": "14/10/2010",
+ "dataProximoConcurso": "18/10/2010",
+ "dezenas": [
+  "01",
+  "05",
+  "06",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "19",
+  "20",
+  "16",
+  "18",
+  "25",
+  "14",
+  "12",
+  "22",
+  "01",
+  "21",
+  "11",
+  "13",
+  "23",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAMBÉ, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CENTRALINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 895020.07
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 236,
+   "valorPremio": 3250.68
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11996,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 178066,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 985987,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 575,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16261996.25,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

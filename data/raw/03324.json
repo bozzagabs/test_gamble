@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3324,
+ "concursoEspecial": false,
+ "data": "19/02/2025",
+ "dataProximoConcurso": "20/02/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "20",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "24",
+  "16",
+  "10",
+  "20",
+  "11",
+  "13",
+  "12",
+  "15",
+  "22",
+  "04",
+  "07",
+  "03",
+  "14",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ARIQUEMES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1516847.65
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 240,
+   "valorPremio": 1893.14
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7426,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 97481,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 541657,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3325,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 61480092.76,
+ "valorAcumuladoConcurso_0_5": 1069158.58,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18583089.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

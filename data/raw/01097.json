@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1097,
+ "concursoEspecial": false,
+ "data": "20/08/2014",
+ "dataProximoConcurso": "22/08/2014",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "09",
+  "10",
+  "12",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "04",
+  "16",
+  "09",
+  "24",
+  "12",
+  "15",
+  "23",
+  "18",
+  "25",
+  "20",
+  "19",
+  "14",
+  "05",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAMAQUÃ, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ARAPONGAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRUSQUE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 857449.65
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 558,
+   "valorPremio": 1350.89
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18004,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 228483,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1143605,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1098,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 55389606.17,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20083951.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2985,
+ "concursoEspecial": false,
+ "data": "21/12/2023",
+ "dataProximoConcurso": "22/12/2023",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "11",
+  "12",
+  "14",
+  "15",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "03",
+  "07",
+  "21",
+  "14",
+  "04",
+  "12",
+  "15",
+  "24",
+  "18",
+  "25",
+  "05",
+  "02",
+  "11",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BACABAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1540162.83
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 227,
+   "valorPremio": 2032.33
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7590,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 99430,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 530440,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2986,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 36554769.12,
+ "valorAcumuladoConcurso_0_5": 1118544.52,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18805680.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

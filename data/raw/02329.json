@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2329,
+ "concursoEspecial": false,
+ "data": "22/09/2021",
+ "dataProximoConcurso": "23/09/2021",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "13",
+  "12",
+  "11",
+  "10",
+  "05",
+  "04",
+  "14",
+  "16",
+  "24",
+  "17",
+  "18",
+  "01",
+  "03",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "UBERLANDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 791261.29
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 209,
+   "valorPremio": 1587.65
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11403,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 105100,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 598692,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2330,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 3973853.63,
+ "valorAcumuladoConcurso_0_5": 2649235.68,
+ "valorAcumuladoProximoConcurso": 2649235.68,
+ "valorArrecadado": 18398847.5,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

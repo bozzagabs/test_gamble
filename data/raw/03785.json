@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3785,
+ "concursoEspecial": false,
+ "data": "21/09/2026",
+ "dataProximoConcurso": "22/09/2026",
+ "dezenas": [
+  "01",
+  "04",
+  "07",
+  "08",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "07",
+  "04",
+  "18",
+  "08",
+  "24",
+  "23",
+  "15",
+  "17",
+  "11",
+  "25",
+  "12",
+  "01",
+  "14",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "UBERLANDIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "GUARAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 711908.8
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 282,
+   "valorPremio": 1512.37
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8362,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 93699,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 487096,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3786,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 2249983.33,
+ "valorAcumuladoConcurso_0_5": 1499988.82,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18942255.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

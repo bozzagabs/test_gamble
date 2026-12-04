@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3492,
+ "concursoEspecial": false,
+ "data": "20/09/2025",
+ "dataProximoConcurso": "22/09/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "08",
+  "09",
+  "10",
+  "13",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "22",
+  "18",
+  "03",
+  "04",
+  "20",
+  "02",
+  "23",
+  "10",
+  "25",
+  "21",
+  "09",
+  "08",
+  "13",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BALNEARIO PICARRAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1635943.32
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 189,
+   "valorPremio": 1814.92
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8029,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 103979,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 568249,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3493,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 5443425.42,
+ "valorAcumuladoConcurso_0_5": 515863.66,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21657727.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

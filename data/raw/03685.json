@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3685,
+ "concursoEspecial": false,
+ "data": "14/05/2026",
+ "dataProximoConcurso": "15/05/2026",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "08",
+  "10",
+  "11",
+  "14",
+  "15",
+  "17",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "21",
+  "19",
+  "20",
+  "14",
+  "11",
+  "15",
+  "25",
+  "08",
+  "02",
+  "01",
+  "10",
+  "04",
+  "24",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTO ANTONIO DE JESUS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIBEIRAO PRETO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 459970.95
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 349,
+   "valorPremio": 1184.34
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11119,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 111435,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 541839,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3686,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 105381303.42,
+ "valorAcumuladoConcurso_0_5": 1221114.14,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20373717.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

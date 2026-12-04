@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 257,
+ "concursoEspecial": false,
+ "data": "24/09/2007",
+ "dataProximoConcurso": "27/09/2007",
+ "dezenas": [
+  "01",
+  "03",
+  "06",
+  "07",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "10",
+  "12",
+  "09",
+  "07",
+  "18",
+  "13",
+  "06",
+  "01",
+  "16",
+  "03",
+  "24",
+  "14",
+  "17",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em BOM DESPACHO, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AM"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "GANHADORES DE 15 ACERTOS: MANAUS/AM E SÃO PAULO/SP.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 656028.71
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 600,
+   "valorPremio": 937.19
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20544,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 242288,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1285535,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 258,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

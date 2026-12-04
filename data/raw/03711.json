@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3711,
+ "concursoEspecial": false,
+ "data": "15/06/2026",
+ "dataProximoConcurso": "16/06/2026",
+ "dezenas": [
+  "01",
+  "05",
+  "06",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "10",
+  "20",
+  "12",
+  "17",
+  "06",
+  "15",
+  "13",
+  "22",
+  "16",
+  "05",
+  "24",
+  "25",
+  "08",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "LAGES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "OUROESTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 564827.34
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 292,
+   "valorPremio": 1738.23
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10204,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 111832,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 570148,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3712,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 118484261.4,
+ "valorAcumuladoConcurso_0_5": 273303.55,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22421010.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

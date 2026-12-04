@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2549,
+ "concursoEspecial": false,
+ "data": "17/06/2022",
+ "dataProximoConcurso": "18/06/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "11",
+  "16",
+  "17",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "17",
+  "22",
+  "06",
+  "09",
+  "07",
+  "11",
+  "02",
+  "16",
+  "21",
+  "24",
+  "04",
+  "19",
+  "05",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1799605.72
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 297,
+   "valorPremio": 1814.99
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11731,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 127278,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 679676,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2550,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 88392758.87,
+ "valorAcumuladoConcurso_0_5": 2017800.71,
+ "valorAcumuladoProximoConcurso": 2017800.71,
+ "valorArrecadado": 21017282.5,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

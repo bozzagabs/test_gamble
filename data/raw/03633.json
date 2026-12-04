@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3633,
+ "concursoEspecial": false,
+ "data": "11/03/2026",
+ "dataProximoConcurso": "12/03/2026",
+ "dezenas": [
+  "01",
+  "05",
+  "06",
+  "07",
+  "10",
+  "11",
+  "13",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "22",
+  "07",
+  "13",
+  "11",
+  "01",
+  "18",
+  "21",
+  "24",
+  "23",
+  "17",
+  "20",
+  "05",
+  "10",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TERESINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 2076050.22
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 363,
+   "valorPremio": 2124.07
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13563,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 174458,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 955394,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3634,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 79472425.67,
+ "valorAcumuladoConcurso_0_5": 940869.01,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 35478299.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

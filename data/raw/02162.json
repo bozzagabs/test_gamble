@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2162,
+ "concursoEspecial": false,
+ "data": "20/02/2021",
+ "dataProximoConcurso": "22/02/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "08",
+  "10",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "21",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "03",
+  "10",
+  "15",
+  "16",
+  "19",
+  "05",
+  "02",
+  "21",
+  "17",
+  "01",
+  "14",
+  "08",
+  "12",
+  "06",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPINA GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PB"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 648675.22
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 257,
+   "valorPremio": 1512.09
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8142,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 89750,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 469973,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2163,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 47414133.55,
+ "valorAcumuladoConcurso_0_5": 424316.07,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 14856290.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

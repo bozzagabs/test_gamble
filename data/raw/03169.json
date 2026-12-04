@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3169,
+ "concursoEspecial": false,
+ "data": "31/07/2024",
+ "dataProximoConcurso": "01/08/2024",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "07",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "19",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "21",
+  "06",
+  "14",
+  "16",
+  "19",
+  "10",
+  "24",
+  "15",
+  "07",
+  "11",
+  "23",
+  "13",
+  "03",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PIRANHAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1662351.79
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 191,
+   "valorPremio": 1824.91
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6503,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 80886,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 455416,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3170,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 114578137.19,
+ "valorAcumuladoConcurso_0_5": 2020063.59,
+ "valorAcumuladoProximoConcurso": 2020063.59,
+ "valorArrecadado": 17828193.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

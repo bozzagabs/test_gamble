@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 710,
+ "concursoEspecial": false,
+ "data": "02/02/2012",
+ "dataProximoConcurso": "06/02/2012",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "06",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "03",
+  "17",
+  "14",
+  "20",
+  "25",
+  "21",
+  "06",
+  "04",
+  "18",
+  "15",
+  "12",
+  "24",
+  "02",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em GAROPABA, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RECIFE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CARAZINHO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 933071.51
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 409,
+   "valorPremio": 1955.44
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22037,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 276241,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1509467,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 711,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20988121.25,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

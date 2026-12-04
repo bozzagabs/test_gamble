@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 392,
+ "concursoEspecial": false,
+ "data": "12/01/2009",
+ "dataProximoConcurso": "15/01/2009",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "20",
+  "21",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "23",
+  "02",
+  "18",
+  "20",
+  "03",
+  "17",
+  "21",
+  "11",
+  "25",
+  "15",
+  "10",
+  "04",
+  "14",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em POÇO VERDE, SE",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 457,
+   "valorPremio": 1397.41
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20303,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 254042,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1460896,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 393,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1490101.04,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 3000000.0
+}

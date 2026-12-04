@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2818,
+ "concursoEspecial": false,
+ "data": "22/05/2023",
+ "dataProximoConcurso": "23/05/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "01",
+  "11",
+  "04",
+  "09",
+  "07",
+  "05",
+  "13",
+  "03",
+  "02",
+  "14",
+  "12",
+  "10",
+  "24",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MARILENA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1242980.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 323,
+   "valorPremio": 1152.69
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23920,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 109012,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 592649,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2819,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 82261935.17,
+ "valorAcumuladoConcurso_0_5": 1879013.15,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19482465.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

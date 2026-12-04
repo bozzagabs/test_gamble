@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2946,
+ "concursoEspecial": false,
+ "data": "04/11/2023",
+ "dataProximoConcurso": "06/11/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "05",
+  "01",
+  "16",
+  "20",
+  "23",
+  "03",
+  "13",
+  "15",
+  "04",
+  "24",
+  "12",
+  "14",
+  "25",
+  "19",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "NAVEGANTES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MONTE APRAZIVEL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 750732.71
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 307,
+   "valorPremio": 1464.97
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8511,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 103362,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 580815,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2947,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 20350649.15,
+ "valorAcumuladoConcurso_0_5": 1809314.57,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19469808.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2971,
+ "concursoEspecial": false,
+ "data": "05/12/2023",
+ "dataProximoConcurso": "06/12/2023",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "10",
+  "16",
+  "25",
+  "12",
+  "02",
+  "21",
+  "05",
+  "14",
+  "01",
+  "20",
+  "17",
+  "15",
+  "18",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SAO SEBASTIAO DO MARANHAO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BOA VISTA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 4202372.7
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 662,
+   "valorPremio": 1618.98
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 25642,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 327635,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1791282,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2972,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 30988106.55,
+ "valorAcumuladoConcurso_0_5": 824432.8,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 62805498.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

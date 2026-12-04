@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2738,
+ "concursoEspecial": false,
+ "data": "11/02/2023",
+ "dataProximoConcurso": "13/02/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "12",
+  "14",
+  "19",
+  "21",
+  "20",
+  "15",
+  "03",
+  "10",
+  "01",
+  "04",
+  "24",
+  "25",
+  "16",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FATIMA DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "REGISTRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 784645.51
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 265,
+   "valorPremio": 1773.82
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9457,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 125097,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 697571,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2739,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 49271602.69,
+ "valorAcumuladoConcurso_0_5": 2085930.2,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19818057.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

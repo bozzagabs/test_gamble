@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3237,
+ "concursoEspecial": false,
+ "data": "05/11/2024",
+ "dataProximoConcurso": "06/11/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "13",
+  "16",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "18",
+  "10",
+  "16",
+  "06",
+  "01",
+  "02",
+  "11",
+  "09",
+  "07",
+  "05",
+  "13",
+  "21",
+  "24",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ALAGOINHAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 1395729.59
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 642,
+   "valorPremio": 1175.37
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17707,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 195114,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 962727,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3238,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 19848140.6,
+ "valorAcumuladoConcurso_0_5": 2227725.48,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 33341415.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

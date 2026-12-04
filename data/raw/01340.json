@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1340,
+ "concursoEspecial": false,
+ "data": "26/03/2016",
+ "dataProximoConcurso": "28/03/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "07",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "13",
+  "16",
+  "09",
+  "19",
+  "05",
+  "18",
+  "04",
+  "12",
+  "07",
+  "14",
+  "17",
+  "22",
+  "01",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CANELA, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAITITÉ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITABIRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BARRA MANSA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 1193709.44
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 408,
+   "valorPremio": 1821.19
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15710,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 184855,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 974772,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1341,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 34161470.7,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21701310.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

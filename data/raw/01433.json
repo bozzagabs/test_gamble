@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1433,
+ "concursoEspecial": false,
+ "data": "09/11/2016",
+ "dataProximoConcurso": "11/11/2016",
+ "dezenas": [
+  "03",
+  "06",
+  "07",
+  "09",
+  "10",
+  "12",
+  "14",
+  "15",
+  "16",
+  "18",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "14",
+  "23",
+  "09",
+  "22",
+  "06",
+  "20",
+  "12",
+  "15",
+  "25",
+  "03",
+  "07",
+  "10",
+  "24",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em POÇOS DE CALDAS, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MANAUS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "AM"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CARAPICUIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TAQUARITINGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 574057.4
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 505,
+   "valorPremio": 1499.0
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18120,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 203594,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 990252,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1434,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 10833662.53,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22462088.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

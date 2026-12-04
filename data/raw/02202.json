@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2202,
+ "concursoEspecial": false,
+ "data": "09/04/2021",
+ "dataProximoConcurso": "10/04/2021",
+ "dezenas": [
+  "01",
+  "05",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "20",
+  "25",
+  "22",
+  "21",
+  "14",
+  "16",
+  "17",
+  "24",
+  "05",
+  "13",
+  "09",
+  "10",
+  "15",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTA RITA DO SAPUCAI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "LAPA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 847453.91
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 317,
+   "valorPremio": 1380.4
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12026,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 158598,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 904329,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2203,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 60670417.93,
+ "valorAcumuladoConcurso_0_5": 546744.45,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 25875275.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

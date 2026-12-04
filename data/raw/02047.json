@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2047,
+ "concursoEspecial": false,
+ "data": "02/10/2020",
+ "dataProximoConcurso": "03/10/2020",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "15",
+  "16",
+  "18",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "23",
+  "21",
+  "12",
+  "04",
+  "16",
+  "18",
+  "11",
+  "05",
+  "08",
+  "20",
+  "02",
+  "07",
+  "03",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "NITEROI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PARAISO DO TOCANTINS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "TO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 706617.17
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 468,
+   "valorPremio": 904.52
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13807,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 147195,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 740380,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2048,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 5473246.52,
+ "valorAcumuladoConcurso_0_5": 1401985.93,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20242965.0,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

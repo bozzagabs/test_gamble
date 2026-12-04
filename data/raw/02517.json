@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2517,
+ "concursoEspecial": false,
+ "data": "10/05/2022",
+ "dataProximoConcurso": "11/05/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "09",
+  "10",
+  "12",
+  "14",
+  "15",
+  "16",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "06",
+  "15",
+  "23",
+  "03",
+  "01",
+  "24",
+  "12",
+  "14",
+  "05",
+  "10",
+  "09",
+  "20",
+  "16",
+  "21"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FLORIANOPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 701852.2
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 335,
+   "valorPremio": 1255.11
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11045,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 131826,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 647876,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2518,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 75651502.38,
+ "valorAcumuladoConcurso_0_5": 1751672.08,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18611550.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

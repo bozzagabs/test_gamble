@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2,
+ "concursoEspecial": false,
+ "data": "06/10/2003",
+ "dataProximoConcurso": "13/10/2003",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "19",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "15",
+  "05",
+  "04",
+  "12",
+  "16",
+  "20",
+  "06",
+  "11",
+  "19",
+  "24",
+  "01",
+  "09",
+  "13",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em GUARAÇAÍ, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "ESTIMATIVA DE PRÊMIO PARA O PRÓXIMO CONCURSO (15 ACERTOS): R$500.000,00",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 596323.7
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 184,
+   "valorPremio": 1388.95
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 6232,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 81252,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 478188,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 3,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

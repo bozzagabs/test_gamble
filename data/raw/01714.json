@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1714,
+ "concursoEspecial": false,
+ "data": "21/09/2018",
+ "dataProximoConcurso": "24/09/2018",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "14",
+  "15",
+  "18",
+  "19",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "18",
+  "06",
+  "10",
+  "08",
+  "05",
+  "19",
+  "23",
+  "15",
+  "21",
+  "14",
+  "24",
+  "07",
+  "03",
+  "01",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em OLIVEIRA, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "Curitiba",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "OSASCO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1197030.64
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 313,
+   "valorPremio": 2353.47
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14016,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 190525,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1109154,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1715,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 2795849.38,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 26535178.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

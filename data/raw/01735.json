@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1735,
+ "concursoEspecial": false,
+ "data": "09/11/2018",
+ "dataProximoConcurso": "12/11/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "06",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "06",
+  "14",
+  "19",
+  "21",
+  "10",
+  "24",
+  "01",
+  "03",
+  "15",
+  "25",
+  "12",
+  "20",
+  "23",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MANHUMIRIM, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2160047.21
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 652,
+   "valorPremio": 1456.24
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17668,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 198113,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1106768,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1736,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 12143053.22,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 25635240.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

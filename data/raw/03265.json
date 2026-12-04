@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3265,
+ "concursoEspecial": false,
+ "data": "10/12/2024",
+ "dataProximoConcurso": "11/12/2024",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "13",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "23",
+  "13",
+  "02",
+  "10",
+  "06",
+  "03",
+  "05",
+  "24",
+  "07",
+  "15",
+  "19",
+  "16",
+  "08",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 782836.91
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 292,
+   "valorPremio": 1606.09
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9078,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 107467,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 566285,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3266,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 32977773.68,
+ "valorAcumuladoConcurso_0_5": 1472706.34,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19564278.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

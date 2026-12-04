@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2975,
+ "concursoEspecial": false,
+ "data": "09/12/2023",
+ "dataProximoConcurso": "11/12/2023",
+ "dezenas": [
+  "05",
+  "08",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "20",
+  "18",
+  "17",
+  "08",
+  "22",
+  "05",
+  "15",
+  "11",
+  "16",
+  "13",
+  "21",
+  "24",
+  "14",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PLANALTINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 4088381.21
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 277,
+   "valorPremio": 1955.53
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20621,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 120196,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 732007,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2976,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 32778328.03,
+ "valorAcumuladoConcurso_0_5": 2017913.76,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 28617246.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

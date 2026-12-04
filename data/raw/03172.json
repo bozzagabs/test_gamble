@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3172,
+ "concursoEspecial": false,
+ "data": "03/08/2024",
+ "dataProximoConcurso": "05/08/2024",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "19",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "11",
+  "15",
+  "12",
+  "14",
+  "17",
+  "05",
+  "06",
+  "23",
+  "08",
+  "25",
+  "04",
+  "19",
+  "09",
+  "13"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CRUZEIRO DO SUL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BOA VISTA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 684189.64
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 356,
+   "valorPremio": 1151.35
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11492,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 120614,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 628202,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3173,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 115953701.45,
+ "valorAcumuladoConcurso_0_5": 510084.66,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20102163.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

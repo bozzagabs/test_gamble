@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2045,
+ "concursoEspecial": false,
+ "data": "30/09/2020",
+ "dataProximoConcurso": "01/10/2020",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "09",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "09",
+  "17",
+  "15",
+  "12",
+  "18",
+  "19",
+  "24",
+  "05",
+  "03",
+  "21",
+  "13",
+  "16",
+  "01",
+  "20"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BRASILIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 3033086.77
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 285,
+   "valorPremio": 1352.68
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11759,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 157828,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 890473,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2046,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 4869475.0,
+ "valorAcumuladoConcurso_0_5": 999471.6,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 24362207.5,
+ "valorEstimadoProximoConcurso": 1200000.0
+}

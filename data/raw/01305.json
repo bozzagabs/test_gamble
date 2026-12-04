@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1305,
+ "concursoEspecial": false,
+ "data": "02/01/2016",
+ "dataProximoConcurso": "04/01/2016",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "11",
+  "12",
+  "13",
+  "15",
+  "17",
+  "20",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "07",
+  "04",
+  "15",
+  "20",
+  "12",
+  "17",
+  "08",
+  "02",
+  "06",
+  "25",
+  "23",
+  "11",
+  "05",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em MANHUMIRIM, MG",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 151,
+   "valorPremio": 1480.97
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 5886,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 80509,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 468054,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1306,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 20119623.62,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 726785.5,
+ "valorArrecadado": 9612498.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2721,
+ "concursoEspecial": false,
+ "data": "23/01/2023",
+ "dataProximoConcurso": "24/01/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "12",
+  "18",
+  "14",
+  "10",
+  "03",
+  "05",
+  "20",
+  "21",
+  "25",
+  "13",
+  "11",
+  "08",
+  "19",
+  "16",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CURITIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "PONTA GROSSA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 360372.82
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 379,
+   "valorPremio": 854.45
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15300,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 178391,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 787779,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2722,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 42462491.22,
+ "valorAcumuladoConcurso_0_5": 174373.95,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19830130.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

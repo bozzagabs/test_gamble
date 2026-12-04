@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 3507,
+ "concursoEspecial": false,
+ "data": "08/10/2025",
+ "dataProximoConcurso": "09/10/2025",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "12",
+  "24",
+  "10",
+  "18",
+  "22",
+  "09",
+  "17",
+  "21",
+  "07",
+  "02",
+  "25",
+  "11",
+  "03",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "VITORIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "LUZIANIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SANTANA DE PARNAIBA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 351719.6
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 353,
+   "valorPremio": 1193.81
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10123,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 110276,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 547541,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3508,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 12386141.85,
+ "valorAcumuladoConcurso_0_5": 2047094.26,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20490092.0,
+ "valorEstimadoProximoConcurso": 1800000.0
+}

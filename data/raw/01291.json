@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1291,
+ "concursoEspecial": false,
+ "data": "30/11/2015",
+ "dataProximoConcurso": "02/12/2015",
+ "dezenas": [
+  "01",
+  "06",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "24",
+  "15",
+  "19",
+  "10",
+  "21",
+  "18",
+  "12",
+  "16",
+  "06",
+  "20",
+  "08",
+  "11",
+  "01",
+  "13",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em JI-PARANÁ, RO",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 360,
+   "valorPremio": 2132.72
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14360,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 208756,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1175327,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1292,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 14784195.65,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 4307743.98,
+ "valorArrecadado": 27585058.0,
+ "valorEstimadoProximoConcurso": 7500000.0
+}

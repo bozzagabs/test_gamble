@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3645,
+ "concursoEspecial": false,
+ "data": "25/03/2026",
+ "dataProximoConcurso": "26/03/2026",
+ "dezenas": [
+  "01",
+  "03",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "15",
+  "17",
+  "18",
+  "19",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "07",
+  "15",
+  "19",
+  "03",
+  "06",
+  "17",
+  "21",
+  "18",
+  "10",
+  "13",
+  "08",
+  "12",
+  "01",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CATALAO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1399315.17
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 211,
+   "valorPremio": 1986.49
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8400,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 107799,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 538752,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3646,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 85228783.16,
+ "valorAcumuladoConcurso_0_5": 1620451.66,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20092894.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

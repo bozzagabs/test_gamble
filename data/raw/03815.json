@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 3815,
+ "concursoEspecial": false,
+ "data": "27/10/2026",
+ "dataProximoConcurso": "28/10/2026",
+ "dezenas": [
+  "03",
+  "05",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "15",
+  "09",
+  "05",
+  "12",
+  "06",
+  "16",
+  "25",
+  "23",
+  "13",
+  "17",
+  "03",
+  "19",
+  "11",
+  "14"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRUSQUE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "IPORA DO OESTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 432535.38
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 200,
+   "valorPremio": 1943.41
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7753,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 98892,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 517428,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3816,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 16362446.7,
+ "valorAcumuladoConcurso_0_5": 1628026.22,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18880372.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

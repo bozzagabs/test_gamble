@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2532,
+ "concursoEspecial": false,
+ "data": "27/05/2022",
+ "dataProximoConcurso": "28/05/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "18",
+  "16",
+  "03",
+  "09",
+  "25",
+  "13",
+  "17",
+  "14",
+  "04",
+  "22",
+  "12",
+  "01",
+  "10",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BAURU",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1590952.14
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 192,
+   "valorPremio": 1737.43
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8196,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 102310,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 598280,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2533,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 81857709.5,
+ "valorAcumuladoConcurso_0_5": 838652.69,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18189592.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 3786,
+ "concursoEspecial": false,
+ "data": "22/09/2026",
+ "dataProximoConcurso": "23/09/2026",
+ "dezenas": [
+  "01",
+  "03",
+  "06",
+  "07",
+  "08",
+  "09",
+  "12",
+  "13",
+  "14",
+  "16",
+  "18",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "03",
+  "13",
+  "12",
+  "24",
+  "16",
+  "08",
+  "21",
+  "09",
+  "23",
+  "07",
+  "01",
+  "25",
+  "14",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FORTALEZA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1490773.81
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 191,
+   "valorPremio": 2337.93
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7356,
+   "valorPremio": 35.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 85249,
+   "valorPremio": 14.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 451418,
+   "valorPremio": 7.0
+  }
+ ],
+ "proximoConcurso": 3787,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 2610654.43,
+ "valorAcumuladoConcurso_0_5": 1740436.21,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18373680.5,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

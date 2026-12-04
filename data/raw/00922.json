@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 922,
+ "concursoEspecial": false,
+ "data": "24/06/2013",
+ "dataProximoConcurso": "26/06/2013",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "12",
+  "15",
+  "16",
+  "17",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "02",
+  "17",
+  "21",
+  "08",
+  "12",
+  "04",
+  "09",
+  "05",
+  "20",
+  "06",
+  "22",
+  "16",
+  "24",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTA TERESA, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1488198.17
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 427,
+   "valorPremio": 1531.97
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15537,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 183545,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 984851,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 923,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 43126355.56,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15549668.75,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

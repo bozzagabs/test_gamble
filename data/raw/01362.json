@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1362,
+ "concursoEspecial": false,
+ "data": "16/05/2016",
+ "dataProximoConcurso": "18/05/2016",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "06",
+  "09",
+  "22",
+  "12",
+  "01",
+  "04",
+  "03",
+  "25",
+  "21",
+  "24",
+  "11",
+  "10",
+  "23",
+  "16"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Caixa Loterias em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TANGARÁ DA SERRA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MT"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BARRA FUNDA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1041679.46
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 325,
+   "valorPremio": 1972.41
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11719,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 155593,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 884422,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1363,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 42819027.99,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22135598.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

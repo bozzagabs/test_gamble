@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 975,
+ "concursoEspecial": false,
+ "data": "30/10/2013",
+ "dataProximoConcurso": "01/11/2013",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "06",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "19",
+  "20",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "12",
+  "06",
+  "10",
+  "16",
+  "19",
+  "02",
+  "20",
+  "04",
+  "01",
+  "17",
+  "24",
+  "14",
+  "13",
+  "07"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em REDENÇÃO DA SERRA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "MARÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 833166.32
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 401,
+   "valorPremio": 1278.6
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16544,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 229031,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1232404,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 976,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 8973695.46,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18390261.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

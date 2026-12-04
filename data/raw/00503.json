@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 503,
+ "concursoEspecial": false,
+ "data": "08/02/2010",
+ "dataProximoConcurso": "11/02/2010",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "20",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "02",
+  "14",
+  "12",
+  "03",
+  "17",
+  "05",
+  "07",
+  "20",
+  "25",
+  "11",
+  "15",
+  "21",
+  "24",
+  "04"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTOS, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "GOIÂNIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 422012.08
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 597,
+   "valorPremio": 1298.36
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 38355,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 269717,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1289118,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 504,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17343740.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

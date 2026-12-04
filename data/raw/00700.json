@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 700,
+ "concursoEspecial": false,
+ "data": "29/12/2011",
+ "dataProximoConcurso": "02/01/2012",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "21",
+  "25",
+  "01",
+  "22",
+  "18",
+  "13",
+  "02",
+  "16",
+  "06",
+  "07",
+  "14",
+  "08",
+  "19",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em PIRAPORA, MG",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 397,
+   "valorPremio": 2543.83
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15486,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 216236,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1356770,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 701,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2356429.8,
+ "valorArrecadado": 21526365.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

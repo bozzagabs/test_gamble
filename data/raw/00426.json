@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 426,
+ "concursoEspecial": false,
+ "data": "14/05/2009",
+ "dataProximoConcurso": "18/05/2009",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "15",
+  "16",
+  "18",
+  "19",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "06",
+  "15",
+  "16",
+  "24",
+  "19",
+  "11",
+  "25",
+  "03",
+  "05",
+  "10",
+  "04",
+  "18",
+  "02",
+  "22",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SÃO PEDRO DA ALDEIA, RJ",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "AS APOSTAS GANHADORAS DE 15 ACERTOS FORAM REALIZADAS EM CAMPINAS/SP E ITANHANDU/MG.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 726104.9
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 951,
+   "valorPremio": 934.91
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 25317,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 292035,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1325120,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 427,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 262,
+ "concursoEspecial": false,
+ "data": "11/10/2007",
+ "dataProximoConcurso": "15/10/2007",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "07",
+  "08",
+  "09",
+  "12",
+  "13",
+  "14",
+  "15",
+  "17",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "08",
+  "21",
+  "12",
+  "20",
+  "03",
+  "14",
+  "13",
+  "07",
+  "09",
+  "24",
+  "15",
+  "23",
+  "04",
+  "17",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CHAPECÓ, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Ganhador de 15 acertos: Ibaiti/PR.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1189723.12
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 461,
+   "valorPremio": 1106.03
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 23646,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 215284,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1197030,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 263,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1100000.0
+}

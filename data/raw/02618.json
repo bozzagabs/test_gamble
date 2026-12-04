@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2618,
+ "concursoEspecial": false,
+ "data": "20/09/2022",
+ "dataProximoConcurso": "21/09/2022",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "11",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "16",
+  "04",
+  "17",
+  "20",
+  "18",
+  "19",
+  "09",
+  "03",
+  "02",
+  "05",
+  "01",
+  "07",
+  "06",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1644717.11
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 162,
+   "valorPremio": 2128.77
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7027,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 78696,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 504196,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2619,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 3120673.97,
+ "valorAcumuladoConcurso_0_5": 2080449.24,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16778052.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

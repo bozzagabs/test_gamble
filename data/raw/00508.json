@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 508,
+ "concursoEspecial": false,
+ "data": "25/02/2010",
+ "dataProximoConcurso": "01/03/2010",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "15",
+  "19",
+  "08",
+  "05",
+  "02",
+  "07",
+  "09",
+  "03",
+  "25",
+  "06",
+  "16",
+  "24",
+  "18",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em FLORIANÓPOLIS, SC",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "Manhumirim",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Teresina",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Santa Vitória do Palmar",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 2,
+   "municipio": "SÃO PAULO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 5,
+   "valorPremio": 281746.45
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 495,
+   "valorPremio": 1219.68
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19303,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 229983,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1116568,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 509,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16032995.0,
+ "valorEstimadoProximoConcurso": 1400000.0
+}

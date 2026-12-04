@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 492,
+ "concursoEspecial": false,
+ "data": "31/12/2009",
+ "dataProximoConcurso": "04/01/2010",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "08",
+  "11",
+  "12",
+  "14",
+  "15",
+  "18",
+  "19",
+  "21",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "03",
+  "11",
+  "01",
+  "12",
+  "08",
+  "24",
+  "06",
+  "02",
+  "04",
+  "14",
+  "21",
+  "19",
+  "25",
+  "18"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em TRAMANDAÍ, RS",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPO GRANDE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "JOINVILLE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 571428.57
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 273,
+   "valorPremio": 1794.13
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10832,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 147080,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 784911,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 493,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 11734530.0,
+ "valorEstimadoProximoConcurso": 1000000.0
+}

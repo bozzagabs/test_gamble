@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 551,
+ "concursoEspecial": false,
+ "data": "26/07/2010",
+ "dataProximoConcurso": "29/07/2010",
+ "dezenas": [
+  "03",
+  "07",
+  "08",
+  "10",
+  "12",
+  "13",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "10",
+  "12",
+  "20",
+  "19",
+  "13",
+  "18",
+  "24",
+  "16",
+  "21",
+  "14",
+  "08",
+  "22",
+  "03",
+  "07",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em ARUANÃ, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "ITABUNA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TOLEDO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ARIQUEMES",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO BERNARDO DO CAMPO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 1006624.34
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 516,
+   "valorPremio": 1842.71
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19374,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 251668,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1412653,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 552,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21717697.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

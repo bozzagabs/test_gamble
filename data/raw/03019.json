@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3019,
+ "concursoEspecial": false,
+ "data": "01/02/2024",
+ "dataProximoConcurso": "02/02/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "06",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21"
+ ],
+ "dezenasOrdemSorteio": [
+  "17",
+  "02",
+  "20",
+  "09",
+  "13",
+  "18",
+  "01",
+  "11",
+  "12",
+  "04",
+  "06",
+  "16",
+  "10",
+  "21",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TIANGUA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "CE"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RECIFE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 870251.6
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 198,
+   "valorPremio": 1843.15
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7626,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 93529,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 554156,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3020,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 51544882.48,
+ "valorAcumuladoConcurso_0_5": 2181222.54,
+ "valorAcumuladoProximoConcurso": 2181222.54,
+ "valorArrecadado": 20037924.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

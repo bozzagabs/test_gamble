@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 2118,
+ "concursoEspecial": false,
+ "data": "28/12/2020",
+ "dataProximoConcurso": "29/12/2020",
+ "dezenas": [
+  "03",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "19",
+  "18",
+  "09",
+  "14",
+  "22",
+  "10",
+  "25",
+  "11",
+  "12",
+  "08",
+  "03",
+  "17",
+  "20",
+  "16",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JURUAIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAOCARA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO JOSE DOS CAMPOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 540313.5
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 294,
+   "valorPremio": 1651.48
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 9451,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 132554,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 679753,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2119,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 30721657.78,
+ "valorAcumuladoConcurso_0_5": 1855128.06,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20058745.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

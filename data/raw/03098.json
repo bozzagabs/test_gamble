@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 3098,
+ "concursoEspecial": false,
+ "data": "08/05/2024",
+ "dataProximoConcurso": "09/05/2024",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "19",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "05",
+  "15",
+  "02",
+  "24",
+  "06",
+  "14",
+  "16",
+  "13",
+  "10",
+  "08",
+  "19",
+  "03",
+  "21",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JUAZEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PONTAL DO PARANA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 1872955.07
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 524,
+   "valorPremio": 1422.83
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17542,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 185491,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 961344,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 3099,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 86246844.53,
+ "valorAcumuladoConcurso_0_5": 2128596.88,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 32884305.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

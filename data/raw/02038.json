@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2038,
+ "concursoEspecial": false,
+ "data": "22/09/2020",
+ "dataProximoConcurso": "23/09/2020",
+ "dezenas": [
+  "01",
+  "03",
+  "05",
+  "07",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "18",
+  "19",
+  "20",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "18",
+  "07",
+  "03",
+  "14",
+  "12",
+  "11",
+  "17",
+  "24",
+  "01",
+  "19",
+  "15",
+  "20",
+  "05",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "MARINGA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 977219.58
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 435,
+   "valorPremio": 672.9
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 10964,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 118988,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 597314,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2039,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 2573514.72,
+ "valorAcumuladoConcurso_0_5": 1715676.41,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15460687.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

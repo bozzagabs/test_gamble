@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1650,
+ "concursoEspecial": false,
+ "data": "16/04/2018",
+ "dataProximoConcurso": "18/04/2018",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "08",
+  "10",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "04",
+  "13",
+  "14",
+  "22",
+  "25",
+  "03",
+  "16",
+  "10",
+  "20",
+  "17",
+  "15",
+  "18",
+  "05",
+  "19",
+  "08"
+ ],
+ "estadosPremiados": [],
+ "local": "Espaço Loterias Caixa em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 364,
+   "valorPremio": 1583.01
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14308,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 201728,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1138409,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1651,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 43016141.77,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 1872697.38,
+ "valorArrecadado": 24382038.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

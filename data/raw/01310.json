@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 1310,
+ "concursoEspecial": false,
+ "data": "13/01/2016",
+ "dataProximoConcurso": "15/01/2016",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "15",
+  "17",
+  "18",
+  "19",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "23",
+  "19",
+  "10",
+  "04",
+  "17",
+  "08",
+  "18",
+  "15",
+  "05",
+  "01",
+  "21",
+  "07",
+  "03",
+  "02",
+  "11"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em SERRA, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CONTAGEM",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "TRÊS PASSOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 758990.85
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 391,
+   "valorPremio": 1706.5
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17284,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 220783,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1084752,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1311,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 22160569.83,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22577480.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

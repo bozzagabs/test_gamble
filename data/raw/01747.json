@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1747,
+ "concursoEspecial": false,
+ "data": "07/12/2018",
+ "dataProximoConcurso": "10/12/2018",
+ "dezenas": [
+  "01",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "13",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "21",
+  "10",
+  "16",
+  "13",
+  "15",
+  "08",
+  "17",
+  "07",
+  "01",
+  "04",
+  "25",
+  "05",
+  "06",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTO ANASTÁCIO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "RECIFE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PE"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2215211.1
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 400,
+   "valorPremio": 1704.01
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17366,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 221733,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1220533,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1748,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 18248629.76,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 27386640.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

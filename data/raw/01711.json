@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1711,
+ "concursoEspecial": false,
+ "data": "14/09/2018",
+ "dataProximoConcurso": "17/09/2018",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "14",
+  "18",
+  "08",
+  "23",
+  "19",
+  "05",
+  "03",
+  "04",
+  "21",
+  "13",
+  "20",
+  "02",
+  "01",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SERRA NEGRA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "COLATINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "ES"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "RIO DE JANEIRO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Canal Eletrônico",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "XX"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 490147.46
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 617,
+   "valorPremio": 1047.56
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 22062,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 279137,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1389728,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1712,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 1259034.8,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 26447934.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

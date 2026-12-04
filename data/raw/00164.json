@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 164,
+ "concursoEspecial": false,
+ "data": "30/10/2006",
+ "dataProximoConcurso": "03/11/2006",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "05",
+  "06",
+  "08",
+  "10",
+  "11",
+  "14",
+  "15",
+  "18",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "11",
+  "14",
+  "05",
+  "15",
+  "10",
+  "02",
+  "06",
+  "21",
+  "18",
+  "03",
+  "24",
+  "08",
+  "23",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CACOAL, RO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 03/11/2006: R$900.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1166134.45
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 350,
+   "valorPremio": 1427.92
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 14833,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 215986,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1200787,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 165,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

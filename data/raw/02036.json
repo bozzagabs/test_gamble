@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2036,
+ "concursoEspecial": false,
+ "data": "19/09/2020",
+ "dataProximoConcurso": "21/09/2020",
+ "dezenas": [
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "11",
+  "12",
+  "13",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "22",
+  "07",
+  "19",
+  "25",
+  "11",
+  "08",
+  "17",
+  "05",
+  "18",
+  "06",
+  "13",
+  "21",
+  "04",
+  "12",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FRUTAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "ITAPEMA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 612268.82
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 281,
+   "valorPremio": 1305.32
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7594,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 89139,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 490671,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2037,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 1911823.79,
+ "valorAcumuladoConcurso_0_5": 1274549.14,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 14662307.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2265,
+ "concursoEspecial": false,
+ "data": "25/06/2021",
+ "dataProximoConcurso": "26/06/2021",
+ "dezenas": [
+  "02",
+  "04",
+  "05",
+  "07",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20",
+  "22"
+ ],
+ "dezenasOrdemSorteio": [
+  "09",
+  "19",
+  "20",
+  "22",
+  "12",
+  "16",
+  "05",
+  "04",
+  "07",
+  "14",
+  "13",
+  "10",
+  "02",
+  "18",
+  "15"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PETROPOLIS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 562913.38
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 460,
+   "valorPremio": 733.1
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13795,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 137802,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 672255,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2266,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 83564593.87,
+ "valorAcumuladoConcurso_0_5": 1034222.67,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17712205.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

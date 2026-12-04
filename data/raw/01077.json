@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1077,
+ "concursoEspecial": false,
+ "data": "04/07/2014",
+ "dataProximoConcurso": "07/07/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "05",
+  "06",
+  "07",
+  "08",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "19",
+  "20",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "19",
+  "12",
+  "13",
+  "02",
+  "05",
+  "08",
+  "24",
+  "07",
+  "15",
+  "06",
+  "21",
+  "14",
+  "10",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em EUNÁPOLIS, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "JEQUIÉ",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SALVADOR",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 532018.11
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 549,
+   "valorPremio": 1277.89
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15166,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 178761,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1020398,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1078,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 47539084.06,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17876455.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

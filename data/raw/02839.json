@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2839,
+ "concursoEspecial": false,
+ "data": "16/06/2023",
+ "dataProximoConcurso": "17/06/2023",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "06",
+  "10",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "20",
+  "21",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "10",
+  "17",
+  "03",
+  "16",
+  "05",
+  "01",
+  "04",
+  "18",
+  "24",
+  "13",
+  "12",
+  "21",
+  "20",
+  "06"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "CANAL ELETRONICO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "--"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CONCEICAO DO COITE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 592289.42
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 213,
+   "valorPremio": 1749.15
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8816,
+   "valorPremio": 30.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 111833,
+   "valorPremio": 12.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 616752,
+   "valorPremio": 6.0
+  }
+ ],
+ "proximoConcurso": 2840,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 92428420.59,
+ "valorAcumuladoConcurso_0_5": 2826012.03,
+ "valorAcumuladoProximoConcurso": 2826012.03,
+ "valorArrecadado": 21686631.0,
+ "valorEstimadoProximoConcurso": 4500000.0
+}

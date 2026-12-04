@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 2629,
+ "concursoEspecial": false,
+ "data": "03/10/2022",
+ "dataProximoConcurso": "04/10/2022",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "19",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "12",
+  "05",
+  "19",
+  "25",
+  "06",
+  "22",
+  "13",
+  "09",
+  "10",
+  "02",
+  "07",
+  "14",
+  "04",
+  "03"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "VARGINHA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1256773.87
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 310,
+   "valorPremio": 1214.36
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8944,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 114452,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 629866,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2630,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 7129790.99,
+ "valorAcumuladoConcurso_0_5": 2134324.32,
+ "valorAcumuladoProximoConcurso": 2134324.32,
+ "valorArrecadado": 17100905.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

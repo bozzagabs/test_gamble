@@ -1,0 +1,112 @@
+{
+ "acumulou": false,
+ "concurso": 1351,
+ "concursoEspecial": false,
+ "data": "20/04/2016",
+ "dataProximoConcurso": "22/04/2016",
+ "dezenas": [
+  "02",
+  "04",
+  "06",
+  "07",
+  "10",
+  "11",
+  "13",
+  "17",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "13",
+  "06",
+  "25",
+  "23",
+  "17",
+  "02",
+  "24",
+  "10",
+  "21",
+  "20",
+  "11",
+  "04",
+  "22",
+  "19"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em UMUARAMA, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "CAMAÇARI",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "BA"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "BRASÍLIA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "FRANCISCO BELTRÃO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 3,
+   "valorPremio": 480671.98
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 550,
+   "valorPremio": 1152.46
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 17889,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 197896,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 948466,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1352,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 38244063.2,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 20540312.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

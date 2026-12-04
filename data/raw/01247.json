@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1247,
+ "concursoEspecial": false,
+ "data": "12/08/2015",
+ "dataProximoConcurso": "14/08/2015",
+ "dezenas": [
+  "02",
+  "03",
+  "07",
+  "08",
+  "09",
+  "11",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "11",
+  "24",
+  "19",
+  "15",
+  "25",
+  "20",
+  "03",
+  "09",
+  "08",
+  "16",
+  "07",
+  "02",
+  "17",
+  "18",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em ARACRUZ, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "Ribeirão Preto",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2046541.05
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 382,
+   "valorPremio": 1648.44
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 12027,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 162180,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 984772,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1248,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 59620781.43,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 22660508.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

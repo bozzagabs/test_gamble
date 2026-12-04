@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 1122,
+ "concursoEspecial": false,
+ "data": "22/10/2014",
+ "dataProximoConcurso": "24/10/2014",
+ "dezenas": [
+  "02",
+  "03",
+  "07",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "16",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "16",
+  "03",
+  "21",
+  "07",
+  "11",
+  "12",
+  "13",
+  "02",
+  "19",
+  "24",
+  "10",
+  "25",
+  "14",
+  "20",
+  "23"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em NOVA VENÉCIA, ES",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BURITI ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CORONEL VIVIDA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "PORTO ALEGRE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RS"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO JOSÉ DOS CAMPOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 428378.51
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 507,
+   "valorPremio": 1485.58
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 19267,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 242287,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1252543,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1123,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 8430924.84,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21050664.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

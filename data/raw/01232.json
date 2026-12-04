@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1232,
+ "concursoEspecial": false,
+ "data": "08/07/2015",
+ "dataProximoConcurso": "10/07/2015",
+ "dezenas": [
+  "02",
+  "03",
+  "05",
+  "06",
+  "09",
+  "10",
+  "13",
+  "14",
+  "15",
+  "16",
+  "19",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "15",
+  "25",
+  "05",
+  "24",
+  "13",
+  "23",
+  "03",
+  "10",
+  "06",
+  "19",
+  "09",
+  "16",
+  "14",
+  "21",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "CAMINHÃO DA SORTE em IPAMERI, GO",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "BELO HORIZONTE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1730536.94
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 547,
+   "valorPremio": 1390.63
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16521,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 192970,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1001460,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1233,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 53332006.15,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 21998154.0,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

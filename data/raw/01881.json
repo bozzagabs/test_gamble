@@ -1,0 +1,87 @@
+{
+ "acumulou": true,
+ "concurso": 1881,
+ "concursoEspecial": false,
+ "data": "23/10/2019",
+ "dataProximoConcurso": "25/10/2019",
+ "dezenas": [
+  "01",
+  "03",
+  "04",
+  "05",
+  "10",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "03",
+  "17",
+  "10",
+  "01",
+  "21",
+  "24",
+  "04",
+  "19",
+  "15",
+  "16",
+  "05",
+  "23",
+  "18",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": " em SÃO PAULO, SP",
+ "localGanhadores": [],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 0,
+   "valorPremio": 0.0
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 320,
+   "valorPremio": 2268.81
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 13935,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 208276,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1249918,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1882,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 10864382.7,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 2359563.43,
+ "valorArrecadado": 27982546.0,
+ "valorEstimadoProximoConcurso": 5000000.0
+}

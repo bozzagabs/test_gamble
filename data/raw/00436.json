@@ -1,0 +1,120 @@
+{
+ "acumulou": false,
+ "concurso": 436,
+ "concursoEspecial": false,
+ "data": "18/06/2009",
+ "dataProximoConcurso": "22/06/2009",
+ "dezenas": [
+  "03",
+  "04",
+  "06",
+  "07",
+  "10",
+  "13",
+  "14",
+  "15",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "20",
+  "03",
+  "15",
+  "25",
+  "07",
+  "23",
+  "04",
+  "06",
+  "21",
+  "19",
+  "13",
+  "10",
+  "14",
+  "18",
+  "22"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CAMPINA GRANDE, PB",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "FORMOSA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "GO"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "APERIBE",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RJ"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CASTILHO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SÃO BERNARDO DO CAMPO",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 4,
+   "valorPremio": 375002.23
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 566,
+   "valorPremio": 1135.8
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 18007,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 221994,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1270949,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 437,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 15155196.0,
+ "valorEstimadoProximoConcurso": 1600000.0
+}

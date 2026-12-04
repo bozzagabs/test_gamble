@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 205,
+ "concursoEspecial": false,
+ "data": "26/03/2007",
+ "dataProximoConcurso": "29/03/2007",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "09",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "21",
+  "22",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "04",
+  "18",
+  "12",
+  "22",
+  "10",
+  "02",
+  "16",
+  "17",
+  "11",
+  "03",
+  "15",
+  "25",
+  "14",
+  "09"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Uberlândia, MG",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 29/03/2007: R$1.000.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1651759.41
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 322,
+   "valorPremio": 2198.44
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11225,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 159125,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 963861,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 206,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

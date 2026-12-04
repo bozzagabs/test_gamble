@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1075,
+ "concursoEspecial": false,
+ "data": "30/06/2014",
+ "dataProximoConcurso": "02/07/2014",
+ "dezenas": [
+  "01",
+  "02",
+  "06",
+  "09",
+  "10",
+  "12",
+  "15",
+  "16",
+  "17",
+  "18",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "21",
+  "15",
+  "16",
+  "24",
+  "06",
+  "17",
+  "01",
+  "18",
+  "22",
+  "12",
+  "02",
+  "23",
+  "25",
+  "09",
+  "10"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em EUNÁPOLIS, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "Florianópolis",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SC"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1956340.53
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 463,
+   "valorPremio": 1300.11
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 11267,
+   "valorPremio": 15.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 162575,
+   "valorPremio": 6.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 978847,
+   "valorPremio": 3.0
+  }
+ ],
+ "proximoConcurso": 1076,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 46739044.13,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19038640.5,
+ "valorEstimadoProximoConcurso": 1700000.0
+}

@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 2282,
+ "concursoEspecial": false,
+ "data": "15/07/2021",
+ "dataProximoConcurso": "16/07/2021",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "18",
+  "20",
+  "21",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "14",
+  "23",
+  "24",
+  "12",
+  "10",
+  "06",
+  "05",
+  "02",
+  "11",
+  "04",
+  "21",
+  "18",
+  "13",
+  "20",
+  "01"
+ ],
+ "estadosPremiados": [],
+ "local": "ESPAÇO LOTERIAS CAIXA em SÃO PAULO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "TERESINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PI"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "SAO JOSE DOS CAMPOS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 605706.2
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 229,
+   "valorPremio": 1584.56
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 8961,
+   "valorPremio": 25.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 115596,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 589657,
+   "valorPremio": 5.0
+  }
+ ],
+ "proximoConcurso": 2283,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 89485484.27,
+ "valorAcumuladoConcurso_0_5": 424875.2,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 16423397.5,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

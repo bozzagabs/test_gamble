@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 142,
+ "concursoEspecial": false,
+ "data": "12/06/2006",
+ "dataProximoConcurso": "19/06/2006",
+ "dezenas": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "22",
+  "23",
+  "24"
+ ],
+ "dezenasOrdemSorteio": [
+  "01",
+  "18",
+  "19",
+  "05",
+  "23",
+  "07",
+  "06",
+  "16",
+  "17",
+  "24",
+  "15",
+  "09",
+  "22",
+  "04",
+  "02"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em Brasília, DF",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "DF"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "Estimativa de prêmio (15 acertos) para o próximo concurso, a ser realizado em 19/06/2006: R$1.600.000,00.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1692224.96
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 373,
+   "valorPremio": 1944.35
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 15636,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 246926,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1364705,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 143,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 0.0
+}

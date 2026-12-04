@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 638,
+ "concursoEspecial": false,
+ "data": "26/05/2011",
+ "dataProximoConcurso": "30/05/2011",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "09",
+  "11",
+  "13",
+  "14",
+  "16",
+  "18",
+  "19",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "02",
+  "03",
+  "18",
+  "04",
+  "21",
+  "24",
+  "14",
+  "13",
+  "19",
+  "09",
+  "11",
+  "01",
+  "16",
+  "23",
+  "25"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em SANTO ANTÔNIO DE JESUS, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "NOVA PORTEIRINHA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "CAMPINAS",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 773114.35
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 526,
+   "valorPremio": 1259.83
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 21710,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 236658,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1330081,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 639,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 18027241.25,
+ "valorEstimadoProximoConcurso": 1500000.0
+}

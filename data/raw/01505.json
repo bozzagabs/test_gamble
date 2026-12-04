@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 1505,
+ "concursoEspecial": false,
+ "data": "28/04/2017",
+ "dataProximoConcurso": "03/05/2017",
+ "dezenas": [
+  "01",
+  "02",
+  "03",
+  "06",
+  "07",
+  "11",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "25",
+  "16",
+  "02",
+  "24",
+  "19",
+  "20",
+  "11",
+  "03",
+  "01",
+  "06",
+  "14",
+  "22",
+  "18",
+  "17"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em FRANCO DA ROCHA, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "LONDRINA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "PR"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 2125397.96
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 196,
+   "valorPremio": 3336.58
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 7625,
+   "valorPremio": 20.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 114617,
+   "valorPremio": 8.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 700630,
+   "valorPremio": 4.0
+  }
+ ],
+ "proximoConcurso": 1506,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 39536031.97,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 19707732.0,
+ "valorEstimadoProximoConcurso": 2000000.0
+}

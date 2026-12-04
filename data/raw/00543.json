@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 543,
+ "concursoEspecial": false,
+ "data": "28/06/2010",
+ "dataProximoConcurso": "01/07/2010",
+ "dezenas": [
+  "01",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "20",
+  "22",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "07",
+  "20",
+  "15",
+  "01",
+  "13",
+  "17",
+  "25",
+  "24",
+  "14",
+  "16",
+  "22",
+  "11",
+  "08",
+  "10",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em RIBEIRÃO PRETO, SP",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "NATAL",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "RN"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 1,
+   "valorPremio": 1258973.12
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 566,
+   "valorPremio": 1361.83
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 16716,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 186405,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 907421,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 544,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 13582411.25,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

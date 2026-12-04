@@ -1,0 +1,96 @@
+{
+ "acumulou": false,
+ "concurso": 421,
+ "concursoEspecial": false,
+ "data": "27/04/2009",
+ "dataProximoConcurso": "30/04/2009",
+ "dezenas": [
+  "03",
+  "04",
+  "05",
+  "08",
+  "09",
+  "10",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "19",
+  "20",
+  "23",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "25",
+  "10",
+  "14",
+  "04",
+  "05",
+  "15",
+  "09",
+  "03",
+  "13",
+  "20",
+  "16",
+  "08",
+  "19",
+  "23",
+  "12"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em IMBITUVA, PR",
+ "localGanhadores": [
+  {
+   "ganhadores": 2,
+   "municipio": "",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "AS APOSTAS GANHADORAS DE 15 ACERTOS FORAM REALIZADAS EM ITAJUBÁ/MG E ITUIUTABA/MG.",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 656440.63
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 572,
+   "valorPremio": 983.68
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 28873,
+   "valorPremio": 10.0
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 248920,
+   "valorPremio": 4.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1412541,
+   "valorPremio": 2.0
+  }
+ ],
+ "proximoConcurso": 422,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 0.0,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 0.0,
+ "valorEstimadoProximoConcurso": 1300000.0
+}

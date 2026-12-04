@@ -1,0 +1,104 @@
+{
+ "acumulou": false,
+ "concurso": 945,
+ "concursoEspecial": false,
+ "data": "16/08/2013",
+ "dataProximoConcurso": "19/08/2013",
+ "dezenas": [
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "09",
+  "11",
+  "13",
+  "18",
+  "19",
+  "20",
+  "21",
+  "23",
+  "24",
+  "25"
+ ],
+ "dezenasOrdemSorteio": [
+  "13",
+  "04",
+  "21",
+  "02",
+  "09",
+  "20",
+  "03",
+  "19",
+  "24",
+  "06",
+  "18",
+  "23",
+  "11",
+  "25",
+  "05"
+ ],
+ "estadosPremiados": [],
+ "local": "Caminhão da Sorte em CÍCERO DANTAS, BA",
+ "localGanhadores": [
+  {
+   "ganhadores": 1,
+   "municipio": "PIRAPORA",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "MG"
+  },
+  {
+   "ganhadores": 1,
+   "municipio": "Sorocaba",
+   "nomeFatansiaUL": "",
+   "posicao": 1,
+   "serie": "",
+   "uf": "SP"
+  }
+ ],
+ "loteria": "lotofacil",
+ "mesSorte": null,
+ "observacao": "",
+ "premiacoes": [
+  {
+   "descricao": "15 acertos",
+   "faixa": 1,
+   "ganhadores": 2,
+   "valorPremio": 612444.66
+  },
+  {
+   "descricao": "14 acertos",
+   "faixa": 2,
+   "ganhadores": 559,
+   "valorPremio": 963.17
+  },
+  {
+   "descricao": "13 acertos",
+   "faixa": 3,
+   "ganhadores": 20641,
+   "valorPremio": 12.5
+  },
+  {
+   "descricao": "12 acertos",
+   "faixa": 4,
+   "ganhadores": 273823,
+   "valorPremio": 5.0
+  },
+  {
+   "descricao": "11 acertos",
+   "faixa": 5,
+   "ganhadores": 1431531,
+   "valorPremio": 2.5
+  }
+ ],
+ "proximoConcurso": 946,
+ "timeCoracao": null,
+ "trevos": [],
+ "valorAcumuladoConcursoEspecial": 51316157.54,
+ "valorAcumuladoConcurso_0_5": 0.0,
+ "valorAcumuladoProximoConcurso": 0.0,
+ "valorArrecadado": 17942240.0,
+ "valorEstimadoProximoConcurso": 1500000.0
+}
