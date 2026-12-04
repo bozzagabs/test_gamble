@@ -38,6 +38,7 @@ src/lf/
   wheels/     # geradores de fechamento (cobertura)
   backtest/   # simulador contra histórico
   report/     # geração de relatórios
+  tickets/    # gerador semanal (âncoras + baixa popularidade + diversidade)
 data/source/  # bundle original baixado (um único JSON)
 data/raw/     # json cru, imutável (split do bundle)
 data/curated/ # parquet normalizado
@@ -92,7 +93,11 @@ teórica, e p-valor se for baseado em padrão empírico.
 
 Filtros estruturais (retenção teórica conhecida, sempre disponíveis):
 soma 170–220, ímpares 6–9, primos 4–7, repetição 8–10 do concurso anterior,
-moldura 7–12, mínimo 3 pares de consecutivos.
+moldura 7–12, mínimo 3 pares de consecutivos. Retenção exata (enumeração das 3.268.760
+combinações): 84%, 89%, 91%, 79%, 99,1% e **100%** — o último é vacuoso (mínimo possível é 4)
+e o da moldura quase. Use a faixa central 90% (`lf tickets --tight`) se quiser que restrinjam.
+Testado no histórico (`lf anchors`): todas passam na taxa exata, q >= 0,94, ou seja, o
+sorteio não favorece a região das âncoras além do tamanho dela.
 
 Regra de composição: a retenção conjunta precisa ser medida por amostragem,
 nunca multiplicada, porque os filtros são correlacionados.

@@ -67,7 +67,7 @@ def budget_rows(price: float = PRICE_NOW) -> list[dict]:
 
 def run(df: pl.DataFrame, out_dir: Path, top: int = 200) -> str:
     d = regular_contests(df)
-    price, e = exposure(d)
+    _price, e = exposure(d)
     v = validate(d, e)
     tails = tail_table(d, e)
     jp = jackpot_ev(d, e)
