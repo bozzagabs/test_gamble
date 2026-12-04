@@ -90,6 +90,11 @@ def tickets(
         "", help="dezenas do concurso anterior (ex: 1,2,3,...); padrão = último do banco"
     ),
     save: bool = typer.Option(False, help="gravar em data/jogados.csv para não repetir depois"),
+    vies: bool = typer.Option(
+        True,
+        "--vies/--sem-vies",
+        help="viés das dezenas (padrão LIGADO; desligar exige --sem-vies)",
+    ),
 ) -> None:
     """Weekly ticket generator (anchors + low popularity + diversity)."""
     from datetime import date
@@ -117,7 +122,17 @@ def tickets(
     pv = frozenset(int(x) for x in prev.split(",")) if prev else None
     last = int(df["concurso"][-1])
     played = load_played(Path("data/jogados.csv"))
-    plan = generate(df, n, names, tight, seed, dmin=dmin, prev=pv, played=played)
+    vm = None
+    if vies:
+        from lf.stats.vies import load_or_freeze
+
+        vm, created = load_or_freeze(df)
+        if created:
+            print(
+                f"[yellow]modelo de viés congelado agora com dados até o concurso {vm.through}; "
+                f"concursos posteriores formam o teste fora da amostra (lf vies).[/yellow]"
+            )
+    plan = generate(df, n, names, tight, seed, dmin=dmin, prev=pv, played=played, vies=vm)
     info = describe(plan.tickets, plan.prev)
 
     show = {
@@ -135,12 +150,16 @@ def tickets(
     for k, head in show.items():
         if k in info[0]:
             t.add_column(head, justify="right", no_wrap=True)
+    if plan.bias is not None:
+        t.add_column("viés×", justify="right", no_wrap=True)
     for i, (tk, sc, inf) in enumerate(zip(plan.tickets, plan.scores, info, strict=True), 1):
+        extra = [f"{plan.bias[i - 1]:.2f}"] if plan.bias is not None else []
         t.add_row(
             str(i),
             " ".join(f"{j + 1:02d}" for j in range(25) if tk[j]),
             f"{sc:.2f}",
             *[str(inf[k]) for k in show if k in inf],
+            *extra,
         )
     print(t)
     anc = ", ".join(f"{a} {lo}–{hi}" for a, (lo, hi) in plan.ranges.items()) or "nenhuma"
@@ -155,6 +174,14 @@ def tickets(
         f"Combinações: {plan.n_total:,} → pós-âncoras {plan.n_anchor:,} "
         f"({plan.n_anchor / plan.n_total:.1%}) → elegíveis {plan.n_eligible:,} → pool {plan.n_pool:,}"
     )
+    if plan.bias is not None and vm is not None:
+        print(
+            f"[bold]Viés:[/bold] LIGADO (modelo congelado até o concurso {vm.through}, força "
+            f"{vm.lam:.0%} do desvio observado). Razão média dos bilhetes {plan.bias.mean():.2f}× "
+            f"(1,00× = sorteio uniforme). É hipótese, não fato: se for ruído, vale 1,00×."
+        )
+    else:
+        print("[bold]Viés:[/bold] DESLIGADO (--sem-vies).")
     print(
         "[bold]Lembrete:[/bold] cada bilhete tem 1 em 3.268.760 de acertar 15, com ou sem âncoras. "
         "Âncoras e baixa popularidade não mudam isso; só descartam combinações e (a segunda) "
@@ -164,6 +191,64 @@ def tickets(
         save_csv(Path("data/jogados.csv"), plan, label)
         save_csv(Path(f"out/bilhetes_{label}.csv"), plan, label)
         print(f"[green]gravado em data/jogados.csv e out/bilhetes_{label}.csv[/green]")
+
+
+@app.command()
+def update() -> None:
+    """Fetch contests newer than the last stored one and rebuild the parquet."""
+    from lf.ingest.update import update as run_update
+
+    res = run_update()
+    if res["quarantined"]:
+        print(f"[red]quarentena: {res['quarantined']}[/red] (nada gravado a partir daí)")
+    if not res["written"]:
+        print(f"[green]já atualizado[/green]: último concurso no banco = {res['last_before']}")
+        return
+    c = res["curated"]
+    print(
+        f"[green]{len(res['written'])} novo(s) concurso(s)[/green]: "
+        f"{res['written'][0]}–{res['written'][-1]} · banco agora vai até {c['last']} "
+        f"({c['n']} concursos, lacunas: {c['gaps'] or 'nenhuma'})"
+    )
+
+
+@app.command()
+def vies(
+    refit: bool = typer.Option(
+        False, help="recongelar o modelo com todos os dados (zera o teste fora da amostra)"
+    ),
+) -> None:
+    """Show the frozen digit-bias model and its out-of-sample test on contests after `through`."""
+    import polars as pl
+
+    from lf.stats.vies import PATH, fit, forward_test, load_or_freeze
+
+    df = pl.read_parquet("data/curated/lotofacil.parquet").sort("concurso")
+    if refit:
+        m = fit(df)
+        PATH.write_text(m.to_json())
+        print(
+            f"[yellow]modelo recongelado até o concurso {m.through}; teste fora da amostra zerado.[/yellow]"
+        )
+    else:
+        m, created = load_or_freeze(df)
+        if created:
+            print(f"[yellow]modelo congelado agora (concurso {m.through}).[/yellow]")
+    r = forward_test(df, m)
+    print(
+        f"Modelo: força {m.lam:.0%} do desvio observado, ajustado com {m.n_fit} concursos (até {m.through})."
+    )
+    if r["n_new"] == 0:
+        print("Teste fora da amostra: ainda sem concursos novos depois do congelamento.")
+    else:
+        print(
+            f"Teste fora da amostra: {r['n_new']} concursos novos · log-razão média {r['obs_mean']:+.4f} "
+            f"(uniforme: {r['null_mean']:+.4f}) · z = {r['z']:+.2f} · p unilateral = {r['p_one_sided']:.3f}"
+        )
+        if r["n_new"] < 100:
+            print(
+                "[yellow]Menos de 100 concursos novos: poder muito baixo, não conclua nada ainda.[/yellow]"
+            )
 
 
 if __name__ == "__main__":

@@ -38,7 +38,7 @@ src/lf/
   wheels/     # geradores de fechamento (cobertura)
   backtest/   # simulador contra histórico
   report/     # geração de relatórios
-  tickets/    # gerador semanal (âncoras + baixa popularidade + diversidade)
+  tickets/    # gerador semanal (âncoras + baixa popularidade + viés + diversidade)
 data/source/  # bundle original baixado (um único JSON)
 data/raw/     # json cru, imutável (split do bundle)
 data/curated/ # parquet normalizado
@@ -101,6 +101,23 @@ sorteio não favorece a região das âncoras além do tamanho dela.
 
 Regra de composição: a retenção conjunta precisa ser medida por amostragem,
 nunca multiplicada, porque os filtros são correlacionados.
+
+## Viés das dezenas (hipótese, ligada por padrão)
+
+Achado exploratório da Fase 2: dezena 16 abaixo do esperado, 20/25/10/11 acima (q-BH 0,012).
+`lf tickets` usa por padrão um modelo de inclinação (`stats/vies.py`) com **metade** do desvio
+observado; desligar exige `--sem-vies` explícito, e a saída sempre diz LIGADO/DESLIGADO. O modelo é
+**congelado** (`data/vies_modelo.json`, até o concurso `through`): concursos posteriores são
+teste fora da amostra (`lf vies`, estatística = média da log-razão P_modelo/P_uniforme,
+nulo por simulação, unilateral; só conclua com >= 100 concursos novos). `lf vies --refit` recongela
+e ZERA o teste. Se o teste não sustentar o viés, o usuário decide se mantém; reporte como ruído,
+nunca como "número quente". Máximo teórico com a força atual: 1,25x na P(15) do melhor bilhete.
+
+## Atualização de dados
+
+`lf update` busca concursos novos no espelho (fonte oficial bloqueia clientes automáticos e tem
+outro schema), valida, grava em `data/raw` (imutável) e refaz o parquet. Rode antes de `lf tickets`
+para a âncora de repetição usar o último sorteio.
 
 ## Fechamentos
 

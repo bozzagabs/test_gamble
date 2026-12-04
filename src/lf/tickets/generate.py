@@ -32,6 +32,7 @@ from lf.stats.rateio import (
     features,
     regular_contests,
 )
+from lf.stats.vies import ViesModel
 
 
 @dataclass
@@ -46,6 +47,8 @@ class Plan:
     n_pool: int
     prev: frozenset[int] | None
     floor: float
+    bias: np.ndarray | None = None  # P_model/P_uniform of each chosen ticket (None = viés off)
+    bias_mean_pool: float | None = None
 
 
 def _keys(m: np.ndarray) -> np.ndarray:
@@ -76,6 +79,9 @@ def generate(
     prev: frozenset[int] | None = None,
     played: np.ndarray | None = None,
     support_q: float = 0.01,
+    vies: ViesModel | None = None,
+    pop_frac: float = 0.2,
+    pick_frac: float = 0.03,
 ) -> Plan:
     d = regular_contests(df)
     _, e = exposure(d)
@@ -105,9 +111,20 @@ def generate(
         elig &= ~np.isin(_keys(comb), played)
 
     idx = np.where(elig)[0]
-    cut = np.quantile(score[idx], pool_frac)
-    pool = idx[score[idx] <= cut]
+    bias_log = None
+    if vies is not None:
+        # layer 1 (validated): keep the `pop_frac` least popular eligible tickets;
+        # layer 2 (hypothesis): inside it, keep the `pick_frac` with the highest bias ratio.
+        bias_log = np.empty(len(comb), dtype=np.float32)
+        for s0 in range(0, len(comb), 500_000):
+            bias_log[s0 : s0 + 500_000] = vies.log_ratio(comb[s0 : s0 + 500_000])
+        low = idx[score[idx] <= np.quantile(score[idx], pop_frac)]
+        pool = low[bias_log[low] >= np.quantile(bias_log[low], 1 - pick_frac)]
+    else:
+        cut = np.quantile(score[idx], pool_frac)
+        pool = idx[score[idx] <= cut]
     rng = np.random.default_rng(seed)
+    pool = pool.copy()
     rng.shuffle(pool)
     chosen: list[int] = []
     for i in pool:
@@ -129,6 +146,8 @@ def generate(
         len(pool),
         prev,
         floor,
+        None if bias_log is None else np.exp(bias_log[sel].astype(np.float64)),
+        None if bias_log is None else float(np.exp(bias_log[pool].astype(np.float64)).mean()),
     )
 
 
@@ -143,6 +162,10 @@ def save_csv(path: Path, plan: Plan, label: str) -> None:
     with open(path, "a", newline="") as f:
         w = csv.writer(f)
         if new:
-            w.writerow(["semana", "score_popularidade"] + [f"d{i}" for i in range(1, 16)])
-        for t, s in zip(plan.tickets, plan.scores, strict=True):
-            w.writerow([label, f"{s:.3f}"] + [int(j) + 1 for j in np.where(t == 1)[0]])
+            w.writerow(["semana", "score_popularidade", "vies"] + [f"d{i}" for i in range(1, 16)])
+        bias = plan.bias if plan.bias is not None else [float("nan")] * len(plan.tickets)
+        for t, s, b in zip(plan.tickets, plan.scores, bias, strict=True):
+            w.writerow(
+                [label, f"{s:.3f}", "off" if np.isnan(b) else f"{b:.3f}"]
+                + [int(j) + 1 for j in np.where(t == 1)[0]]
+            )
