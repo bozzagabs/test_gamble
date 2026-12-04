@@ -79,6 +79,8 @@ def build_curated(raw_dir: Path, out: Path, quarantine: Path, today: date | None
             "especial": bool(r["concursoEspecial"]),
             "arrecadacao": float(r.get("valorArrecadado") or 0.0),
             "acumulado": bool(r.get("acumulou")),
+            "acumulado_proximo": float(r.get("valorAcumuladoProximoConcurso") or 0.0),
+            "estimado_proximo": float(r.get("valorEstimadoProximoConcurso") or 0.0),
             "sha256": sha256_bytes(f.read_bytes()),
         }
         for faixa, k in FIXED_BANDS.items():

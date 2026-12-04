@@ -45,5 +45,18 @@ def diagnose() -> None:
     print("[green]out/diagnostico.md written[/green]")
 
 
+@app.command()
+def rateio() -> None:
+    """Phase 3: popularity/jackpot analysis -> out/rateio.md + out/bilhetes_baixa_popularidade.csv."""
+    import polars as pl
+
+    from lf.report.rateio import run
+
+    df = pl.read_parquet("data/curated/lotofacil.parquet")
+    Path("out").mkdir(exist_ok=True)
+    Path("out/rateio.md").write_text(run(df, Path("out")))
+    print("[green]out/rateio.md written[/green]")
+
+
 if __name__ == "__main__":
     app()
